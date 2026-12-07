@@ -1,0 +1,54 @@
+{
+  "episodio": "ep03_cashback_do_povo",
+  "titulo": "O governo vai DEVOLVER imposto em 2027?! Como funciona o Cashback do Povo!",
+  "descricao": "Em janeiro de 2027 começa o Cashback Tributário para cerca de 73 milhões de brasileiros inscritos no CadÚnico. Veja quem tem direito, quanto volta na luz, água e gás e como receber usando o CPF na nota!\n\n#Cashback #ReformaTributaria #CadUnico #Impostos #PagaENaoChora",
+  "fonte_legal": "Lei Complementar 214/2025 (Cashback Tributário para inscritos no CadÚnico com renda per capita de até meio salário mínimo, iniciando em janeiro de 2027 para a CBS).",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "texto": "Olha isso aqui no meu celular... governo devolvendo imposto pro povo? Ô, já tô cansado de cair em golpe do Pix, isso só pode ser mentira..."
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "NÃO É GOLPE!", "cor": "#2E7D32", "atraso": 1.0},
+      "texto": "Pior que dessa vez é verdade, Zé. Em janeiro de 2027 começa o chamado Cashback Tributário: a devolução de parte do imposto que você paga nas compras do dia a dia."
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "ATÉ 1/2 SALÁRIO", "cor": "#1B3B6F", "atraso": 1.4},
+      "texto": "Mas calma, não é pra todo mundo. Só tem direito quem está inscrito no CadÚnico com renda de até meio salário mínimo por pessoa na família. São cerca de setenta e três milhões de brasileiros."
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "100% DE VOLTA!", "cor": "#2E7D32", "atraso": 1.2},
+      "texto": "E quanto volta? Na conta de luz, água, esgoto e gás de cozinha, o imposto federal volta cem por cento. Já nas outras compras do mercado, volta vinte por cento do imposto pago."
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "CPF NA NOTA!", "cor": "#E63946", "atraso": 1.0},
+      "texto": "E não precisa preencher formulário gigante: é só colocar o CPF na nota fiscal na hora de pagar. O sistema cruza os dados e faz a devolução."
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "texto": "Tá... e pra quem ganha um pouquinho acima de meio salário mínimo por pessoa?"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "texto": "Pra esse aí, o cashback é a honra de sustentar o país. Manda esse vídeo pra alguém da família que tem CadÚnico e segue o Paga e Não Chora!"
+    }
+  ]
+}

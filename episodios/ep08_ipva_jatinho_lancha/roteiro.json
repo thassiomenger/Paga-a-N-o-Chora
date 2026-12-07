@@ -1,0 +1,50 @@
+{
+  "episodio": "ep08_ipva_jatinho_lancha",
+  "titulo": "Você paga IPVA no carro velho e o JATINHO pagava ZERO?! A virada na Reforma Tributária!",
+  "descricao": "Você paga IPVA todo ano no carro popular, mas dono de jatinho, lancha e iate não pagava um centavo! A Reforma Tributária mudou a Constituição para liberar o IPVA de luxo — e ainda jogou esses brinquedos no Imposto do Pecado em 2027. Entenda a pegadinha em 1 minuto!\n\n#IPVA #Jatinho #ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "Emenda Constitucional 132/2023 (autorização de IPVA sobre aeronaves e embarcações privadas, pendente de normas gerais no PLP 138/2025) e Lei Complementar 214/2025 (incidência do Imposto Seletivo sobre aeronaves e embarcações de recreio a partir de 2027).",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, energetic Brazilian Portuguese male voice, speaking with disbelief and punchy urgency in the first seconds as if exposing an absurd injustice.",
+      "carimbo": {"texto": "ZERO DE IPVA?!", "cor": "#E63946", "atraso": 0.4},
+      "texto": "Peraí! Você paga IPVA todo ano no seu carro popular... mas bilionário de jatinho e iate não pagava UM CENTAVO?! Acabou a mamata — ou quase!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "MUDOU A LEI!", "cor": "#E63946", "atraso": 0.9},
+      "texto": "Não pagava mesmo, Zé. O STF entendia que IPVA era só pra veículo de terra. Mas a Reforma Tributária mudou a Constituição e liberou os estados pra cobrarem IPVA de jatinhos, helicópteros, lanchas e iates particulares!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "QUEM ESCAPA?", "cor": "#2E7D32", "atraso": 0.9},
+      "texto": "Calma que não pega quem trabalha: avião agrícola, táxi aéreo, barco de pesca comercial e transporte de cargas continuam isentos. O alvo é brinquedo particular de luxo mesmo."
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "IMPOSTO DO PECADO!", "cor": "#E63946", "atraso": 1.0},
+      "texto": "E tem mais: na hora de comprar ou importar um jatinho ou uma lancha nova a partir de 2027, também entra o Imposto Seletivo — o famoso Imposto do Pecado!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "texto": "Aí sim! Quer dizer que o boleto finalmente chegou na marina e no hangar? Já vão cobrar esse IPVA amanhã?!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "FALTA REGULAMENTAR", "cor": "#1B3B6F", "atraso": 1.1},
+      "texto": "Calma que no Brasil nada é tão rápido: pro IPVA anual valer de fato, ainda falta aprovar as regras gerais no Congresso e cada estado ajustar sua lei. Comenta aqui se já passou da hora de taxar jatinho e segue o Paga e Não Chora!"
+    }
+  ]
+}

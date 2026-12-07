@@ -1,0 +1,280 @@
+import argparse
+import base64
+import datetime
+import io
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+from zoneinfo import ZoneInfo
+
+from PIL import Image
+from google import genai
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ENV_PATH = os.path.join(BASE_DIR, ".env")
+FILA_PATH = os.path.join(BASE_DIR, "fila_publicacao.json")
+CONFIG_PATH = os.path.join(BASE_DIR, "config_automacao.json")
+REF_IMAGE_PATH = os.path.join(BASE_DIR, "identidade-visual", "personagens_oficiais.jpg")
+
+ACTIVE_BUFFER_STATUSES = {"na_fila_buffer", "aprovado", "em_revisao"}
+
+
+def load_api_key() -> str:
+    """Return GEMINI_API_KEY from environment or local .env file."""
+    env_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if env_key:
+        return env_key
+    if os.path.exists(ENV_PATH):
+        with open(ENV_PATH, "r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if line.startswith("GEMINI_API_KEY="):
+                    return line.split("=", 1)[1].strip()
+    raise RuntimeError("GEMINI_API_KEY not found in environment or .env")
+
+
+def count_future_episodes(fila: dict, today_str: str) -> tuple[int, int, str]:
+    """Count episodes with data_publicacao > today_str and return (future_count, next_ep_num, next_date_str)."""
+    episodios = fila.get("episodios", [])
+    future_count = 0
+    max_num = 0
+    last_date = datetime.date.fromisoformat(today_str)
+
+    for ep in episodios:
+        ep_date_str = ep.get("data_publicacao", "")
+        if ep.get("status") in ACTIVE_BUFFER_STATUSES and ep_date_str > today_str:
+            future_count += 1
+        if ep_date_str:
+            d = datetime.date.fromisoformat(ep_date_str)
+            if d > last_date:
+                last_date = d
+        m = re.match(r"ep(\d+)_", ep.get("episodio", ""))
+        if m:
+            max_num = max(max_num, int(m.group(1)))
+
+    next_date_str = (last_date + datetime.timedelta(days=1)).isoformat()
+    return future_count, max_num + 1, next_date_str
+
+
+def strip_json_fences(raw: str) -> str:
+    """Remove optional markdown code fences around JSON output."""
+    text = raw.strip()
+    if text.startswith("```"):
+        text = re.sub(r"^```[a-zA-Z0-9_-]*\s*", "", text)
+        text = re.sub(r"\s*```$", "", text)
+    return text.strip()
+
+
+def generate_script_and_prompts(client: genai.Client, fila: dict, next_ep_num: int) -> dict:
+    """Fact-check current Brazilian tax reform rules and generate episode script + 6 scene prompts."""
+    covered = [f"- {e['episodio']}: {e['titulo']}" for e in fila.get("episodios", [])]
+    ep_prefix = f"ep{next_ep_num:02d}_"
+
+    prompt = (
+        "Você é o roteirista-chefe e pesquisador jurídico do canal brasileiro 'Paga e Não Chora' "
+        "(humor ácido sobre impostos e Reforma Tributária do Brasil em vídeos curtos 9:16 de ~1m15s).\n\n"
+        f"Episódios já produzidos (NÃO repita nenhum destes temas):\n{chr(10).join(covered)}\n\n"
+        "TAREFA:\n"
+        "1. Use o Google Search para escolher UM tema inédito, muito relevante para o bolso do brasileiro comum "
+        "na Reforma Tributária do Brasil (EC 132/2023, LC 214/2025 e normas/regulamentações vigentes em 2026/2027 — "
+        "ex.: profissionais liberais/autônomos com desconto de 30%, Split Payment automático no Pix/cartão, "
+        "serviços médicos e planos de saúde, medicamentos com imposto zero/60%, herança/ITCMD progressivo, "
+        "compras internacionais/importação, Simples Nacional, transporte/passagem, educação, etc.).\n"
+        "2. Cheque os fatos legais reais antes de escrever.\n"
+        "3. Crie o roteiro completo com duração falada de ~70 a 85 segundos (6 a 7 falas cobrindo 6 cenas: cena_01.jpg a cena_06.jpg).\n"
+        "4. REGRA OBRIGATÓRIA DE GANCHO APELATIVO: A fala 1 (cena_01.jpg) precisa prender quem está rolando o feed "
+        "nos primeiros 2 a 3 segundos com choque de realidade ou indignação direta, usando 'style_override' expressivo "
+        "e 'carimbo' com 'atraso' entre 0.4 e 0.6.\n"
+        "5. Use pelo menos 2 dos 3 personagens oficiais:\n"
+        "   - 'LEÃO SINCERICIDA' (cor_selo '#1B3B6F')\n"
+        "   - 'ZÉ DO BOLETO' (cor_selo '#2E7D32')\n"
+        "   - 'SEU JORGE' (cor_selo '#D97706')\n"
+        "6. Crie 'prompts_cenas': exatamente 6 prompts em inglês para ilustrações em quadrinhos editoriais 2D "
+        "verticais (9:16), contorno de nanquim preto forte, cores vibrantes, SEM nenhum texto/letra/balão na imagem "
+        "e deixando os 30% inferiores da imagem limpos para legendas.\n\n"
+        "Responda SOMENTE com um objeto JSON válido (sem markdown nem explicações fora do JSON) neste formato:\n"
+        "{\n"
+        f'  "slug": "{ep_prefix}tema_em_snake_case",\n'
+        '  "titulo": "Título chamativo do vídeo",\n'
+        '  "descricao": "Descrição curta de 2 frases.\\n\\n#ReformaTributaria #Impostos #PagaENaoChora",\n'
+        '  "fonte_legal": "EC 132/2023 e LC 214/2025 (...)",\n'
+        '  "falas": [\n'
+        '    {\n'
+        '      "cena": "cena_01.jpg",\n'
+        '      "personagem": "ZÉ DO BOLETO",\n'
+        '      "cor_selo": "#2E7D32",\n'
+        '      "style_override": "Shocked, indignant, energetic Brazilian Portuguese male voice...",\n'
+        '      "carimbo": {"texto": "CARIMBO CURTO!", "cor": "#E63946", "atraso": 0.4},\n'
+        '      "texto": "..."\n'
+        '    }\n'
+        '  ],\n'
+        '  "prompts_cenas": ["prompt cena 1...", "prompt cena 2...", "prompt cena 3...", "prompt cena 4...", "prompt cena 5...", "prompt cena 6..."]\n'
+        "}"
+    )
+
+    interaction = client.interactions.create(
+        model="gemini-4-hydrogen",
+        input=prompt,
+        tools=[{"type": "google_search"}],
+    )
+    data = json.loads(strip_json_fences(interaction.output_text))
+    if not data["slug"].startswith(ep_prefix):
+        data["slug"] = ep_prefix + re.sub(r"^ep\d+_", "", data["slug"])
+    if len(data.get("prompts_cenas", [])) != 6:
+        raise RuntimeError(f"Expected 6 scene prompts, got {len(data.get('prompts_cenas', []))}")
+    return data
+
+
+def generate_scenes(client: genai.Client, prompts_cenas: list[str], cenas_dir: str) -> None:
+    """Generate 6 vertical 9:16 comic scenes referencing personagens_oficiais.jpg."""
+    os.makedirs(cenas_dir, exist_ok=True)
+    with open(REF_IMAGE_PATH, "rb") as f:
+        ref_b64 = base64.b64encode(f.read()).decode("ascii")
+
+    style_prefix = (
+        "2D hand-drawn editorial comic-book illustration, matching the exact thick black ink outlines, "
+        "warm cel-shaded palette, and character designs shown in the reference image (Zé do Boleto in green polo, "
+        "Leão Sincericida lion in dark-blue suit and tie, Seu Jorge grocery owner in apron). "
+        "Vertical 9:16 composition. Strictly NO text, NO letters, NO numbers, NO speech bubbles. "
+        "Keep the bottom 30% visually clean/uncluttered for subtitles. Scene: "
+    )
+
+    for idx, scene_prompt in enumerate(prompts_cenas, start=1):
+        out_jpg = os.path.join(cenas_dir, f"cena_{idx:02d}.jpg")
+        last_err = None
+        for attempt in range(2):
+            try:
+                interaction = client.interactions.create(
+                    model="gemini-nano-banana-2.1",
+                    input=[
+                        {"type": "text", "text": style_prefix + scene_prompt},
+                        {"type": "image", "data": ref_b64, "mime_type": "image/jpeg"},
+                    ],
+                    response_format={
+                        "type": "image",
+                        "aspect_ratio": "9:16",
+                        "image_size": "1K",
+                    },
+                )
+                img_bytes = base64.b64decode(interaction.output_image.data)
+                im = Image.open(io.BytesIO(img_bytes)).convert("RGB")
+                im.save(out_jpg, format="JPEG", quality=92)
+                print(f"Scene {idx}/6 saved -> {out_jpg}")
+                last_err = None
+                break
+            except Exception as exc:
+                last_err = exc
+                print(f"Scene {idx} attempt {attempt + 1} failed: {exc}")
+                time.sleep(10)
+        if last_err is not None:
+            raise last_err
+
+
+def upload_to_drive(files: list[tuple[str, str]], folder_id: str) -> None:
+    """Upload files to Google Drive using OAuth token from GDRIVE_TOKEN_JSON."""
+    token_raw = os.environ.get("GDRIVE_TOKEN_JSON", "").strip()
+    if not token_raw:
+        print("WARNING: GDRIVE_TOKEN_JSON not set; skipping Google Drive upload.")
+        return
+
+    from google.auth.transport.requests import Request
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    from googleapiclient.http import MediaFileUpload
+
+    creds = Credentials.from_authorized_user_info(json.loads(token_raw))
+    if creds.expired and creds.refresh_token:
+        creds.refresh(Request())
+
+    service = build("drive", "v3", credentials=creds)
+    for local_path, mime_type in files:
+        meta = {"name": os.path.basename(local_path), "parents": [folder_id]}
+        media = MediaFileUpload(local_path, mimetype=mime_type, resumable=True)
+        uploaded = service.files().create(body=meta, media_body=media, fields="id, name").execute()
+        print(f"Uploaded to Drive ({folder_id}): {uploaded['name']} -> ID {uploaded['id']}")
+
+
+def run_step(script_rel: str, ep_dir: str) -> None:
+    """Run an existing pipeline script using the current Python interpreter."""
+    cmd = [sys.executable, os.path.join(BASE_DIR, script_rel), ep_dir]
+    print("Running:", " ".join(cmd))
+    subprocess.run(cmd, check=True)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Cloud daily buffer producer for Paga e Não Chora")
+    parser.add_argument("--dry-run", action="store_true", help="Check buffer count without calling APIs")
+    parser.add_argument("--force", action="store_true", help="Produce 1 episode even if buffer >= minimum")
+    args = parser.parse_args()
+
+    with open(FILA_PATH, "r", encoding="utf-8") as f:
+        fila = json.load(f)
+    with open(CONFIG_PATH, "r", encoding="utf-8") as f:
+        config = json.load(f)
+
+    tz_name = fila.get("fuso_horario", "America/Sao_Paulo")
+    today_str = datetime.datetime.now(ZoneInfo(tz_name)).date().isoformat()
+    buffer_min = int(fila.get("buffer_minimo", 7))
+    future_count, next_ep_num, next_date_str = count_future_episodes(fila, today_str)
+
+    print(f"Today ({tz_name}): {today_str} | Future buffer: {future_count}/{buffer_min}")
+    if future_count >= buffer_min and not args.force:
+        print("Buffer is full. Nothing to produce today.")
+        return
+
+    if args.dry_run:
+        print(f"[DRY RUN] Would produce ep{next_ep_num:02d}_* scheduled for {next_date_str} 18:30.")
+        return
+
+    client = genai.Client(api_key=load_api_key(), http_options={"api_version": "v1beta"})
+    plan_data = generate_script_and_prompts(client, fila, next_ep_num)
+
+    slug = plan_data["slug"]
+    ep_dir = os.path.join(BASE_DIR, "episodios", slug)
+    os.makedirs(ep_dir, exist_ok=True)
+
+    roteiro = {
+        "episodio": slug,
+        "titulo": plan_data["titulo"],
+        "descricao": plan_data["descricao"],
+        "fonte_legal": plan_data["fonte_legal"],
+        "falas": plan_data["falas"],
+    }
+    roteiro_path = os.path.join(ep_dir, "roteiro.json")
+    with open(roteiro_path, "w", encoding="utf-8") as f:
+        json.dump(roteiro, f, ensure_ascii=False, indent=2)
+    print(f"Script saved -> {roteiro_path}")
+
+    generate_scenes(client, plan_data["prompts_cenas"], os.path.join(ep_dir, "cenas"))
+    run_step(os.path.join("scripts", "gerar_vozes_gemini.py"), ep_dir)
+    run_step(os.path.join("scripts", "montar_video_v2.py"), ep_dir)
+    run_step(os.path.join("scripts", "gerar_metadados.py"), ep_dir)
+
+    txt_path = os.path.join(ep_dir, f"{slug}.txt")
+    mp4_path = os.path.join(ep_dir, f"{slug}_v2_oficial.mp4")
+    if not os.path.isfile(mp4_path) or not os.path.isfile(txt_path):
+        raise RuntimeError(f"Expected outputs missing: {mp4_path} / {txt_path}")
+
+    em_revisao_id = config["google_drive"]["em_revisao_id"]
+    upload_to_drive([(txt_path, "text/plain"), (mp4_path, "video/mp4")], em_revisao_id)
+
+    fila["episodios"].append({
+        "episodio": slug,
+        "data_publicacao": next_date_str,
+        "horario": fila.get("horario_padrao", "18:30"),
+        "status": "em_revisao",
+        "titulo": plan_data["titulo"],
+        "video_local": f"episodios/{slug}/{slug}_v2_oficial.mp4",
+        "metadados_txt": f"episodios/{slug}/{slug}.txt",
+        "publicado_em": {"youtube": False, "instagram": False, "tiktok": False},
+    })
+    with open(FILA_PATH, "w", encoding="utf-8") as f:
+        json.dump(fila, f, ensure_ascii=False, indent=2)
+    print(f"DONE! {slug} produced for {next_date_str} 18:30 and added to fila_publicacao.json.")
+
+
+if __name__ == "__main__":
+    main()

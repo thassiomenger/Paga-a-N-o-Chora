@@ -1,0 +1,53 @@
+{
+  "episodio": "ep02_cesta_basica_carne",
+  "titulo": "A carne zerou mesmo?! O que realmente tem IMPOSTO ZERO no mercado em 2027!",
+  "descricao": "A carne entrou na Cesta Básica Nacional com alíquota zero da CBS e IBS, mas nem tudo no supermercado escapou! Entenda sem enrolação o que zera, o que tem 60% de desconto e o que continua pagando imposto cheio.\n\n#ReformaTributaria #Impostos #Supermercado #CestaBasica #PagaENaoChora",
+  "fonte_legal": "Lei Complementar 214/2025 (Cesta Básica Nacional de Alimentos com alíquota zero e faixa de 60% de redução).",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "texto": "Poxa, finalmente uma notícia boa... falaram que comida agora tem imposto zero! Passa tudo aí, Seu Jorge: picanha, biscoito recheado e lasanha congelada!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "texto": "Pelo amor de Deus, Zé! Para de jogar tudo na esteira! Se eu errar o código de imposto disso aí no caixa, a Receita me fecha antes do almoço!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "IMPOSTO ZERO!", "cor": "#2E7D32", "atraso": 1.2},
+      "texto": "Calma lá, vocês dois. Na lista oficial da Cesta Básica com imposto zero entraram os alimentos básicos de verdade: arroz, feijão, leite, pão francês, café, frutas, legumes, ovos... e sim, as carnes — boi, porco, frango e peixe — também zeraram!"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "IMPOSTO CHEIO!", "cor": "#E63946", "atraso": 1.0},
+      "texto": "Agora, se você achou que salgadinho, biscoito recheado e lasanha pronta iam ganhar desconto, sinto informar: alimentos ultraprocessados continuam pagando o imposto cheio."
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "60% OFF!", "cor": "#1B3B6F", "atraso": 1.0},
+      "texto": "E existe ainda um meio-termo com sessenta por cento de desconto pra alguns itens específicos, como mel e sucos naturais."
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "texto": "Ah não... devolve o meu biscoito recheado, Seu Jorge. Até pra comer porcaria tá difícil..."
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "texto": "A Reforma Tributária quer você saudável na base do susto no caixa. Comenta aqui qual comida você não abre mão nem com imposto cheio e segue o Paga e Não Chora!"
+    }
+  ]
+}

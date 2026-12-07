@@ -1,0 +1,136 @@
+{
+  "canal": "Paga e Não Chora",
+  "horario_padrao": "18:30",
+  "fuso_horario": "America/Sao_Paulo",
+  "buffer_minimo": 7,
+  "episodios": [
+    {
+      "episodio": "ep01_imposto_do_pecado",
+      "data_publicacao": "2026-12-07",
+      "horario": "18:30",
+      "status": "na_fila_buffer",
+      "titulo": "A cerveja vai ficar mais cara em 2027? O famoso Imposto do Pecado!",
+      "video_local": "episodios/ep01_imposto_do_pecado/ep01_imposto_do_pecado_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep01_imposto_do_pecado/ep01_imposto_do_pecado.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1thIFV1AC1n0OIHE4ifrrWJamCluywUyx",
+      "video_url": "https://drive.google.com/uc?export=download&id=1thIFV1AC1n0OIHE4ifrrWJamCluywUyx"
+    },
+    {
+      "episodio": "ep02_cesta_basica_carne",
+      "data_publicacao": "2026-12-08",
+      "horario": "18:30",
+      "status": "na_fila_buffer",
+      "titulo": "A carne zerou mesmo?! O que realmente tem IMPOSTO ZERO no mercado em 2027!",
+      "video_local": "episodios/ep02_cesta_basica_carne/ep02_cesta_basica_carne_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep02_cesta_basica_carne/ep02_cesta_basica_carne.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "15M9zD6rF8ZuC9N1PLUgHsicE-yExN3FN",
+      "video_url": "https://drive.google.com/uc?export=download&id=15M9zD6rF8ZuC9N1PLUgHsicE-yExN3FN"
+    },
+    {
+      "episodio": "ep03_cashback_do_povo",
+      "data_publicacao": "2026-12-09",
+      "horario": "18:30",
+      "status": "na_fila_buffer",
+      "titulo": "O governo vai DEVOLVER imposto em 2027?! Como funciona o Cashback do Povo!",
+      "video_local": "episodios/ep03_cashback_do_povo/ep03_cashback_do_povo_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep03_cashback_do_povo/ep03_cashback_do_povo.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1GRAnjrLJVBmf-HTzU5NB1S6xDJrbBZm2",
+      "video_url": "https://drive.google.com/uc?export=download&id=1GRAnjrLJVBmf-HTzU5NB1S6xDJrbBZm2"
+    },
+    {
+      "episodio": "ep04_cinco_impostos_paozinho",
+      "data_publicacao": "2026-12-10",
+      "horario": "18:30",
+      "status": "na_fila_buffer",
+      "titulo": "Por que tinha 5 IMPOSTOS escondidos no seu pãozinho? O que muda em 2027!",
+      "video_local": "episodios/ep04_cinco_impostos_paozinho/ep04_cinco_impostos_paozinho_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep04_cinco_impostos_paozinho/ep04_cinco_impostos_paozinho.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1HCpA2EiVb0LG1SkrDqWi7yZm1TWCexI3",
+      "video_url": "https://drive.google.com/uc?export=download&id=1HCpA2EiVb0LG1SkrDqWi7yZm1TWCexI3"
+    },
+    {
+      "episodio": "ep05_aluguel_fake_news",
+      "data_publicacao": "2026-12-11",
+      "horario": "18:30",
+      "status": "na_fila_buffer",
+      "titulo": "O ALUGUEL vai subir 28% na Reforma Tributária?! A verdade sem fake news!",
+      "video_local": "episodios/ep05_aluguel_fake_news/ep05_aluguel_fake_news_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep05_aluguel_fake_news/ep05_aluguel_fake_news.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1P_-C6cVpa2JYx08K2jiOa79q0dTXYoAL",
+      "video_url": "https://drive.google.com/uc?export=download&id=1P_-C6cVpa2JYx08K2jiOa79q0dTXYoAL"
+    },
+    {
+      "episodio": "ep06_imposto_na_nota_fiscal",
+      "data_publicacao": "2026-12-12",
+      "horario": "18:30",
+      "status": "na_fila_buffer",
+      "titulo": "Prepare o coração: o imposto vai aparecer ESCANCARADO na nota fiscal!",
+      "video_local": "episodios/ep06_imposto_na_nota_fiscal/ep06_imposto_na_nota_fiscal_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep06_imposto_na_nota_fiscal/ep06_imposto_na_nota_fiscal.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1O-J6I658VqvEZebovG0p9jhpe4-ZJZNv",
+      "video_url": "https://drive.google.com/uc?export=download&id=1O-J6I658VqvEZebovG0p9jhpe4-ZJZNv"
+    },
+    {
+      "episodio": "ep07_maior_imposto_do_mundo",
+      "data_publicacao": "2026-12-13",
+      "horario": "18:30",
+      "status": "na_fila_buffer",
+      "titulo": "28% DE IMPOSTO?! O Brasil vai ter o MAIOR imposto sobre consumo do mundo?",
+      "video_local": "episodios/ep07_maior_imposto_do_mundo/ep07_maior_imposto_do_mundo_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep07_maior_imposto_do_mundo/ep07_maior_imposto_do_mundo.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1Gz7YYiwclfTJyfElm9LxjcyXMhOt9oq7",
+      "video_url": "https://drive.google.com/uc?export=download&id=1Gz7YYiwclfTJyfElm9LxjcyXMhOt9oq7"
+    },
+    {
+      "episodio": "ep08_ipva_jatinho_lancha",
+      "data_publicacao": "2026-12-14",
+      "horario": "18:30",
+      "status": "na_fila_buffer",
+      "titulo": "Você paga IPVA no carro velho e o JATINHO pagava ZERO?! A virada na Reforma Tributária!",
+      "video_local": "episodios/ep08_ipva_jatinho_lancha/ep08_ipva_jatinho_lancha_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep08_ipva_jatinho_lancha/ep08_ipva_jatinho_lancha.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "19pCGcT7_JvwKbcwARs_ul8MWUeL4yBzX",
+      "video_url": "https://drive.google.com/uc?export=download&id=19pCGcT7_JvwKbcwARs_ul8MWUeL4yBzX"
+    }
+  ]
+}

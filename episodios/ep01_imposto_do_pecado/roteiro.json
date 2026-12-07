@@ -1,0 +1,71 @@
+{
+  "episodio": "ep01_imposto_do_pecado",
+  "titulo": "A cerveja vai ficar mais cara em 2027? O famoso Imposto do Pecado!",
+  "descricao": "A carne escapou na Reforma Tributária, mas a cervejinha e o refrigerante caíram no Imposto Seletivo — o famoso Imposto do Pecado que começa em 2027! Entenda em 1 minuto o que entra nessa taxa extra.\n\n#ImpostoDoPecado #ReformaTributaria #ImpostoSeletivo #Churrasco #PagaENaoChora",
+  "fonte_legal": "Emenda Constitucional 132/2023, Lei Complementar 214/2025 e MP 1.399/2026 (Imposto Seletivo e Cesta Básica Nacional).",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+6%",
+      "pitch": "+14Hz",
+      "cor_selo": "#2E7D32",
+      "texto": "Aí sim, hein! A carne ficou sem imposto na Reforma Tributária! Finalmente o churrasco de domingo vai ficar barato, né?"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "-2%",
+      "pitch": "-10Hz",
+      "cor_selo": "#1B3B6F",
+      "texto": "Calma lá, campeão. Não comemora antes de passar no caixa. A picanha realmente escapou... mas a sua cerveja e o seu refrigerante caíram na malha do Imposto do Pecado."
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "-2%",
+      "pitch": "-10Hz",
+      "cor_selo": "#1B3B6F",
+      "texto": "A partir de 2027 começa a valer o Imposto Seletivo. O governo deu esse nome bonitinho na lei, mas o povo já apelidou de Imposto do Pecado: é uma taxa extra em cima de tudo que faz mal pra saúde ou pro meio ambiente."
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "-2%",
+      "pitch": "-10Hz",
+      "cor_selo": "#1B3B6F",
+      "texto": "Entram nessa conta cigarros, bebidas alcoólicas — sim, a cervejinha gelada do fim de semana —, bebidas açucaradas tipo refrigerante e até veículos mais poluentes."
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "-2%",
+      "pitch": "-10Hz",
+      "cor_selo": "#1B3B6F",
+      "texto": "A desculpa oficial é desestimular o consumo. Na prática, significa que você economiza no arroz, no feijão e na carne... mas o governo te espera sorrindo lá na geladeira de bebidas."
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+6%",
+      "pitch": "+14Hz",
+      "cor_selo": "#2E7D32",
+      "texto": "Peraí! Quer dizer que o churrasco de 2027 vai ter que ser com água da torneira?!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "-2%",
+      "pitch": "-10Hz",
+      "cor_selo": "#1B3B6F",
+      "texto": "Água não tem imposto do pecado... por enquanto. Salva esse vídeo, segue o Paga e Não Chora e manda no grupo do churrasco pra ninguém tomar susto no mercado!"
+    }
+  ]
+}

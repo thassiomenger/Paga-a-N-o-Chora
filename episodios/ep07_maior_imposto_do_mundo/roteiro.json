@@ -1,0 +1,47 @@
+{
+  "episodio": "ep07_maior_imposto_do_mundo",
+  "titulo": "28% DE IMPOSTO?! O Brasil vai ter o MAIOR imposto sobre consumo do mundo?",
+  "descricao": "A estimativa da alíquota padrão do novo imposto brasileiro gira entre 26,5% e 28% — uma das mais altas do planeta. Entenda em 1 minuto por que essa conta ficou tão salgada!\n\n#ImpostoBrasil #IVA #ReformaTributaria #Economia #PagaENaoChora",
+  "fonte_legal": "Emenda Constitucional 132/2023 e estimativas oficiais do Ministério da Fazenda na regulamentação da LC 214/2025 (alíquota de referência estimada entre 26,5% e 28%).",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "texto": "Vinte e oito por cento?! Eu acabei de ver na TV... quer dizer que o Brasil vai ser campeão mundial de imposto sobre consumo?!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "26,5% A 28%", "cor": "#E63946", "atraso": 1.0},
+      "texto": "Calma que tem explicação — e ela é bem brasileira. A estimativa da alíquota padrão realmente fica entre vinte e seis e meio e vinte e oito por cento, uma das mais altas do planeta."
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "CHUVA DE EXCEÇÕES", "cor": "#1B3B6F", "atraso": 1.2},
+      "texto": "E por que ficou tão alta? Simples: no papel, a reforma foi feita pra não aumentar o total de impostos do país. Só que na hora de votar no Congresso, um monte de setores pediu desconto ou imposto zero."
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "ALGUÉM PAGA A CONTA!", "cor": "#E63946", "atraso": 1.0},
+      "texto": "E na matemática não existe milagre: cada vez que um setor ganha desconto no imposto, a alíquota de todo o resto precisa subir pra fechar a conta."
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "texto": "Ou seja... é igual rachar a conta do rodízio quando metade da mesa só come salada e eu fico pagando a picanha dos outros..."
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "texto": "Parabéns, Zé, você acabou de resumir trezentas páginas de lei em uma frase. Compartilha com quem ainda não entendeu esse número e segue o Paga e Não Chora!"
+    }
+  ]
+}

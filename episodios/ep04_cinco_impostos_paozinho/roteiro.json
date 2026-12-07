@@ -1,0 +1,47 @@
+{
+  "episodio": "ep04_cinco_impostos_paozinho",
+  "titulo": "Por que tinha 5 IMPOSTOS escondidos no seu pãozinho? O que muda em 2027!",
+  "descricao": "O Brasil tinha 5 impostos diferentes sobre consumo que viravam uma bola de neve. A partir de 1º de janeiro de 2027, PIS e Cofins acabam de vez e começa o novo sistema! Entenda em 1 minuto.\n\n#ReformaTributaria #ImpostoUnico #CBS #IBS #PagaENaoChora",
+  "fonte_legal": "Emenda Constitucional 132/2023 e Lei Complementar 214/2025 (extinção de PIS/Cofins e entrada da CBS cheia em 1º de janeiro de 2027).",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "texto": "Socorro! Alguém me explica por que precisava de cinco impostos diferentes só pra eu vender um pãozinho aqui no mercadinho?! Eu vou enlouquecer!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "BOLA DE NEVE!", "cor": "#E63946", "atraso": 1.2},
+      "texto": "Porque o sistema antigo do Brasil era um labirinto feito pra confundir até contador, Seu Jorge. Tinha imposto federal, estadual, municipal... e o pior: imposto sendo cobrado em cima de outro imposto!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "5 VIRAM 2!", "cor": "#2E7D32", "atraso": 1.2},
+      "texto": "A Reforma Tributária junta cinco impostos antigos em apenas dois: a CBS, que vai pro Governo Federal, e o IBS, que vai pros Estados e Municípios. Tudo com regra parecida no país inteiro."
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "JANEIRO DE 2027", "cor": "#E63946", "atraso": 1.0},
+      "texto": "Dois mil e vinte e seis foi só o ano de teste nos sistemas. Agora, em primeiro de janeiro de 2027, acaba a brincadeira: PIS e Cofins somem de vez e entra a cobrança real do novo imposto federal."
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "texto": "Mas fala a verdade pro meu coração: isso quer dizer que eu vou pagar menos imposto ou só vou sofrer de um jeito mais organizado?!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "texto": "Mais simples, com certeza. Mais barato... depende do seu ramo. Segue o Paga e Não Chora porque nos próximos vídeos eu te mostro quem ganha e quem perde!"
+    }
+  ]
+}

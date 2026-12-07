@@ -1,0 +1,46 @@
+{
+  "episodio": "ep06_imposto_na_nota_fiscal",
+  "titulo": "Prepare o coração: o imposto vai aparecer ESCANCARADO na nota fiscal!",
+  "descricao": "Com o fim do imposto escondido no preço, a Reforma Tributária traz o chamado imposto por fora. Veja por que o cupom fiscal vai dar um choque de realidade no brasileiro!\n\n#NotaFiscal #ImpostoPorFora #ReformaTributaria #PagaENaoChora",
+  "fonte_legal": "Emenda Constitucional 132/2023 e Lei Complementar 214/2025 (princípio da transparência e cobrança por fora de IBS e CBS na nota fiscal).",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "texto": "Poxa, Seu Jorge, cem reais nessa compra hoje até que não doeu tanto... o problema é que meu salário já foi embora."
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "texto": "Cem reais nada, Zé! Olha esse cupom fiscal novo! Eu tô quase tendo um treco aqui no caixa — o cliente vai achar que eu tô roubando ele!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "IMPOSTO POR FORA!", "cor": "#E63946", "atraso": 1.2},
+      "texto": "Calma, Seu Jorge, na verdade isso te ajuda. Antes, o imposto vinha escondido dentro do preço e todo mundo xingava só o dono do mercadinho. Com a Reforma Tributária, o Brasil adota o imposto por fora."
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "TRANSPARÊNCIA TOTAL", "cor": "#1B3B6F", "atraso": 1.2},
+      "texto": "Igual nos Estados Unidos e na Europa, a nota fiscal vai mostrar separadinho: tanto foi pro produto de verdade, e tanto foi direto pro governo."
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "texto": "Quer dizer que agora eu vou ver estampado na minha cara quanto eu tô deixando pro governo toda vez que vou no mercado?"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "texto": "Exatamente. Vai doer? Vai. Mas pelo menos você sabe pra onde foi o seu dinheiro. Você prefere ver a verdade na nota ou viver na ilusão? Comenta aqui e segue o Paga e Não Chora!"
+    }
+  ]
+}

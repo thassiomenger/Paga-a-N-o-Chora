@@ -1,0 +1,7 @@
+google-genai
+pillow
+imageio-ffmpeg
+edge-tts
+google-api-python-client
+google-auth-oauthlib
+tzdata

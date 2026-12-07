@@ -1,0 +1,47 @@
+{
+  "episodio": "ep05_aluguel_fake_news",
+  "titulo": "O ALUGUEL vai subir 28% na Reforma Tributária?! A verdade sem fake news!",
+  "descricao": "Circulou no WhatsApp que todo aluguel vai levar 28% de imposto. Mentira! Veja exatamente quem fica de fora e quem entra na regra dos novos impostos sobre locação.\n\n#Aluguel #Imoveis #ReformaTributaria #FakeNews #PagaENaoChora",
+  "fonte_legal": "Lei Complementar 214/2025 (tributação de locação pessoa física apenas acima de 3 imóveis e receita anual superior a R$ 240 mil).",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "texto": "Acabou pra mim... mandaram no grupo da família que agora vai ter vinte e oito por cento de imposto no meu aluguel! Vou ter que morar debaixo da ponte..."
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "É FAKE NEWS!", "cor": "#E63946", "atraso": 1.0},
+      "texto": "Respira, Zé. Para de acreditar em corrente de WhatsApp antes de checar a lei aprovada."
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "ATÉ 3 IMÓVEIS: FORA!", "cor": "#2E7D32", "atraso": 1.4},
+      "texto": "A grande maioria dos donos de imóveis pessoa física NÃO vai pagar os novos impostos da Reforma Tributária no aluguel. Quem tem um, dois ou até três imóveis alugados continua igual era antes, só no Imposto de Renda normal."
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "carimbo": {"texto": "+3 IMÓVEIS E +R$ 240 MIL", "cor": "#E63946", "atraso": 1.2},
+      "texto": "O novo imposto só pega pessoa física que vive de aluguel em escala profissional: precisa ter mais de três imóveis alugados E faturar mais de duzentos e quarenta mil reais por ano com eles."
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "texto": "Ufa... então o dono da minha kitnet não tem desculpa na lei pra jogar vinte e oito por cento no meu boleto?"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "texto": "Desculpa na lei ele não tem. Se inventar essa moda, já manda esse vídeo no WhatsApp dele e segue o Paga e Não Chora!"
+    }
+  ]
+}

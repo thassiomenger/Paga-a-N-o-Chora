@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+client_secret*.json
+token*.json
+testes-voz/
+episodios/*/audios/
+episodios/*/audios_v2/
+episodios/*/cenas/
+episodios/*/*.wav
+episodios/*/*.mp4

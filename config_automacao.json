@@ -1,0 +1,26 @@
+{
+  "canal": "Paga e Não Chora",
+  "perfis": {
+    "youtube": "@pagaenaochoraoficial",
+    "instagram": "@pagaenaochoraoficial",
+    "tiktok": "@paga.e.no.chora"
+  },
+  "google_drive": {
+    "pasta_raiz_id": "1GkTWFsQ-N1OcMksphRfdkmnTxlywwYar",
+    "pasta_raiz_url": "https://drive.google.com/drive/folders/1GkTWFsQ-N1OcMksphRfdkmnTxlywwYar",
+    "em_revisao_id": "1wN94v3xncbvuedDMljoPNMYbZbeXT1WE",
+    "prontos_para_postar_id": "1rH1opMfsLLpFtn2ocT10DHXF7hemdBvN",
+    "publicados_id": "1kJ18mSzy5PmP3cwlRmRziRVIkFUzX49Z"
+  },
+  "buffer": {
+    "youtube_channel_id": "6b16e5ae5ead0a865d479932",
+    "instagram_channel_id": "6b16e7175ead0a865d47d544",
+    "tiktok_channel_id": "6b16e7a25ead0a865d47e97c",
+    "horario_fila": "18:30",
+    "fuso_horario": "America/Sao_Paulo"
+  },
+  "google_sheets": {
+    "fila_spreadsheet_id": "1TDaigbYQ5IO7TuuOir8Mbe4gviVzgOBUFH6yMLuloyI",
+    "fila_spreadsheet_url": "https://docs.google.com/spreadsheets/d/1TDaigbYQ5IO7TuuOir8Mbe4gviVzgOBUFH6yMLuloyI/edit"
+  }
+}
