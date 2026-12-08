@@ -131,6 +131,20 @@
       },
       "drive_file_id": "19pCGcT7_JvwKbcwARs_ul8MWUeL4yBzX",
       "video_url": "https://drive.google.com/uc?export=download&id=19pCGcT7_JvwKbcwARs_ul8MWUeL4yBzX"
+    },
+    {
+      "episodio": "ep09_heranca_itcmd",
+      "data_publicacao": "2026-12-15",
+      "horario": "18:30",
+      "status": "em_revisao",
+      "titulo": "Herança mais cara? O que muda no IMPOSTO DA HERANÇA (ITCMD)!",
+      "video_local": "episodios/ep09_heranca_itcmd/ep09_heranca_itcmd_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep09_heranca_itcmd/ep09_heranca_itcmd.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      }
     }
   ]
 }

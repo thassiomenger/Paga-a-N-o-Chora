@@ -1,0 +1,92 @@
+{
+  "episodio": "ep09_heranca_itcmd",
+  "titulo": "Herança mais cara? O que muda no IMPOSTO DA HERANÇA (ITCMD)!",
+  "descricao": "A Reforma Tributária e a LC 227/2026 mudaram as regras do imposto sobre heranças e doações em todo o Brasil. Descubra o que realmente muda no bolso da família, o que é fake news e o que ficou fora da mordida!\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023 (art. 155, § 1º, VI, CF), LC 227/2026 (normas gerais do ITCMD), Resolução do Senado nº 9/1992 e STF Tema 1.214",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Outraged, shocked, loud and indignant Brazilian Portuguese older male voice, urgent punchy delivery in the first 3 seconds",
+      "carimbo": {
+        "texto": "IMPOSTO NO CAIXÃO?!",
+        "cor": "#E63946",
+        "atraso": 0.4
+      },
+      "texto": "Peraí! Eu trabalhei a vida inteira pra quitar minha casinha e, quando eu morrer, o governo vai morder até oito por cento da herança dos meus filhos?!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Confident, cynical, sharp-tongued Brazilian Portuguese male voice, sarcastic bureaucratic tone",
+      "carimbo": {
+        "texto": "ATÉ 8% PROGRESSIVO",
+        "cor": "#1B3B6F",
+        "atraso": 0.5
+      },
+      "texto": "Calma, Seu Jorge! O ITCMD sobre herança e doação já existia. Com a Reforma e a LC duzentos e vinte e sete, todo estado agora é obrigado a usar faixas progressivas, podendo chegar ao teto de oito por cento!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Alert, exasperated, fast-paced Brazilian Portuguese male voice explaining a frustrating catch",
+      "carimbo": {
+        "texto": "VALOR DE MERCADO!",
+        "cor": "#D97706",
+        "atraso": 0.5
+      },
+      "texto": "E o golpe dói mais na conta: a lei travou a cobrança pelo valor de mercado! Acabou o truque de declarar imóvel ou empresa familiar pelo valor antigo do papel!"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Smug, amused, biting Brazilian Portuguese male voice catching a loophole",
+      "carimbo": {
+        "texto": "SOMA AS DOAÇÕES!",
+        "cor": "#E63946",
+        "atraso": 0.5
+      },
+      "texto": "E quem tentava burlar doando aos pouquinhos pra pagar menos se deu mal: a lei nova manda somar as doações seguidas entre as mesmas pessoas no prazo do estado pra subir a alíquota!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Reassuring, clear, energetic Brazilian Portuguese male voice busting fake news",
+      "carimbo": {
+        "texto": "VGBL FICOU FORA!",
+        "cor": "#2E7D32",
+        "atraso": 0.5
+      },
+      "texto": "Mas calma com a fake news: não sobe sozinho em dois mil e vinte e sete, porque depende de lei de cada estado! E previdência privada, como VGBL e PGBL, ficou fora da cobrança!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Exhausted, darkly humorous, exasperated Brazilian Portuguese older male voice",
+      "carimbo": {
+        "texto": "SEM SOSSEGO!",
+        "cor": "#D97706",
+        "atraso": 0.4
+      },
+      "texto": "Ou seja, hoje em dia nem pra descansar em paz dá sem chamar o contador!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Cheeky, punchy, theatrical Brazilian Portuguese male voice closing the show",
+      "carimbo": {
+        "texto": "PAGA E NÃO CHORA!",
+        "cor": "#E63946",
+        "atraso": 0.4
+      },
+      "texto": "Do berço ao inventário, Seu Jorge! Segue o Paga e Não Chora pra não chorar!"
+    }
+  ]
+}
