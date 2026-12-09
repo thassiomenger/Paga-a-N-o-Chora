@@ -1,0 +1,92 @@
+{
+  "episodio": "ep10_split_payment_pix_cartao",
+  "titulo": "IMPOSTO MORDIDO NA HORA DO PIX?! O Split Payment em 2027!",
+  "descricao": "Com o Split Payment da Reforma Tributária, o banco vai separar o imposto direto no pagamento antes mesmo do dinheiro cair na conta do vendedor. Descubra o que começa em 2027 e quem escapa dessa mordida automática!\n\n#ReformaTributaria #Impostos #PagaENaoChora #SplitPayment",
+  "fonte_legal": "EC 132/2023, LC 214/2025 (arts. 31 a 36 e 41) e Decreto 12.955/2026 (art. 33)",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, urgent, high-energy Brazilian Portuguese male voice, wide-eyed disbelief, fast punchy delivery for a social media hook",
+      "carimbo": {
+        "texto": "MORDIDA NA HORA!",
+        "cor": "#E63946",
+        "atraso": 0.4
+      },
+      "texto": "Segura o celular! O governo criou um sistema em que o imposto é mordido NA HORA do Pix ou do cartão, antes mesmo do dinheiro cair na conta!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Smug, sarcastic, authoritative deep Brazilian Portuguese male voice, amused villainous chuckle",
+      "carimbo": {
+        "texto": "SPLIT PAYMENT",
+        "cor": "#1B3B6F",
+        "atraso": 0.5
+      },
+      "texto": "Chama Split Payment, na Lei Complementar 214 e no decreto de 2026! Quando o cliente paga a venda, o banco já fatia a CBS e o IBS direto pro Fisco!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Outraged, exasperated middle-aged Brazilian Portuguese male shopkeeper voice, complaining loudly with dramatic disbelief",
+      "carimbo": {
+        "texto": "CADÊ MEU CAIXA?!",
+        "cor": "#D97706",
+        "atraso": 0.4
+      },
+      "texto": "Peraí, Leão! Eu vendia hoje, girava a loja com a grana e só pagava a guia no mês seguinte! Agora o banco virou teu dedo-duro automático?!"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Confident, cynical, explanatory Brazilian Portuguese male voice, crisp and slightly mocking",
+      "carimbo": {
+        "texto": "AOS POUCOS EM 2027",
+        "cor": "#E63946",
+        "atraso": 0.5
+      },
+      "texto": "Virou, Seu Jorge! Acabou a folga de caixa e o jeitinho na nota. Começa em 2027 aos poucos, opcional entre empresas no boleto, TED e Pix, antes dos cartões e do varejo!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Clear, reassuring yet sharp Brazilian Portuguese male voice, brisk informative tone",
+      "carimbo": {
+        "texto": "PIX DO CHURRASCO SALVO",
+        "cor": "#2E7D32",
+        "atraso": 0.4
+      },
+      "texto": "Calma: o seu Pix pro churrasco do amigo não entra nisso! É só pra vendas com nota fiscal. Mas fica esperto no Simples Nacional..."
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sharp, sly, matter-of-fact deep Brazilian Portuguese male voice",
+      "carimbo": {
+        "texto": "SIMPLES HÍBRIDO",
+        "cor": "#1B3B6F",
+        "atraso": 0.5
+      },
+      "texto": "...quem fica no Simples puro segue pagando no DAS, mas quem optar pelo regime híbrido pra gerar crédito pras empresas entra na mordida automática!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Sardonic, defeated yet punchy Brazilian Portuguese male voice, comedic exasperation for the outro",
+      "carimbo": {
+        "texto": "PAGA E NÃO CHORA!",
+        "cor": "#E63946",
+        "atraso": 0.6
+      },
+      "texto": "Resumindo: você mal digita a senha do Pix e o Leão já deu o bote! Já manda esse vídeo pro comerciante que ainda acha que 2027 vai ser igual!"
+    }
+  ]
+}

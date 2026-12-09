@@ -145,6 +145,20 @@
         "instagram": false,
         "tiktok": false
       }
+    },
+    {
+      "episodio": "ep10_split_payment_pix_cartao",
+      "data_publicacao": "2026-12-16",
+      "horario": "18:30",
+      "status": "em_revisao",
+      "titulo": "IMPOSTO MORDIDO NA HORA DO PIX?! O Split Payment em 2027!",
+      "video_local": "episodios/ep10_split_payment_pix_cartao/ep10_split_payment_pix_cartao_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep10_split_payment_pix_cartao/ep10_split_payment_pix_cartao.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      }
     }
   ]
 }
