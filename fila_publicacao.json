@@ -159,6 +159,20 @@
         "instagram": false,
         "tiktok": false
       }
+    },
+    {
+      "episodio": "ep11_remedios_imposto_zero",
+      "data_publicacao": "2026-12-17",
+      "horario": "18:30",
+      "status": "em_revisao",
+      "titulo": "REMÉDIO COM IMPOSTO ZERO EM 2027?! O que a farmácia NÃO te conta!",
+      "video_local": "episodios/ep11_remedios_imposto_zero/ep11_remedios_imposto_zero_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep11_remedios_imposto_zero/ep11_remedios_imposto_zero.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      }
     }
   ]
 }

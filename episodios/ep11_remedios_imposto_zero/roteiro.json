@@ -1,0 +1,80 @@
+{
+  "episodio": "ep11_remedios_imposto_zero",
+  "titulo": "REMÉDIO COM IMPOSTO ZERO EM 2027?! O que a farmácia NÃO te conta!",
+  "descricao": "Prometeram remédio com imposto zero em 2027, mas a conta da farmácia tem letras miúdas na Reforma Tributária. Descubra o que realmente zera, o que cai 60% e a pegadinha dos suplementos!\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023, LC 214/2025 (arts. 133 e 146, alterada pela LC 227/2026) e PRS 76/2026 do Senado Federal",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, fast-paced energetic Brazilian Portuguese male voice, outraged consumer tone at a pharmacy counter",
+      "carimbo": {
+        "texto": "IMPOSTO ZERO?!",
+        "cor": "#E63946",
+        "atraso": 0.4
+      },
+      "texto": "Peraí! Me prometeram REMÉDIO COM IMPOSTO ZERO em 2027, e por que essa conta da farmácia ainda tá me deixando mais doente que a própria gripe?!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, sharp, authoritative Brazilian Portuguese male voice, cynical tax-lion explaining the fine print",
+      "carimbo": {
+        "texto": "SÓ LISTA GRAVE!",
+        "cor": "#1B3B6F",
+        "atraso": 0.5
+      },
+      "texto": "Abaixa a febre, Zé! Pela Lei Complementar 214, imposto zero no IBS e na CBS não vale pro seu antigripal! Só zera para câncer, diabetes, coração, HIV, doenças raras, vacinas e Farmácia Popular."
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Relieved at first, then worried and questioning Brazilian Portuguese older male voice, retiree worried about medicine costs",
+      "carimbo": {
+        "texto": "CBS DE 10,4%!",
+        "cor": "#D97706",
+        "atraso": 0.5
+      },
+      "texto": "Ufa, então meu remédio da pressão tá salvo! Mas e o analgésico da coluna e a fórmula manipulada? Vão pagar inteiro os dez vírgula quatro por cento da CBS?"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Clever, didactic yet biting Brazilian Portuguese male voice, emphasizing the trap at the end",
+      "carimbo": {
+        "texto": "60% DE DESCONTO!",
+        "cor": "#2E7D32",
+        "atraso": 0.5
+      },
+      "texto": "Calma, Seu Jorge! Todo medicamento registrado na Anvisa ou manipulado leva sessenta por cento de desconto no imposto! Mas cuidado com a pegadinha: vitamina e suplemento alimentar pagam a alíquota cheia!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Frustrated, ironic, fast-paced Brazilian Portuguese male voice delivering a cold reality check",
+      "carimbo": {
+        "texto": "ICMS ATÉ 2032!",
+        "cor": "#E63946",
+        "atraso": 0.5
+      },
+      "texto": "Só tem um detalhe amargo pra janeiro de 2027: a CBS entra, mas o ICMS dos estados continua mordendo até 2032! E a CMED ainda tá montando a tabela dupla de preços!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Dryly humorous, punchy, conclusive Brazilian Portuguese male voice with strong channel sign-off",
+      "carimbo": {
+        "texto": "PAGA E NÃO CHORA!",
+        "cor": "#1B3B6F",
+        "atraso": 0.4
+      },
+      "texto": "Resumo da bula: remédio de doença grave zera o imposto federal já em 2027, mas o desconto total só vem em 2033! Até lá... paga e não chora! Já segue o canal!"
+    }
+  ]
+}
