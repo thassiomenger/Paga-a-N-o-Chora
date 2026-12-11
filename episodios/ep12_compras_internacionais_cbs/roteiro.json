@@ -1,0 +1,80 @@
+{
+  "episodio": "ep12_compras_internacionais_cbs",
+  "titulo": "A TAXA DAS BLUSINHAS VOLTOU?! O que muda na Shein e Shopee em 2027!",
+  "descricao": "O Imposto de Importação até 50 dólares zerou em 2026, mas a CBS de 10,5% aprovada pelo Senado estreia em janeiro de 2027 direto no carrinho internacional!\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023; LC 214/2025 (arts. 65, 69, 95, 96 e 347); Lei 15.502/2026; Resolução do Senado Federal nº 61/2026",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, fast-paced Brazilian Portuguese male voice, opening with urgent disbelief",
+      "carimbo": {
+        "texto": "VOLTOU DISFARÇADA!",
+        "cor": "#E63946",
+        "atraso": 0.45
+      },
+      "texto": "Achou que a taxa das blusinhas morreu? Olha o carrinho da Shein em janeiro de 2027! O governo zerou o imposto de importação, mas a Reforma Tributária mandou a conta por outro caminho!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Confused, hopeful older Brazilian Portuguese male voice, questioning warmly",
+      "carimbo": {
+        "texto": "ATÉ US$ 50 = 0% II",
+        "cor": "#D97706",
+        "atraso": 0.7
+      },
+      "texto": "Peraí, Zé! A lei de 2026 não zerou os vinte por cento até cinquenta dólares no Remessa Conforme? Estão inventando boato pra assustar o povo de novo?"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, smug, authoritative Brazilian Portuguese male voice, explaining cold legal reality with dark humor",
+      "carimbo": {
+        "texto": "LC 214: ART. 96",
+        "cor": "#1B3B6F",
+        "atraso": 0.6
+      },
+      "texto": "Calma, Seu Jorge! O Imposto de Importação segue zerado até cinquenta dólares, sim. Só que em janeiro estreia a CBS e o IBS de transição, e eles mordem até encomenda gringa!"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sharp, triumphant, bureaucratic Brazilian Portuguese male voice delivering bad news with a grin",
+      "carimbo": {
+        "texto": "10,5% NO CHECKOUT!",
+        "cor": "#E63946",
+        "atraso": 0.5
+      },
+      "texto": "O Senado acabou de cravar a CBS em dez vírgula cinco por cento pra 2027! Na prática, são dez vírgula quatro de CBS mais zero vírgula um de IBS direto no checkout da Shopee, Shein e AliExpress!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Outraged, exasperated Brazilian Portuguese male voice doing quick angry math",
+      "carimbo": {
+        "texto": "R$ 250 -> R$ 271!",
+        "cor": "#E63946",
+        "atraso": 0.7
+      },
+      "texto": "Faz a conta! Numa comprinha de duzentos reais, com o ICMS você já pagava duzentos e cinquenta. Com mais dez e meio por cento, pula pra duzentos e setenta e um — e os estados ainda querem ICMS sobre a CBS!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Cynical, witty, punchy Brazilian Portuguese male voice closing with a sharp punchline and call to action",
+      "carimbo": {
+        "texto": "PAGA E NÃO CHORA!",
+        "cor": "#1B3B6F",
+        "atraso": 0.5
+      },
+      "texto": "A plataforma estrangeira já recolhe tudo antes mesmo do pacote embarcar! A taxa das blusinhas não voltou — ela só trocou de CPF. Já segue o canal e manda pra quem vive de carrinho cheio!"
+    }
+  ]
+}

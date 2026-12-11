@@ -173,6 +173,20 @@
         "instagram": false,
         "tiktok": false
       }
+    },
+    {
+      "episodio": "ep12_compras_internacionais_cbs",
+      "data_publicacao": "2026-12-18",
+      "horario": "18:30",
+      "status": "em_revisao",
+      "titulo": "A TAXA DAS BLUSINHAS VOLTOU?! O que muda na Shein e Shopee em 2027!",
+      "video_local": "episodios/ep12_compras_internacionais_cbs/ep12_compras_internacionais_cbs_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep12_compras_internacionais_cbs/ep12_compras_internacionais_cbs.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      }
     }
   ]
 }
