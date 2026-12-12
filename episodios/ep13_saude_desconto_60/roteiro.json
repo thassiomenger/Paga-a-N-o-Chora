@@ -1,0 +1,92 @@
+{
+  "episodio": "ep13_saude_desconto_60",
+  "titulo": "60% DE DESCONTO NO MÉDICO E PLANO DE SAÚDE EM 2027?! Calma que tem pegadinha!",
+  "descricao": "O Senado cravou a alíquota da CBS para 2027 e muita gente achou que consulta e plano de saúde iam cair 60%. Veja a conta real sem maquiagem!\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023, LC 214/2025 (arts. 127, 130, 234 a 243, 347 e Anexo III) e Resolução SF nº 61/2026",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Explosive, shocked, indignant Brazilian Portuguese male voice, fast urgent hook in the first two seconds, dramatic rising pitch",
+      "carimbo": {
+        "texto": "60% OFF?!",
+        "cor": "#E63946",
+        "atraso": 0.45
+      },
+      "texto": "PARA TUDO! Seu médico, seu dentista e o plano de saúde vão cair sessenta por cento em 2027?! Se você acreditou nisso, segura o coração que lá vem boleto!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, sharp, dryly amused Brazilian Portuguese male voice, authoritative yet cynical tone, crisp emphasis on numbers",
+      "carimbo": {
+        "texto": "CBS 10,5%!",
+        "cor": "#1B3B6F",
+        "atraso": 0.5
+      },
+      "texto": "Pois é! O Senado acabou de fixar a nova CBS de 2027 em dez vírgula cinco por cento, que na prática entra em dez vírgula quatro. Mas os sessenta por cento são desconto no imposto, não no preço!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Hopeful, slightly naive, confused older Brazilian Portuguese male voice, warm conversational intonation ending in a questioning pitch",
+      "carimbo": {
+        "texto": "VAI BAIXAR?",
+        "cor": "#D97706",
+        "atraso": 0.4
+      },
+      "texto": "Ué, Leão, mas se cortou sessenta por cento do imposto da saúde, minha consulta particular não vai ficar bem mais barata?!"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Blunt, biting, acidly didactic Brazilian Portuguese male voice, punching each percentage clearly like delivering bad news",
+      "carimbo": {
+        "texto": "4,2% > 3,65%",
+        "cor": "#E63946",
+        "atraso": 0.5
+      },
+      "texto": "Faz a conta! Pagar quarenta por cento da CBS de 2027 mais o IBS teste já dá quatro vírgula dois por cento. Antes, muita clínica pagava três vírgula sessenta e cinco de PIS e Cofins. E o ISS continua inteiro até 2029!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Frustrated, exasperated, fast-paced Brazilian Portuguese male voice, fed-up taxpayer energy",
+      "carimbo": {
+        "texto": "SEM CRÉDITO!",
+        "cor": "#2E7D32",
+        "atraso": 0.45
+      },
+      "texto": "E pior: médico, enfermeiro e recepcionista não geram crédito tributário pra clínica abater! Já quem está no Simples Nacional continua no DAS normal, sem esse desconto!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Worried, anxious, comical older Brazilian Portuguese male voice, protective about his wallet and his dog",
+      "carimbo": {
+        "texto": "E O PLANO?!",
+        "cor": "#D97706",
+        "atraso": 0.35
+      },
+      "texto": "E meu plano de saúde — e o plano do meu cachorro?! Vão escapar dessa?!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Gleefully cynical, punchy closing Brazilian Portuguese male voice, finishing with a cold comedic mic-drop catchphrase",
+      "carimbo": {
+        "texto": "PET SÓ 30%!",
+        "cor": "#E63946",
+        "atraso": 0.5
+      },
+      "texto": "O plano humano tem os sessenta por cento só sobre a margem da operadora, sem milagre na mensalidade. E o plano do seu pet só ganhou trinta por cento! Cuida do coração pra não infartar... paga e não chora!"
+    }
+  ]
+}

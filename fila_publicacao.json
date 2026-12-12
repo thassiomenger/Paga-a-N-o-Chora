@@ -187,6 +187,20 @@
         "instagram": false,
         "tiktok": false
       }
+    },
+    {
+      "episodio": "ep13_saude_desconto_60",
+      "data_publicacao": "2026-12-19",
+      "horario": "18:30",
+      "status": "em_revisao",
+      "titulo": "60% DE DESCONTO NO MÉDICO E PLANO DE SAÚDE EM 2027?! Calma que tem pegadinha!",
+      "video_local": "episodios/ep13_saude_desconto_60/ep13_saude_desconto_60_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep13_saude_desconto_60/ep13_saude_desconto_60.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      }
     }
   ]
 }
