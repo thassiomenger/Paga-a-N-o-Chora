@@ -1,0 +1,92 @@
+{
+  "episodio": "ep14_profissionais_liberais_30",
+  "titulo": "DESCONTO DE 30% QUE DOBRA O IMPOSTO?! A pegadinha de 2027 pros autônomos!",
+  "descricao": "Advogados, engenheiros, contadores e mais 15 profissões ganharam desconto de 30% na Reforma Tributária, mas a conta da CBS em 2027 pode quase dobrar. Entenda as regras do art. 127 da LC 214/2025 e como isso pesa no seu bolso!\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023, LC 214/2025 (arts. 41 e 127) e Resolução do Senado Federal (PRS 76/2026)",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, fast-paced energetic Brazilian Portuguese male voice, reacting in disbelief right away",
+      "carimbo": {
+        "texto": "DOBROU?!",
+        "cor": "#E63946",
+        "atraso": 0.45
+      },
+      "texto": "Desconto de trinta por cento no imposto em 2027 que FAZ A CONTA DOBRAR?! Advogado, contador, engenheiro e até o veterinário caíram nessa!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Cynical, smug, articulate Brazilian Portuguese deep male voice explaining cold legal facts with dark humor",
+      "carimbo": {
+        "texto": "ART. 127 NA LEI!",
+        "cor": "#1B3B6F",
+        "atraso": 0.55
+      },
+      "texto": "É matemática tributária! O artigo 127 da Lei Complementar 214 deu trinta por cento de desconto pra dezoito profissões de conselho, como arquiteto, economista e personal trainer."
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Stressed, exasperated, expressive Brazilian Portuguese middle-aged male voice complaining about rising taxes",
+      "carimbo": {
+        "texto": "CBS DE 10,4%!",
+        "cor": "#D97706",
+        "atraso": 0.5
+      },
+      "texto": "Só esqueceram o resto da conta! No Lucro Presumido eu pagava três vírgula sessenta e cinco de PIS e Cofins. Em 2027, entra a CBS de dez vírgula quatro!"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, deadpan Brazilian Portuguese deep male voice delivering a brutal financial punchline",
+      "carimbo": {
+        "texto": "7,28% SEM CRÉDITO!",
+        "cor": "#E63946",
+        "atraso": 0.45
+      },
+      "texto": "Mesmo com trinta por cento de desconto, você paga sete vírgula vinte e oito! É o dobro — e folha de pagamento não gera crédito!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Alert, warning, indignant Brazilian Portuguese male voice exposing a hidden legal trap",
+      "carimbo": {
+        "texto": "PERDEU O DESCONTO!",
+        "cor": "#E63946",
+        "atraso": 0.5
+      },
+      "texto": "E tem pegadinha no CNPJ: colocou sócio investidor ou outra empresa na sociedade? Perde o desconto na hora e paga tudo cheio!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Skeptical, anxious, hurried Brazilian Portuguese male voice weighing a tough business dilemma",
+      "carimbo": {
+        "texto": "SIMPLES HÍBRIDO!",
+        "cor": "#2E7D32",
+        "atraso": 0.45
+      },
+      "texto": "Só escapa quem ficar no Simples Nacional — mas se atender empresa, ainda cai no dilema do regime híbrido!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Ironic, resigned yet punchy Brazilian Portuguese male voice wrapping up directly to the viewer",
+      "carimbo": {
+        "texto": "PAGA E NÃO CHORA!",
+        "cor": "#D97706",
+        "atraso": 0.5
+      },
+      "texto": "No fim, quem paga a obra, o advogado ou a consulta do pet é você. Manda esse vídeo pro amigo autônomo que ainda tá comemorando!"
+    }
+  ]
+}
