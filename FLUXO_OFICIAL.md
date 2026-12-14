@@ -19,7 +19,7 @@
 
 ## 3. Linha de Produção por Episódio (~R$ 0,30/vídeo)
 1. **Checagem legal obrigatória** (Emenda Constitucional 132/2023, Lei Complementar 214/2025 e normas vigentes de 2026/2027).
-2. **Roteiro** usando pelo menos 2 dos 3 personagens fixos (sem ultrapassar 2 falas seguidas apenas do Leão sem corte de reação):
+2. **Roteiro** de **50s a 58s** (Fase 1 de crescimento; subir para 62–66s quando o TikTok se aproximar de 10k seguidores) usando pelo menos 2 dos 3 personagens fixos (sem ultrapassar 2 falas seguidas apenas do Leão sem corte de reação):
    * **Gancho apelativo obrigatório (0–3s):** Os primeiros **2 a 3 segundos** precisam prender a atenção imediatamente com choque de realidade, indignação direta ("você paga X enquanto...") ou promessa/loop aberto + carimbo visual de impacto logo na Cena 1 (`atraso: 0.2`–`0.35`).
    * **CTA final binário:** fechar provocando resposta curta/debate ou envio por DM.
    * 🦁 **Leão Sincericida** (`Orus` — imponente e debochado)

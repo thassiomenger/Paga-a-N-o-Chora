@@ -75,7 +75,7 @@ def generate_script_and_prompts(client: genai.Client, fila: dict, next_ep_num: i
 
     prompt = (
         "Você é o roteirista-chefe e pesquisador jurídico do canal brasileiro 'Paga e Não Chora' "
-        "(humor ácido sobre impostos e Reforma Tributária do Brasil em vídeos curtos 9:16 de ~1m15s).\n\n"
+        "(humor ácido sobre impostos e Reforma Tributária do Brasil em vídeos curtos 9:16 de 50 a 58 segundos — Fase 1 de crescimento).\n\n"
         f"Episódios já produzidos (NÃO repita nenhum destes temas):\n{chr(10).join(covered)}\n\n"
         "TAREFA:\n"
         "1. Use o Google Search para escolher UM tema inédito, muito relevante para o bolso do brasileiro comum "
@@ -84,11 +84,11 @@ def generate_script_and_prompts(client: genai.Client, fila: dict, next_ep_num: i
         "serviços médicos e planos de saúde, medicamentos com imposto zero/60%, herança/ITCMD progressivo, "
         "compras internacionais/importação, Simples Nacional, transporte/passagem, educação, etc.).\n"
         "2. Cheque os fatos legais reais antes de escrever.\n"
-        "3. Crie o roteiro completo com duração falada de ~70 a 85 segundos (6 a 7 falas cobrindo 6 cenas: cena_01.jpg a cena_06.jpg).\n"
+        "3. Crie o roteiro completo com duração falada entre 50 e 58 segundos (~115 a 135 palavras no total, 6 falas curtas e ágeis cobrindo cena_01.jpg a cena_06.jpg).\n"
         "4. REGRA OBRIGATÓRIA DE GANCHO APELATIVO: A fala 1 (cena_01.jpg) precisa prender quem está rolando o feed "
-        "nos primeiros 2 a 3 segundos com choque de realidade ou indignação direta, usando 'style_override' expressivo "
-        "e 'carimbo' com 'atraso' entre 0.4 e 0.6.\n"
-        "5. Use pelo menos 2 dos 3 personagens oficiais:\n"
+        "nos primeiros 2 a 3 segundos com choque de realidade ou indignação direta, usando 'style_override' expressivo/indignado "
+        "e 'carimbo' com 'atraso' entre 0.2 e 0.35.\n"
+        "5. Use pelo menos 2 dos 3 personagens oficiais (NUNCA coloque mais de 2 falas seguidas apenas do 'LEÃO SINCERICIDA' sem uma reação curta do 'ZÉ DO BOLETO' ou 'SEU JORGE' para quebrar a monotonia) e feche a última fala com uma pergunta curta binária ou CTA de envio por DM:\n"
         "   - 'LEÃO SINCERICIDA' (cor_selo '#1B3B6F')\n"
         "   - 'ZÉ DO BOLETO' (cor_selo '#2E7D32')\n"
         "   - 'SEU JORGE' (cor_selo '#D97706')\n"
@@ -99,6 +99,10 @@ def generate_script_and_prompts(client: genai.Client, fila: dict, next_ep_num: i
         "{\n"
         f'  "slug": "{ep_prefix}tema_em_snake_case",\n'
         '  "titulo": "Título chamativo do vídeo",\n'
+        '  "gancho_topo": "FRASE CURTA DE 2 A 4 PALAVRAS!",\n'
+        '  "highlights_red": ["palavra1", "palavra2", "palavra3", "palavra4", "palavra5"],\n'
+        '  "cta_comentario": "Pergunta curta e direta para a 1ª linha do Instagram Reels? Comenta aqui 👇",\n'
+        '  "palavras_busca_tiktok": ["reforma tributaria 2027", "termo especifico do tema", "impostos 2027"],\n'
         '  "descricao": "Descrição curta de 2 frases.\\n\\n#ReformaTributaria #Impostos #PagaENaoChora",\n'
         '  "fonte_legal": "EC 132/2023 e LC 214/2025 (...)",\n'
         '  "falas": [\n'
@@ -107,7 +111,7 @@ def generate_script_and_prompts(client: genai.Client, fila: dict, next_ep_num: i
         '      "personagem": "ZÉ DO BOLETO",\n'
         '      "cor_selo": "#2E7D32",\n'
         '      "style_override": "Shocked, indignant, energetic Brazilian Portuguese male voice...",\n'
-        '      "carimbo": {"texto": "CARIMBO CURTO!", "cor": "#E63946", "atraso": 0.4},\n'
+        '      "carimbo": {"texto": "CARIMBO CURTO!", "cor": "#E63946", "atraso": 0.25},\n'
         '      "texto": "..."\n'
         '    }\n'
         '  ],\n'
@@ -239,6 +243,10 @@ def main() -> None:
     roteiro = {
         "episodio": slug,
         "titulo": plan_data["titulo"],
+        "gancho_topo": plan_data.get("gancho_topo", ""),
+        "highlights_red": plan_data.get("highlights_red", []),
+        "cta_comentario": plan_data.get("cta_comentario", ""),
+        "palavras_busca_tiktok": plan_data.get("palavras_busca_tiktok", []),
         "descricao": plan_data["descricao"],
         "fonte_legal": plan_data["fonte_legal"],
         "falas": plan_data["falas"],
