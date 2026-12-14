@@ -18,7 +18,7 @@ VOZES_OFICIAIS = {
     },
     "ZÉ DO BOLETO": {
         "voice": "Puck",
-        "style": "Melancholic, tired, slightly sad and defeated everyday Brazilian Portuguese male voice, speaking as if exhausted from paying bills every month.",
+        "style": "Indignant, expressive, frustrated everyday Brazilian Portuguese male voice, punchy and energetic as if fed up with paying absurd bills and taxes every month.",
     },
     "SEU JORGE": {
         "voice": "Algenib",

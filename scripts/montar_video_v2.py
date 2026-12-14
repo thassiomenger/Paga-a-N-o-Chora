@@ -11,12 +11,17 @@ from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1080, 1920
 FPS = 30
-PAUSE_BETWEEN_LINES = 0.28
+PAUSE_BETWEEN_LINES = 0.10
 
 HIGHLIGHT_RED = {
-    "imposto", "pecado", "seletivo", "2027", "taxa", "extra",
+    "imposto", "impostos", "pecado", "seletivo", "2027", "taxa", "extra",
     "cerveja", "cervejinha", "refrigerante", "cigarros", "governo",
-    "poluentes", "susto", "paga", "chora"
+    "poluentes", "susto", "paga", "chora", "zero", "grátis", "caro", "cara",
+    "subir", "fake", "news", "golpe", "salário", "boleto", "boletos",
+    "aluguel", "carne", "picanha", "nota", "ipva", "jatinho", "iate",
+    "lancha", "bilionário", "28", "100", "60", "dinheiro", "multa",
+    "receita", "quebrar", "desconto", "remédio", "remédios", "pix",
+    "uber", "ifood", "mei", "simples"
 }
 
 # Optional comic stamp slams per scene index (1-based)
@@ -111,7 +116,7 @@ def generate_sfx_track(out_wav, total_dur, sfx_events, sr=44100):
         wf.setframerate(sr)
         wf.writeframes(pcm.tobytes())
 
-def draw_comic_stamp(overlay, text, color_rgb, t_since_slam, font_stamp):
+def draw_comic_stamp(overlay, text, color_rgb, t_since_slam, font_stamp, base_y=135):
     if t_since_slam < 0:
         return
     # Slam scale animation: starts huge (1.9x) and snaps down to 1.0x in 0.14s
@@ -144,11 +149,27 @@ def draw_comic_stamp(overlay, text, color_rgb, t_since_slam, font_stamp):
         rotated = rotated.resize((nw, nh), Image.Resampling.BILINEAR)
 
     px = (W - rotated.width) // 2
-    py = 135 - (rotated.height - 180) // 2
+    py = base_y - (rotated.height - 180) // 2
     overlay.alpha_composite(rotated, (px, max(40, py)))
 
-def render_scene_frame(base_img, t_local, seg_dur, zoom_in, speaker, badge_color, chunk_words, active_word_idx, global_progress, stamp_cfg, font_sub, font_badge, font_wm, font_stamp):
+def draw_top_hook_banner(draw, text, font_hook):
+    hook_text = text.upper()
+    hb = draw.textbbox((0, 0), hook_text, font=font_hook)
+    hw, hh = hb[2] - hb[0], hb[3] - hb[1]
+    pad_x, pad_y = 32, 16
+    box_w = min(W - 80, hw + pad_x * 2)
+    bx1 = (W - box_w) // 2
+    by1 = 115
+    bx2 = bx1 + box_w
+    by2 = by1 + hh + pad_y * 2
+    draw.rounded_rectangle([(bx1 + 5, by1 + 5), (bx2 + 5, by2 + 5)], radius=14, fill=(17, 17, 17, 230))
+    draw.rounded_rectangle([(bx1, by1), (bx2, by2)], radius=14, fill=(255, 209, 0, 250), outline=(17, 17, 17, 255), width=5)
+    tx = (W - hw) // 2
+    draw.text((tx, by1 + pad_y - 2), hook_text, font=font_hook, fill=(17, 17, 17, 255))
+
+def render_scene_frame(base_img, t_local, seg_dur, zoom_in, speaker, badge_color, chunk_words, active_word_idx, global_progress, stamp_cfg, font_sub, font_badge, font_wm, font_stamp, global_time=0.0, gancho_topo="", font_hook=None, highlight_red=None):
     progress = min(1.0, t_local / max(0.01, seg_dur))
+    active_highlights = highlight_red if highlight_red is not None else HIGHLIGHT_RED
 
     # Punchy comic intro pop (first 0.18s) + gentle breathing/Ken Burns motion
     intro_boost = 0.04 * max(0.0, 1.0 - t_local / 0.18)
@@ -185,12 +206,17 @@ def render_scene_frame(base_img, t_local, seg_dur, zoom_in, speaker, badge_color
     draw.rounded_rectangle([(36, 40), (36 + wm_w + 40, 40 + wm_h + 20)], radius=12, fill=(255, 209, 0, 235), outline=(17, 17, 17, 255), width=4)
     draw.text((56, 48), wm_text, font=font_wm, fill=(17, 17, 17, 255))
 
+    show_hook_banner = bool(gancho_topo and font_hook is not None and global_time <= 2.5)
+    if show_hook_banner:
+        draw_top_hook_banner(draw, gancho_topo, font_hook)
+
     # Animated comic stamp if configured for this scene
     if stamp_cfg:
-        draw_comic_stamp(overlay, stamp_cfg["text"], stamp_cfg["color"], t_local - stamp_cfg["delay"], font_stamp)
+        stamp_base_y = 260 if show_hook_banner else 135
+        draw_comic_stamp(overlay, stamp_cfg["text"], stamp_cfg["color"], t_local - stamp_cfg["delay"], font_stamp, base_y=stamp_base_y)
 
-    # Speaker comic badge
-    badge_y = 1365
+    # Speaker comic badge (positioned inside Reels/TikTok safe zone)
+    badge_y = 1180
     sb_bbox = draw.textbbox((0, 0), speaker, font=font_badge)
     sb_w, sb_h = sb_bbox[2] - sb_bbox[0], sb_bbox[3] - sb_bbox[1]
     bx1 = (W - (sb_w + 48)) // 2
@@ -201,7 +227,7 @@ def render_scene_frame(base_img, t_local, seg_dur, zoom_in, speaker, badge_color
     draw.rounded_rectangle([(bx1, by1), (bx2, by2)], radius=12, fill=hex_to_rgb(badge_color) + (255,), outline=(17, 17, 17, 255), width=4)
     draw.text((bx1 + 24, by1 + 8), speaker, font=font_badge, fill=(255, 255, 255, 255))
 
-    # Subtitles
+    # Subtitles (positioned inside Reels/TikTok safe zone)
     if chunk_words:
         display_words = [w["word"].upper() for w in chunk_words]
         lines = []
@@ -218,7 +244,7 @@ def render_scene_frame(base_img, t_local, seg_dur, zoom_in, speaker, badge_color
         if current_line:
             lines.append((current_line, current_indices))
 
-        y_cursor = 1460
+        y_cursor = 1275
         for line_words, line_indices in lines:
             full_line = " ".join(line_words)
             lb = draw.textbbox((0, 0), full_line, font=font_sub)
@@ -226,7 +252,7 @@ def render_scene_frame(base_img, t_local, seg_dur, zoom_in, speaker, badge_color
             for wd, orig_idx in zip(line_words, line_indices):
                 clean_wd = re.sub(r"[^\wÀ-ÿ]", "", wd.lower())
                 if orig_idx == active_word_idx:
-                    fill_color = (230, 57, 70, 255) if clean_wd in HIGHLIGHT_RED else (255, 209, 0, 255)
+                    fill_color = (230, 57, 70, 255) if clean_wd in active_highlights else (255, 209, 0, 255)
                 else:
                     fill_color = (255, 255, 255, 255)
                 draw.text((x_cursor, y_cursor), wd, font=font_sub, fill=fill_color, stroke_width=8, stroke_fill=(17, 17, 17, 255))
@@ -242,6 +268,12 @@ def main():
 
     with open(os.path.join(ep_dir, "roteiro.json"), "r", encoding="utf-8") as f:
         roteiro = json.load(f)
+
+    gancho_topo = (roteiro.get("gancho_topo") or "").strip()
+    ep_highlights = set(HIGHLIGHT_RED)
+    for kw in roteiro.get("highlights_red", []):
+        if isinstance(kw, str) and kw.strip():
+            ep_highlights.add(re.sub(r"[^\wÀ-ÿ]", "", kw.strip().lower()))
 
     cenas_dir = os.path.join(ep_dir, "cenas")
     audios_dir = os.path.join(ep_dir, "audios_v2")
@@ -277,7 +309,7 @@ def main():
             "cor_selo": fala["cor_selo"],
             "audio_path": audio_path,
             "seg_dur": dur + PAUSE_BETWEEN_LINES,
-            "groups": group_words(words, max_words=4),
+            "groups": group_words(words, max_words=3),
             "stamp_cfg": stamp_cfg,
         })
         t_cursor += dur + PAUSE_BETWEEN_LINES
@@ -300,10 +332,18 @@ def main():
         concat_inputs.append(f"[a{i}]")
     sfx_idx = len(segments)
     inputs += ["-i", sfx_wav]
+    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    bgm_path = os.path.join(repo_root, "identidade-visual", "bgm.mp3")
+    if os.path.exists(bgm_path):
+        bgm_idx = len(segments) + 1
+        inputs += ["-stream_loop", "-1", "-i", bgm_path]
+        mix_expr = f"[voices][{sfx_idx}:a][{bgm_idx}:a]amix=inputs=3:duration=first:weights=1.0 0.55 0.07[outa]"
+    else:
+        mix_expr = f"[voices][{sfx_idx}:a]amix=inputs=2:duration=first:weights=1.0 0.55[outa]"
     filter_str = (
         ";".join(filter_parts)
         + f";{''.join(concat_inputs)}concat=n={len(segments)}:v=0:a=1[voices]"
-        + f";[voices][{sfx_idx}:a]amix=inputs=2:duration=first:weights=1.0 0.55[outa]"
+        + f";{mix_expr}"
     )
 
     subprocess.run(
@@ -331,6 +371,7 @@ def main():
     font_badge = get_font(38)
     font_wm = get_font(30)
     font_stamp = get_font(58)
+    font_hook = get_font(44)
 
     ff_cmd = [
         ffmpeg_exe, "-y",
@@ -371,6 +412,8 @@ def main():
                 chunk_words=active_group, active_word_idx=active_word_idx,
                 global_progress=global_progress, stamp_cfg=seg["stamp_cfg"],
                 font_sub=font_sub, font_badge=font_badge, font_wm=font_wm, font_stamp=font_stamp,
+                global_time=frame_idx / FPS, gancho_topo=gancho_topo,
+                font_hook=font_hook, highlight_red=ep_highlights,
             )
             proc.stdin.write(img.tobytes())
             frame_idx += 1

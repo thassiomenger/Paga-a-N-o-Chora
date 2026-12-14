@@ -9,7 +9,7 @@ EPISODIOS_DIR = os.path.join(BASE_DIR, "episodios")
 
 
 def parse_description_and_hashtags(raw_desc: str):
-    """Separate body text from hashtags and ensure #Shorts is present."""
+    """Separate body text from hashtags without forcing #Shorts into base tags."""
     raw_desc = (raw_desc or "").strip()
     lines = raw_desc.splitlines()
     body_lines = []
@@ -27,23 +27,42 @@ def parse_description_and_hashtags(raw_desc: str):
                 found_tags.extend(tags_in_line)
 
     body = "\n".join(body_lines).strip()
-    # Deduplicate hashtags preserving order
+    # Deduplicate hashtags preserving order and strip #Shorts from base tags
     seen = set()
     unique_tags = []
     for tag in found_tags:
         key = tag.lower()
+        if key == "#shorts":
+            continue
         if key not in seen:
             seen.add(key)
             unique_tags.append(tag)
 
-    if "#shorts" not in seen:
-        unique_tags.append("#Shorts")
+    return body, unique_tags
 
-    return body, " ".join(unique_tags)
+
+def build_instagram_cta(roteiro: dict, titulo: str) -> str:
+    """Return an engaging first-line question for Instagram Reels."""
+    custom_cta = (roteiro.get("cta_comentario") or "").strip()
+    if custom_cta:
+        return custom_cta
+    return f"{titulo} Você concorda ou acha que vai pesar no bolso? Comenta aqui 👇"
+
+
+def build_tiktok_search_line(roteiro: dict) -> str:
+    """Return a search-friendly keyword line for TikTok SEO."""
+    raw_kw = roteiro.get("palavras_busca_tiktok")
+    if isinstance(raw_kw, list):
+        kws = [str(k).strip() for k in raw_kw if str(k).strip()]
+        if kws:
+            return "Busca: " + " | ".join(kws)
+    elif isinstance(raw_kw, str) and raw_kw.strip():
+        return "Busca: " + raw_kw.strip()
+    return "Busca: reforma tributaria 2027 | impostos brasil | paga e nao chora"
 
 
 def generate_metadata_for_episode(ep_dir: str) -> str:
-    """Generate <episodio>.txt from roteiro.json inside ep_dir."""
+    """Generate <episodio>.txt from roteiro.json inside ep_dir with per-platform blocks."""
     roteiro_path = os.path.join(ep_dir, "roteiro.json")
     if not os.path.exists(roteiro_path):
         raise FileNotFoundError(f"roteiro.json not found in {ep_dir}")
@@ -56,18 +75,29 @@ def generate_metadata_for_episode(ep_dir: str) -> str:
     fonte_legal = roteiro.get("fonte_legal", "").strip()
     raw_desc = roteiro.get("descricao", "").strip()
 
-    body, hashtags = parse_description_and_hashtags(raw_desc)
+    body, base_tags = parse_description_and_hashtags(raw_desc)
     if not body:
         body = titulo
 
-    legenda_completa = f"{titulo}\n\n{body}\n\n{hashtags}".strip()
+    yt_tags_list = list(base_tags) + ["#Shorts"]
+    yt_tags = " ".join(yt_tags_list)
+    ig_tt_tags = " ".join(base_tags[:5]) if base_tags else "#ReformaTributaria #Impostos #EconomiaBrasil #PagaENaoChora"
+
+    yt_block = f"{titulo}\n\n{body}\n\n{yt_tags}".strip()
+    ig_cta = build_instagram_cta(roteiro, titulo)
+    ig_block = f"{ig_cta}\n\n{body}\n\nSalva esse vídeo e manda pra quem precisa ver isso!\n\n{ig_tt_tags}".strip()
+    tt_search = build_tiktok_search_line(roteiro)
+    tt_block = f"{titulo}\n\n{body}\n\n{tt_search}\n\n{ig_tt_tags}".strip()
+
     video_filename = f"{episodio}_v2_oficial.mp4"
 
     content = (
         f"TÍTULO:\n{titulo}\n\n"
         f"DESCRIÇÃO:\n{body}\n\n"
-        f"HASHTAGS:\n{hashtags}\n\n"
-        f"LEGENDA COMPLETA (Instagram / TikTok):\n{legenda_completa}\n\n"
+        f"HASHTAGS (YouTube Shorts):\n{yt_tags}\n\n"
+        f"YOUTUBE SHORTS:\n{yt_block}\n\n"
+        f"INSTAGRAM REELS:\n{ig_block}\n\n"
+        f"TIKTOK:\n{tt_block}\n\n"
         f"FONTE LEGAL:\n{fonte_legal}\n\n"
         f"ARQUIVO DE VÍDEO:\n{video_filename}\n"
     )
