@@ -1,0 +1,94 @@
+{
+  "episodio": "ep15_escola_mensalidade_2027",
+  "titulo": "MENSALIDADE ESCOLAR MAIS CARA EM 2027?! O truque dos 60% na Educação!",
+  "gancho_topo": "MENSALIDADE SOBE EM 2027?!",
+  "highlights_red": [
+    "2027",
+    "desconto",
+    "imposto",
+    "inglês",
+    "cheio"
+  ],
+  "cta_comentario": "A escola ou faculdade já mandou o reajuste de 2027 por aí? Comenta aqui 👇",
+  "palavras_busca_tiktok": [
+    "reforma tributaria 2027",
+    "mensalidade escolar reforma tributaria",
+    "impostos 2027"
+  ],
+  "descricao": "A escola culpou a Reforma Tributária pelo aumento de 2027, mas não tinha 60% de desconto na educação? Entenda por que a conta não fecha e o que ficou de fora da lista!\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023, LC 214/2025 (arts. 9º, 129, 344, 347 e Anexo II) e Resolução do Senado Federal nº 61/2026 (CBS de 10,5%, efetiva de 10,4% em 2027)",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, energetic Brazilian Portuguese male voice, fast urgent pace, stressed everyday dad reacting to a bill",
+      "carimbo": {
+        "texto": "AUMENTO EM 2027!",
+        "cor": "#E63946",
+        "atraso": 0.25
+      },
+      "texto": "A escola subiu o boleto de 2027 culpando a Reforma?! Não tinha sessenta por cento de desconto?!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, blunt, razor-sharp Brazilian Portuguese male voice, confident know-it-all tone",
+      "carimbo": {
+        "texto": "SUBIU PRA 4,16%!",
+        "cor": "#D97706",
+        "atraso": 1.1
+      },
+      "texto": "Calma, Zé! O corte é no imposto, não no boleto! Em 2027 a CBS de 10,4% vira 4,16%, acima dos 3,65% atuais!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Incredulous, exasperated Brazilian Portuguese male voice, rising pitch in disbelief",
+      "carimbo": {
+        "texto": "COMO ASSIM?!",
+        "cor": "#E63946",
+        "atraso": 0.35
+      },
+      "texto": "Espera! Mesmo com sessenta por cento de desconto, o imposto da escola sobe?! Como assim?!"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Cynical, mocking, fast-paced Brazilian Portuguese male voice delivering harsh reality",
+      "carimbo": {
+        "texto": "INGLÊS E CANTINA FORA!",
+        "cor": "#E63946",
+        "atraso": 0.9
+      },
+      "texto": "Salário de professor não gera crédito! E pior: inglês, cursinho, material escolar e cantina ficaram de fora e pagam imposto cheio!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Grumpy, fed-up working-class Brazilian Portuguese male voice, dry ironic reaction",
+      "carimbo": {
+        "texto": "SÓ O LIVRO ESCAPOU!",
+        "cor": "#2E7D32",
+        "atraso": 0.45
+      },
+      "texto": "Ou seja: só o livro escapou! O caderno, a mochila e o inglês do moleque vão pagar tudo em 2027!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sharp, mischievous, punchy Brazilian Portuguese male voice closing with an engaging direct question",
+      "carimbo": {
+        "texto": "MANDA PROS PAIS!",
+        "cor": "#1B3B6F",
+        "atraso": 0.8
+      },
+      "texto": "Na educação, deram desconto na fachada e cobraram no recreio! Manda pra um pai antes da matrícula: o boleto já subiu ou ainda vai doer?"
+    }
+  ]
+}

@@ -215,6 +215,20 @@
         "instagram": false,
         "tiktok": false
       }
+    },
+    {
+      "episodio": "ep15_escola_mensalidade_2027",
+      "data_publicacao": "2026-12-21",
+      "horario": "18:30",
+      "status": "em_revisao",
+      "titulo": "MENSALIDADE ESCOLAR MAIS CARA EM 2027?! O truque dos 60% na Educação!",
+      "video_local": "episodios/ep15_escola_mensalidade_2027/ep15_escola_mensalidade_2027_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep15_escola_mensalidade_2027/ep15_escola_mensalidade_2027.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      }
     }
   ]
 }
