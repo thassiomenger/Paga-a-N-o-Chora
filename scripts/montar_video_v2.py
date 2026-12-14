@@ -262,12 +262,113 @@ def render_scene_frame(base_img, t_local, seg_dur, zoom_in, speaker, badge_color
 
     return Image.alpha_composite(frame, overlay).convert("RGB")
 
+def extract_cover_headline(roteiro):
+    """Extract a complete, punchy uppercase headline (preferring gancho_topo or 1st hook clause)."""
+    gancho = (roteiro.get("gancho_topo") or "").strip()
+    if gancho:
+        return gancho.upper()
+    titulo = (roteiro.get("titulo") or "").strip()
+    clauses = re.findall(r"[^?!:]+[?!:]?", titulo)
+    clauses = [c.strip() for c in clauses if c.strip()]
+    if clauses:
+        first = clauses[0]
+        if len(first.split()) <= 12:
+            return first.upper()
+        return " ".join(first.split()[:10]).upper()
+    return titulo.upper()
+
+def generate_episode_cover(base_img, headline, out_path, font_hook, font_wm):
+    """Generate a clean vertical 9:16 cover image (<episodio>_capa.jpg) with title in the clean lower-center safe zone."""
+    frame = base_img.copy().convert("RGBA")
+    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(overlay)
+
+    # Top-left watermark pill
+    wm_text = "PAGA E NÃO CHORA"
+    wm_bbox = draw.textbbox((0, 0), wm_text, font=font_wm)
+    wm_w, wm_h = wm_bbox[2] - wm_bbox[0], wm_bbox[3] - wm_bbox[1]
+    draw.rounded_rectangle([(36, 40), (36 + wm_w + 40, 40 + wm_h + 20)], radius=12, fill=(255, 209, 0, 240), outline=(17, 17, 17, 255), width=4)
+    draw.text((56, 48), wm_text, font=font_wm, fill=(17, 17, 17, 255))
+
+    # Wrap headline cleanly into up to 3 lines
+    words = headline.split()
+    lines = []
+    cur = []
+    for wd in words:
+        test = " ".join(cur + [wd])
+        tb = draw.textbbox((0, 0), test, font=font_hook)
+        if (tb[2] - tb[0]) > (W - 180) and cur:
+            lines.append(" ".join(cur))
+            cur = [wd]
+        else:
+            cur.append(wd)
+    if cur:
+        lines.append(" ".join(cur))
+    lines = lines[:3]
+
+    line_heights = []
+    max_lw = 0
+    for ln in lines:
+        lb = draw.textbbox((0, 0), ln, font=font_hook)
+        max_lw = max(max_lw, lb[2] - lb[0])
+        line_heights.append(lb[3] - lb[1])
+
+    pad_x, pad_y = 42, 26
+    line_gap = 14
+    total_th = sum(line_heights) + line_gap * max(0, len(lines) - 1)
+    box_w = min(W - 90, max_lw + pad_x * 2)
+    box_h = total_th + pad_y * 2
+    bx1 = (W - box_w) // 2
+    # Position in clean lower-center zone: visible in 1:1, 4:5, and 9:16 grids without covering faces
+    by1 = max(1240, min(1330, 1460 - box_h))
+    bx2 = bx1 + box_w
+    by2 = by1 + box_h
+
+    draw.rounded_rectangle([(bx1 + 8, by1 + 8), (bx2 + 8, by2 + 8)], radius=20, fill=(17, 17, 17, 235))
+    draw.rounded_rectangle([(bx1, by1), (bx2, by2)], radius=20, fill=(255, 209, 0, 252), outline=(17, 17, 17, 255), width=6)
+
+    y_cur = by1 + pad_y - 4
+    for ln, lh in zip(lines, line_heights):
+        lb = draw.textbbox((0, 0), ln, font=font_hook)
+        lw = lb[2] - lb[0]
+        draw.text(((W - lw) // 2, y_cur), ln, font=font_hook, fill=(17, 17, 17, 255))
+        y_cur += lh + line_gap
+
+    out_rgb = Image.alpha_composite(frame, overlay).convert("RGB")
+    out_rgb.save(out_path, format="JPEG", quality=93)
+    print(f"Cover saved -> {out_path}")
+
 def main():
     ep_dir = sys.argv[1]
+    cover_only = "--cover-only" in sys.argv[2:]
     ffmpeg_exe = imageio_ffmpeg.get_ffmpeg_exe()
 
     with open(os.path.join(ep_dir, "roteiro.json"), "r", encoding="utf-8") as f:
         roteiro = json.load(f)
+
+    cenas_dir = os.path.join(ep_dir, "cenas")
+    font_wm = get_font(30)
+    font_cover = get_font(52)
+
+    # Always generate clean episode cover from cena_01.jpg
+    first_cena_name = roteiro["falas"][0]["cena"] if roteiro.get("falas") else "cena_01.jpg"
+    cover_src_path = os.path.join(cenas_dir, first_cena_name)
+    cover_out_path = os.path.join(ep_dir, f"{roteiro['episodio']}_capa.jpg")
+    if os.path.exists(cover_src_path):
+        im_cov = Image.open(cover_src_path).convert("RGB")
+        im_ratio = im_cov.width / im_cov.height
+        target_ratio = W / H
+        if im_ratio > target_ratio:
+            nh, nw = H, int(H * im_ratio)
+        else:
+            nw, nh = W, int(W / im_ratio)
+        im_cov = im_cov.resize((nw, nh), Image.Resampling.LANCZOS)
+        l, t = (nw - W) // 2, (nh - H) // 2
+        im_cov = im_cov.crop((l, t, l + W, t + H))
+        generate_episode_cover(im_cov, extract_cover_headline(roteiro), cover_out_path, font_cover, font_wm)
+
+    if cover_only:
+        return
 
     gancho_topo = (roteiro.get("gancho_topo") or "").strip()
     ep_highlights = set(HIGHLIGHT_RED)
@@ -275,7 +376,6 @@ def main():
         if isinstance(kw, str) and kw.strip():
             ep_highlights.add(re.sub(r"[^\wÀ-ÿ]", "", kw.strip().lower()))
 
-    cenas_dir = os.path.join(ep_dir, "cenas")
     audios_dir = os.path.join(ep_dir, "audios_v2")
     out_video = os.path.join(ep_dir, f"{roteiro['episodio']}_v2_oficial.mp4")
 

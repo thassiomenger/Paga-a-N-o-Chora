@@ -36,18 +36,22 @@ def load_api_key() -> str:
     raise RuntimeError("GEMINI_API_KEY not found in environment or .env")
 
 
-def count_future_episodes(fila: dict, today_str: str) -> tuple[int, int, str]:
-    """Count episodes with data_publicacao > today_str and return (future_count, next_ep_num, next_date_str)."""
+def count_future_episodes(fila: dict, today_str: str, horarios_padrao: list[str]) -> tuple[int, int, str, str]:
+    """Count future active episodes and compute (future_count, next_ep_num, next_date_str, next_horario)."""
     episodios = fila.get("episodios", [])
     future_count = 0
     max_num = 0
     last_date = datetime.date.fromisoformat(today_str)
+    counts_by_date: dict[str, int] = {}
+    used_times_by_date: dict[str, set[str]] = {}
 
     for ep in episodios:
         ep_date_str = ep.get("data_publicacao", "")
         if ep.get("status") in ACTIVE_BUFFER_STATUSES and ep_date_str > today_str:
             future_count += 1
         if ep_date_str:
+            counts_by_date[ep_date_str] = counts_by_date.get(ep_date_str, 0) + 1
+            used_times_by_date.setdefault(ep_date_str, set()).add(ep.get("horario", ""))
             d = datetime.date.fromisoformat(ep_date_str)
             if d > last_date:
                 last_date = d
@@ -55,8 +59,17 @@ def count_future_episodes(fila: dict, today_str: str) -> tuple[int, int, str]:
         if m:
             max_num = max(max_num, int(m.group(1)))
 
-    next_date_str = (last_date + datetime.timedelta(days=1)).isoformat()
-    return future_count, max_num + 1, next_date_str
+    last_date_str = last_date.isoformat()
+    used_times = used_times_by_date.get(last_date_str, set())
+    available_on_last = [h for h in horarios_padrao if h not in used_times]
+    if last_date_str > today_str and available_on_last:
+        next_date_str = last_date_str
+        next_horario = available_on_last[0]
+    else:
+        next_date_str = (last_date + datetime.timedelta(days=1)).isoformat()
+        next_horario = horarios_padrao[0]
+
+    return future_count, max_num + 1, next_date_str, next_horario
 
 
 def strip_json_fences(raw: str) -> str:
@@ -211,7 +224,8 @@ def run_step(script_rel: str, ep_dir: str) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Cloud daily buffer producer for Paga e Não Chora")
     parser.add_argument("--dry-run", action="store_true", help="Check buffer count without calling APIs")
-    parser.add_argument("--force", action="store_true", help="Produce 1 episode even if buffer >= minimum")
+    parser.add_argument("--force", action="store_true", help="Produce up to --max-per-run episodes even if buffer >= minimum")
+    parser.add_argument("--max-per-run", type=int, default=2, help="Max episodes to produce per run (default: 2)")
     args = parser.parse_args()
 
     with open(FILA_PATH, "r", encoding="utf-8") as f:
@@ -221,67 +235,88 @@ def main() -> None:
 
     tz_name = fila.get("fuso_horario", "America/Sao_Paulo")
     today_str = datetime.datetime.now(ZoneInfo(tz_name)).date().isoformat()
-    buffer_min = int(fila.get("buffer_minimo", 7))
-    future_count, next_ep_num, next_date_str = count_future_episodes(fila, today_str)
+    buffer_min = int(fila.get("buffer_minimo", 14))
+    horarios_padrao = fila.get("horarios_padrao") or [fila.get("horario_padrao", "18:30")]
 
+    future_count, next_ep_num, next_date_str, next_horario = count_future_episodes(fila, today_str, horarios_padrao)
     print(f"Today ({tz_name}): {today_str} | Future buffer: {future_count}/{buffer_min}")
+
     if future_count >= buffer_min and not args.force:
         print("Buffer is full. Nothing to produce today.")
         return
 
+    needed = max(1, args.max_per_run) if args.force else min(max(1, args.max_per_run), buffer_min - future_count)
+
     if args.dry_run:
-        print(f"[DRY RUN] Would produce ep{next_ep_num:02d}_* scheduled for {next_date_str} 18:30.")
+        sim_fila = json.loads(json.dumps(fila))
+        for _ in range(needed):
+            _, ep_n, dt_s, hr_s = count_future_episodes(sim_fila, today_str, horarios_padrao)
+            print(f"[DRY RUN] Would produce ep{ep_n:02d}_* scheduled for {dt_s} {hr_s}.")
+            sim_fila["episodios"].append({
+                "episodio": f"ep{ep_n:02d}_sim",
+                "data_publicacao": dt_s,
+                "horario": hr_s,
+                "status": "em_revisao",
+            })
         return
 
     client = genai.Client(api_key=load_api_key(), http_options={"api_version": "v1beta"})
-    plan_data = generate_script_and_prompts(client, fila, next_ep_num)
-
-    slug = plan_data["slug"]
-    ep_dir = os.path.join(BASE_DIR, "episodios", slug)
-    os.makedirs(ep_dir, exist_ok=True)
-
-    roteiro = {
-        "episodio": slug,
-        "titulo": plan_data["titulo"],
-        "gancho_topo": plan_data.get("gancho_topo", ""),
-        "highlights_red": plan_data.get("highlights_red", []),
-        "cta_comentario": plan_data.get("cta_comentario", ""),
-        "palavras_busca_tiktok": plan_data.get("palavras_busca_tiktok", []),
-        "descricao": plan_data["descricao"],
-        "fonte_legal": plan_data["fonte_legal"],
-        "falas": plan_data["falas"],
-    }
-    roteiro_path = os.path.join(ep_dir, "roteiro.json")
-    with open(roteiro_path, "w", encoding="utf-8") as f:
-        json.dump(roteiro, f, ensure_ascii=False, indent=2)
-    print(f"Script saved -> {roteiro_path}")
-
-    generate_scenes(client, plan_data["prompts_cenas"], os.path.join(ep_dir, "cenas"))
-    run_step(os.path.join("scripts", "gerar_vozes_gemini.py"), ep_dir)
-    run_step(os.path.join("scripts", "montar_video_v2.py"), ep_dir)
-    run_step(os.path.join("scripts", "gerar_metadados.py"), ep_dir)
-
-    txt_path = os.path.join(ep_dir, f"{slug}.txt")
-    mp4_path = os.path.join(ep_dir, f"{slug}_v2_oficial.mp4")
-    if not os.path.isfile(mp4_path) or not os.path.isfile(txt_path):
-        raise RuntimeError(f"Expected outputs missing: {mp4_path} / {txt_path}")
-
     em_revisao_id = config["google_drive"]["em_revisao_id"]
-    upload_to_drive([(txt_path, "text/plain"), (mp4_path, "video/mp4")], em_revisao_id)
 
-    fila["episodios"].append({
-        "episodio": slug,
-        "data_publicacao": next_date_str,
-        "horario": fila.get("horario_padrao", "18:30"),
-        "status": "em_revisao",
-        "titulo": plan_data["titulo"],
-        "video_local": f"episodios/{slug}/{slug}_v2_oficial.mp4",
-        "metadados_txt": f"episodios/{slug}/{slug}.txt",
-        "publicado_em": {"youtube": False, "instagram": False, "tiktok": False},
-    })
-    with open(FILA_PATH, "w", encoding="utf-8") as f:
-        json.dump(fila, f, ensure_ascii=False, indent=2)
-    print(f"DONE! {slug} produced for {next_date_str} 18:30 and added to fila_publicacao.json.")
+    for _ in range(needed):
+        future_count, next_ep_num, next_date_str, next_horario = count_future_episodes(fila, today_str, horarios_padrao)
+        plan_data = generate_script_and_prompts(client, fila, next_ep_num)
+
+        slug = plan_data["slug"]
+        ep_dir = os.path.join(BASE_DIR, "episodios", slug)
+        os.makedirs(ep_dir, exist_ok=True)
+
+        roteiro = {
+            "episodio": slug,
+            "titulo": plan_data["titulo"],
+            "gancho_topo": plan_data.get("gancho_topo", ""),
+            "highlights_red": plan_data.get("highlights_red", []),
+            "cta_comentario": plan_data.get("cta_comentario", ""),
+            "palavras_busca_tiktok": plan_data.get("palavras_busca_tiktok", []),
+            "descricao": plan_data["descricao"],
+            "fonte_legal": plan_data["fonte_legal"],
+            "falas": plan_data["falas"],
+        }
+        roteiro_path = os.path.join(ep_dir, "roteiro.json")
+        with open(roteiro_path, "w", encoding="utf-8") as f:
+            json.dump(roteiro, f, ensure_ascii=False, indent=2)
+        print(f"Script saved -> {roteiro_path}")
+
+        generate_scenes(client, plan_data["prompts_cenas"], os.path.join(ep_dir, "cenas"))
+        run_step(os.path.join("scripts", "gerar_vozes_gemini.py"), ep_dir)
+        run_step(os.path.join("scripts", "montar_video_v2.py"), ep_dir)
+        run_step(os.path.join("scripts", "gerar_metadados.py"), ep_dir)
+
+        txt_path = os.path.join(ep_dir, f"{slug}.txt")
+        mp4_path = os.path.join(ep_dir, f"{slug}_v2_oficial.mp4")
+        capa_path = os.path.join(ep_dir, f"{slug}_capa.jpg")
+        if not os.path.isfile(mp4_path) or not os.path.isfile(txt_path):
+            raise RuntimeError(f"Expected outputs missing: {mp4_path} / {txt_path}")
+
+        upload_files = [(txt_path, "text/plain"), (mp4_path, "video/mp4")]
+        if os.path.isfile(capa_path):
+            upload_files.append((capa_path, "image/jpeg"))
+        upload_to_drive(upload_files, em_revisao_id)
+
+        fila["episodios"].append({
+            "episodio": slug,
+            "data_publicacao": next_date_str,
+            "horario": next_horario,
+            "status": "em_revisao",
+            "titulo": plan_data["titulo"],
+            "video_local": f"episodios/{slug}/{slug}_v2_oficial.mp4",
+            "capa_local": f"episodios/{slug}/{slug}_capa.jpg",
+            "metadados_txt": f"episodios/{slug}/{slug}.txt",
+            "publicado_em": {"youtube": False, "instagram": False, "tiktok": False},
+        })
+        with open(FILA_PATH, "w", encoding="utf-8") as f:
+            json.dump(fila, f, ensure_ascii=False, indent=2)
+        print(f"DONE! {slug} produced for {next_date_str} {next_horario} and added to fila_publicacao.json.")
 
 
 if __name__ == "__main__":

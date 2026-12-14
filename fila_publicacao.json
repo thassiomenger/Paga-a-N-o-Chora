@@ -1,8 +1,12 @@
 {
   "canal": "Paga e Não Chora",
   "horario_padrao": "18:30",
+  "horarios_padrao": [
+    "12:00",
+    "18:30"
+  ],
   "fuso_horario": "America/Sao_Paulo",
-  "buffer_minimo": 7,
+  "buffer_minimo": 14,
   "episodios": [
     {
       "episodio": "ep01_imposto_do_pecado",

@@ -43,9 +43,9 @@ jobs:
           GDRIVE_TOKEN_JSON: ${{ secrets.GDRIVE_TOKEN_JSON }}
         run: |
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
-            python scripts/produzir_buffer_cloud.py --force
+            python scripts/produzir_buffer_cloud.py --force --max-per-run 2
           else
-            python scripts/produzir_buffer_cloud.py
+            python scripts/produzir_buffer_cloud.py --max-per-run 2
           fi
 
       - name: Upload generated MP4 as backup artifact
@@ -55,6 +55,7 @@ jobs:
           name: episodio-gerado-${{ github.run_id }}
           path: |
             episodios/*/*_v2_oficial.mp4
+            episodios/*/*_capa.jpg
             episodios/*/*.txt
           if-no-files-found: ignore
           retention-days: 7
@@ -63,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fila_publicacao.json episodios/*/roteiro.json episodios/*/*.txt
+          git add fila_publicacao.json episodios/*/roteiro.json episodios/*/*.txt episodios/*/*_capa.jpg
           if ! git diff --cached --quiet; then
             git commit -m "chore: atualiza buffer de episodios"
             git push
