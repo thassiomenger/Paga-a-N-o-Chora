@@ -1,0 +1,94 @@
+{
+  "episodio": "ep23_internet_celular_streaming_2027",
+  "titulo": "CELULAR, INTERNET E SPOTIFY MAIS CAROS EM 2027?! A NOVA CBS DE 10,5%!",
+  "gancho_topo": "STREAMING E CELULAR 2027?!",
+  "highlights_red": [
+    "10,5%",
+    "Spotify",
+    "3,65%",
+    "23%",
+    "Cashback"
+  ],
+  "cta_comentario": "Vai cancelar algum streaming em 2027 ou vai pagar chorando? Comenta aqui 👇",
+  "palavras_busca_tiktok": [
+    "reforma tributaria 2027",
+    "cbs 10,5% celular streaming",
+    "impostos internet 2027"
+  ],
+  "descricao": "O Senado cravou a CBS de 10,5% para janeiro de 2027 e isso muda a conta do celular, da internet e dos apps cobrados de fora.\nEntenda quem sobe, quem fica igual e quem tem direito ao Cashback de até R$ 37 na fatura!\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023 (arts. 127-129 do ADCT), LC 214/2025 (arts. 64, 347 e 542), Resolução do Senado nº 61/2026 (PRS 76/2026), Decreto nº 12.955/2026 e Comunicado RFB de 14/12/2026",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, fast-paced Brazilian Portuguese male voice, wide-eyed disbelief",
+      "carimbo": {
+        "texto": "SOBE EM JANEIRO?!",
+        "cor": "#E63946",
+        "atraso": 0.25
+      },
+      "texto": "Vai aumentar seu celular, sua internet e até seu Spotify em 2027?! O Senado acabou de cravar o novo imposto!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, sharp, confident Brazilian Portuguese male voice, mocking bureaucratic tone",
+      "carimbo": {
+        "texto": "10,5% NA VEIA!",
+        "cor": "#1B3B6F",
+        "atraso": 0.35
+      },
+      "texto": "Calma, Zé! Em janeiro de 2027 acaba o PIS/Cofins e entra a CBS de 10,4%, mais 0,1% de IBS: 10,5% na veia!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Worried, exasperated Brazilian Portuguese older male voice, questioning tone",
+      "carimbo": {
+        "texto": "TUDO MAIS CARO?",
+        "cor": "#D97706",
+        "atraso": 0.3
+      },
+      "texto": "Peraí, Leão! Então minha Netflix, meu Spotify e o Wi-Fi da padaria vão tudo subir juntos?"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Cynical, dry-humored, explanatory Brazilian Portuguese male voice, emphasizing percentages",
+      "carimbo": {
+        "texto": "DOIS PESOS!",
+        "cor": "#E63946",
+        "atraso": 0.3
+      },
+      "texto": "Depende! Netflix cobrada no Brasil já pagava 9,25%. Mas Spotify e apps de fora levam 10,5% inteiros, e celular saía de 3,65%!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Angry, fed-up Brazilian Portuguese male voice, sharp rhetorical frustration",
+      "carimbo": {
+        "texto": "ICMS FICA!",
+        "cor": "#E63946",
+        "atraso": 0.25
+      },
+      "texto": "E o ICMS de até 23% no celular? Isso aí some ou continua mordendo meu boleto?"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Brutally honest, ironic, punchy Brazilian Portuguese male voice, fast closing hook",
+      "carimbo": {
+        "texto": "R$ 37 DE VOLTA!",
+        "cor": "#2E7D32",
+        "atraso": 0.3
+      },
+      "texto": "Fica até 2028! Só baixa renda no CadÚnico ganha até 37 reais de Cashback no pós-pago e na internet. Vai cancelar o streaming ou pagar chorando?"
+    }
+  ]
+}
