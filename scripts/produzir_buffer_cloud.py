@@ -204,8 +204,14 @@ def generate_scenes(client: genai.Client, prompts_cenas: list[str], cenas_dir: s
             raise last_err
 
 
-def upload_to_drive(files: list[tuple[str, str]], folder_id: str) -> dict[str, str]:
-    """Upload files to Google Drive using OAuth token from GDRIVE_TOKEN_JSON or local token_gdrive.json."""
+SECTION_RE = re.compile(
+    r"^(TÍTULO|DESCRIÇÃO|HASHTAGS \(YouTube Shorts\)|YOUTUBE SHORTS|INSTAGRAM REELS|TIKTOK|FONTE LEGAL|ARQUIVO DE VÍDEO):\s*$",
+    re.MULTILINE,
+)
+
+
+def load_google_credentials():
+    """Load and refresh Google OAuth credentials from GDRIVE_TOKEN_JSON or local token_gdrive.json."""
     token_raw = os.environ.get("GDRIVE_TOKEN_JSON", "").strip()
     if not token_raw:
         local_token_path = os.path.join(BASE_DIR, "token_gdrive.json")
@@ -213,17 +219,42 @@ def upload_to_drive(files: list[tuple[str, str]], folder_id: str) -> dict[str, s
             with open(local_token_path, "r", encoding="utf-8") as f:
                 token_raw = f.read().strip()
     if not token_raw:
-        print("WARNING: GDRIVE_TOKEN_JSON not set; skipping Google Drive upload.")
-        return {}
+        return None
 
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
-    from googleapiclient.discovery import build
-    from googleapiclient.http import MediaFileUpload
 
     creds = Credentials.from_authorized_user_info(json.loads(token_raw))
     if creds.expired and creds.refresh_token:
         creds.refresh(Request())
+    return creds
+
+
+def parse_metadata_txt(txt_path: str) -> dict[str, str]:
+    """Parse per-platform metadata sections from <episodio>.txt."""
+    if not txt_path or not os.path.isfile(txt_path):
+        return {}
+    with open(txt_path, "r", encoding="utf-8") as f:
+        content = f.read()
+    matches = list(SECTION_RE.finditer(content))
+    sections: dict[str, str] = {}
+    for i, m in enumerate(matches):
+        key = m.group(1)
+        start = m.end()
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(content)
+        sections[key] = content[start:end].strip()
+    return sections
+
+
+def upload_to_drive(files: list[tuple[str, str]], folder_id: str) -> dict[str, str]:
+    """Upload files to Google Drive using OAuth credentials."""
+    creds = load_google_credentials()
+    if creds is None:
+        print("WARNING: GDRIVE_TOKEN_JSON not set; skipping Google Drive upload.")
+        return {}
+
+    from googleapiclient.discovery import build
+    from googleapiclient.http import MediaFileUpload
 
     service = build("drive", "v3", credentials=creds)
     uploaded_ids: dict[str, str] = {}
@@ -234,6 +265,72 @@ def upload_to_drive(files: list[tuple[str, str]], folder_id: str) -> dict[str, s
         uploaded_ids[uploaded["name"]] = uploaded["id"]
         print(f"Uploaded to Drive ({folder_id}): {uploaded['name']} -> ID {uploaded['id']}")
     return uploaded_ids
+
+
+def append_to_google_sheet(spreadsheet_id: str, entry: dict, txt_path: str) -> bool:
+    """Append a single newly produced episode row to Página1!A:N if not already present."""
+    if not spreadsheet_id:
+        print("WARNING: fila_spreadsheet_id not configured; skipping Google Sheets append.")
+        return False
+
+    creds = load_google_credentials()
+    if creds is None:
+        print("WARNING: Google credentials not set; skipping Google Sheets append.")
+        return False
+
+    try:
+        from googleapiclient.discovery import build
+
+        service = build("sheets", "v4", credentials=creds)
+        existing = (
+            service.spreadsheets()
+            .values()
+            .get(spreadsheetId=spreadsheet_id, range="Página1!A:A")
+            .execute()
+        )
+        existing_eps = {row[0] for row in existing.get("values", []) if row}
+        slug = entry["episodio"]
+        if slug in existing_eps:
+            print(f"Google Sheets already contains {slug}; skipping append.")
+            return True
+
+        sec = parse_metadata_txt(txt_path)
+        ig_caption = re.sub(r"\s*#Shorts\b", "", sec.get("INSTAGRAM REELS", ""), flags=re.IGNORECASE).strip()
+        tt_caption = re.sub(r"\s*#Shorts\b", "", sec.get("TIKTOK", ""), flags=re.IGNORECASE).strip()
+
+        row = [
+            slug,
+            f"{entry.get('data_publicacao', '')} {entry.get('horario', '')}".strip(),
+            sec.get("TÍTULO") or entry.get("titulo", ""),
+            sec.get("DESCRIÇÃO", ""),
+            sec.get("HASHTAGS (YouTube Shorts)", ""),
+            sec.get("YOUTUBE SHORTS", ""),
+            entry.get("video_url", ""),
+            entry.get("drive_file_id", ""),
+            "",
+            "",
+            "",
+            entry.get("status", "em_revisao"),
+            ig_caption,
+            tt_caption,
+        ]
+        (
+            service.spreadsheets()
+            .values()
+            .append(
+                spreadsheetId=spreadsheet_id,
+                range="Página1!A:N",
+                valueInputOption="RAW",
+                insertDataOption="INSERT_ROWS",
+                body={"values": [row]},
+            )
+            .execute()
+        )
+        print(f"Appended to Google Sheets ({spreadsheet_id}): {slug}")
+        return True
+    except Exception as exc:
+        print(f"WARNING: Google Sheets append failed for {entry.get('episodio')}: {exc}")
+        return False
 
 
 def run_step(script_rel: str, ep_dir: str) -> None:
@@ -284,6 +381,7 @@ def main() -> None:
 
     client = genai.Client(api_key=load_api_key(), http_options={"api_version": "v1beta"})
     em_revisao_id = config["google_drive"]["em_revisao_id"]
+    spreadsheet_id = config.get("google_sheets", {}).get("fila_spreadsheet_id", "")
 
     for _ in range(needed):
         future_count, next_ep_num, next_date_str, next_horario = count_future_episodes(fila, today_str, horarios_padrao)
@@ -343,6 +441,7 @@ def main() -> None:
         fila["episodios"].append(entry)
         with open(FILA_PATH, "w", encoding="utf-8") as f:
             json.dump(fila, f, ensure_ascii=False, indent=2)
+        append_to_google_sheet(spreadsheet_id, entry, txt_path)
         print(f"DONE! {slug} produced for {next_date_str} {next_horario} and added to fila_publicacao.json.")
 
 
