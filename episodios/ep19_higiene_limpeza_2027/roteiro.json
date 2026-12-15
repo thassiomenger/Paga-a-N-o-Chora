@@ -1,0 +1,94 @@
+{
+  "episodio": "ep19_higiene_limpeza_2027",
+  "titulo": "SHAMPOO E SABÃO EM PÓ NO IMPOSTO CHEIO?! O que muda na higiene em 2027!",
+  "gancho_topo": "IMPOSTO NO BANHO?!",
+  "highlights_red": [
+    "CHEIO",
+    "2027",
+    "desconto",
+    "zerou",
+    "fedendo"
+  ],
+  "cta_comentario": "Vai encarar o sabão em barra ou pagar mais caro no sabão em pó em 2027? Comenta aqui 👇",
+  "palavras_busca_tiktok": [
+    "reforma tributaria 2027",
+    "imposto higiene limpeza 2027",
+    "impostos 2027"
+  ],
+  "descricao": "Em 2027 a CBS entra no lugar de PIS e Cofins e só 7 itens de higiene e limpeza têm redução de 60% na Reforma Tributária! Shampoo, desodorante, detergente e sabão em pó ficam na alíquota cheia.\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023, LC 214/2025 (arts. 136 e 147, Anexo VIII), LC 227/2026, Decreto 12.955/2026 (art. 211) e Resolução Senado Federal nº 61/2026",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, loud and fast-paced Brazilian Portuguese male voice, eyes-wide disbelief at supermarket prices",
+      "carimbo": {
+        "texto": "BANHO TAXADO!",
+        "cor": "#E63946",
+        "atraso": 0.25
+      },
+      "texto": "Shampoo e desodorante no imposto CHEIO em 2027?! E o papel higiênico, que tinha PIS e Cofins zerados, vai pagar?!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, smug, sharp and authoritative Brazilian Portuguese male voice, condescending chuckle",
+      "carimbo": {
+        "texto": "SÓ 7 ITENS!",
+        "cor": "#1B3B6F",
+        "atraso": 0.3
+      },
+      "texto": "Paga e não chora, Zé! Em janeiro a CBS substitui PIS e Cofins, e só sete itens de higiene e limpeza têm sessenta por cento de desconto."
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Bewildered, worried, expressive older Brazilian Portuguese male voice, everyday working-class frustration",
+      "carimbo": {
+        "texto": "E O SABÃO?!",
+        "cor": "#D97706",
+        "atraso": 0.25
+      },
+      "texto": "Sete?! Mas e o detergente e o sabão em pó que a gente compra todo mês no mercado?!"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Snappy, dry-humor, fast-counting Brazilian Portuguese male voice, matter-of-fact bureaucratic tone",
+      "carimbo": {
+        "texto": "LISTA FECHADA!",
+        "cor": "#E63946",
+        "atraso": 0.3
+      },
+      "texto": "Ficaram de fora! Só papel higiênico, sabonete, pasta e escova de dente, água sanitária, sabão em barra e fralda têm desconto. Só absorvente zerou!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Outraged, comedic disbelief, biting sarcasm Brazilian Portuguese male voice",
+      "carimbo": {
+        "texto": "ALÍQUOTA CHEIA!",
+        "cor": "#E63946",
+        "atraso": 0.25
+      },
+      "texto": "Então shampoo, desodorante, detergente, sabão em pó e amaciante pagam alíquota cheia?! A Reforma quer todo mundo de dente escovado, mas fedendo?!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Smug, teasing, punchy closing Brazilian Portuguese male voice, playful challenge",
+      "carimbo": {
+        "texto": "ESCOLHE AÍ!",
+        "cor": "#1B3B6F",
+        "atraso": 0.3
+      },
+      "texto": "Lavar roupa e cheirar bem virou luxo, Zé! E você: vai trocar pro sabão em barra ou pagar mais caro?"
+    }
+  ]
+}

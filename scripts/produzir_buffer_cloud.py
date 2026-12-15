@@ -61,7 +61,8 @@ def count_future_episodes(fila: dict, today_str: str, horarios_padrao: list[str]
 
     last_date_str = last_date.isoformat()
     used_times = used_times_by_date.get(last_date_str, set())
-    available_on_last = [h for h in horarios_padrao if h not in used_times]
+    max_used = max((h for h in used_times if h), default="")
+    available_on_last = [h for h in horarios_padrao if h > max_used]
     if last_date_str > today_str and available_on_last:
         next_date_str = last_date_str
         next_horario = available_on_last[0]
@@ -132,11 +133,24 @@ def generate_script_and_prompts(client: genai.Client, fila: dict, next_ep_num: i
         "}"
     )
 
-    interaction = client.interactions.create(
-        model="gemini-4-hydrogen",
-        input=prompt,
-        tools=[{"type": "google_search"}],
-    )
+    interaction = None
+    last_err = None
+    for attempt in range(3):
+        try:
+            interaction = client.interactions.create(
+                model="gemini-4-hydrogen",
+                input=prompt,
+                tools=[{"type": "google_search"}],
+            )
+            last_err = None
+            break
+        except Exception as exc:
+            last_err = exc
+            wait_s = 15 * (attempt + 1)
+            print(f"Script generation attempt {attempt + 1}/3 failed: {exc}; retrying in {wait_s}s...", flush=True)
+            time.sleep(wait_s)
+    if last_err is not None or interaction is None:
+        raise last_err or RuntimeError("Script generation failed")
     data = json.loads(strip_json_fences(interaction.output_text))
     if not data["slug"].startswith(ep_prefix):
         data["slug"] = ep_prefix + re.sub(r"^ep\d+_", "", data["slug"])
@@ -190,12 +204,17 @@ def generate_scenes(client: genai.Client, prompts_cenas: list[str], cenas_dir: s
             raise last_err
 
 
-def upload_to_drive(files: list[tuple[str, str]], folder_id: str) -> None:
-    """Upload files to Google Drive using OAuth token from GDRIVE_TOKEN_JSON."""
+def upload_to_drive(files: list[tuple[str, str]], folder_id: str) -> dict[str, str]:
+    """Upload files to Google Drive using OAuth token from GDRIVE_TOKEN_JSON or local token_gdrive.json."""
     token_raw = os.environ.get("GDRIVE_TOKEN_JSON", "").strip()
     if not token_raw:
+        local_token_path = os.path.join(BASE_DIR, "token_gdrive.json")
+        if os.path.exists(local_token_path):
+            with open(local_token_path, "r", encoding="utf-8") as f:
+                token_raw = f.read().strip()
+    if not token_raw:
         print("WARNING: GDRIVE_TOKEN_JSON not set; skipping Google Drive upload.")
-        return
+        return {}
 
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
@@ -207,11 +226,14 @@ def upload_to_drive(files: list[tuple[str, str]], folder_id: str) -> None:
         creds.refresh(Request())
 
     service = build("drive", "v3", credentials=creds)
+    uploaded_ids: dict[str, str] = {}
     for local_path, mime_type in files:
         meta = {"name": os.path.basename(local_path), "parents": [folder_id]}
         media = MediaFileUpload(local_path, mimetype=mime_type, resumable=True)
         uploaded = service.files().create(body=meta, media_body=media, fields="id, name").execute()
+        uploaded_ids[uploaded["name"]] = uploaded["id"]
         print(f"Uploaded to Drive ({folder_id}): {uploaded['name']} -> ID {uploaded['id']}")
+    return uploaded_ids
 
 
 def run_step(script_rel: str, ep_dir: str) -> None:
@@ -301,9 +323,9 @@ def main() -> None:
         upload_files = [(txt_path, "text/plain"), (mp4_path, "video/mp4")]
         if os.path.isfile(capa_path):
             upload_files.append((capa_path, "image/jpeg"))
-        upload_to_drive(upload_files, em_revisao_id)
+        uploaded_ids = upload_to_drive(upload_files, em_revisao_id)
 
-        fila["episodios"].append({
+        entry = {
             "episodio": slug,
             "data_publicacao": next_date_str,
             "horario": next_horario,
@@ -313,7 +335,12 @@ def main() -> None:
             "capa_local": f"episodios/{slug}/{slug}_capa.jpg",
             "metadados_txt": f"episodios/{slug}/{slug}.txt",
             "publicado_em": {"youtube": False, "instagram": False, "tiktok": False},
-        })
+        }
+        mp4_id = uploaded_ids.get(os.path.basename(mp4_path))
+        if mp4_id:
+            entry["drive_file_id"] = mp4_id
+            entry["video_url"] = f"https://drive.google.com/uc?export=download&id={mp4_id}"
+        fila["episodios"].append(entry)
         with open(FILA_PATH, "w", encoding="utf-8") as f:
             json.dump(fila, f, ensure_ascii=False, indent=2)
         print(f"DONE! {slug} produced for {next_date_str} {next_horario} and added to fila_publicacao.json.")

@@ -1,0 +1,94 @@
+{
+  "episodio": "ep20_ifood_restaurante_2027",
+  "titulo": "MARMITA TEM DESCONTO, MAS O REFRI LEVA IMPOSTO CHEIO?! A pegadinha do iFood em 2027!",
+  "gancho_topo": "COMIDA CAI, REFRI SOBE?!",
+  "highlights_red": [
+    "iFood",
+    "quarenta",
+    "refrigerante",
+    "cheio",
+    "Seletivo"
+  ],
+  "cta_comentario": "Vai pedir suco natural ou encarar o refri no imposto cheio em 2027? Comenta aqui 👇",
+  "palavras_busca_tiktok": [
+    "reforma tributaria 2027",
+    "imposto restaurante delivery ifood 2027",
+    "imposto seletivo refrigerante 2027"
+  ],
+  "descricao": "A comida feita na hora e o suco natural têm 40% de desconto na Reforma Tributária, mas o refrigerante em lata e a sobremesa pronta ficam fora e pagam imposto cheio! Manda esse vídeo pra quem pede delivery toda semana.\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023, LC 214/2025 (arts. 273 a 276), Decreto 12.955/2026 (arts. 396 a 399), Resolução Senado 61/2026 e MP 1.399/2026",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, fast-paced Brazilian Portuguese male voice, wide-eyed disbelief looking at a delivery app receipt",
+      "carimbo": {
+        "texto": "COMBO ARMADILHA!",
+        "cor": "#E63946",
+        "atraso": 0.25
+      },
+      "texto": "Você pede um PF no iFood em 2027 e o mesmo restaurante te cobra dois impostos diferentes?!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, sharp, authoritative Brazilian Portuguese male voice, explaining the tax rule with biting humor",
+      "carimbo": {
+        "texto": "-40% NA COZINHA",
+        "cor": "#2E7D32",
+        "atraso": 0.4
+      },
+      "texto": "Pois é! Pela lei da Reforma, comida feita na hora e até suco espremido no local ganham quarenta por cento de desconto na CBS e no IBS!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Hopeful, cheerful, casual Brazilian Portuguese older male voice, rubbing hands together excitedly",
+      "carimbo": {
+        "texto": "E O MEU REFRI?!",
+        "cor": "#D97706",
+        "atraso": 0.3
+      },
+      "texto": "Opa, então meu hambúrguer com coca gelada e pudim de potinho também entra nesse desconto?"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Blunt, mocking, acidly amused Brazilian Portuguese male voice, bursting the bubble",
+      "carimbo": {
+        "texto": "IMPOSTO CHEIO!",
+        "cor": "#E63946",
+        "atraso": 0.35
+      },
+      "texto": "Aí que tá a pegadinha! Refrigerante em lata, água e sobremesa pronta ficam fora do desconto: pagam imposto cheio e a lata ainda leva Imposto Seletivo!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Relieved but skeptical Brazilian Portuguese male voice, checking the fine print",
+      "carimbo": {
+        "texto": "FORA DA CONTA!",
+        "cor": "#1B3B6F",
+        "atraso": 0.3
+      },
+      "texto": "Pelo menos a taxa do aplicativo e a gorjeta até quinze por cento do garçom ficam fora do imposto do restaurante."
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Wry, provocative, punchy Brazilian Portuguese male voice, leaning in with a cynical grin for the final question",
+      "carimbo": {
+        "texto": "SUCO OU LATA?",
+        "cor": "#E63946",
+        "atraso": 0.3
+      },
+      "texto": "Se o dono separar tudo na nota! E você em 2027: vai de suco da casa ou encara o refri no imposto cheio?"
+    }
+  ]
+}

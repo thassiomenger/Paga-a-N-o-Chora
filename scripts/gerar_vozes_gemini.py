@@ -2,8 +2,10 @@ import base64
 import json
 import os
 import re
+import signal
 import subprocess
 import sys
+import time
 import imageio_ffmpeg
 from google import genai
 
@@ -70,8 +72,15 @@ def estimate_word_timings(text, total_dur):
         t += dur
     return out
 
+def _alarm_handler(signum, frame):
+    raise TimeoutError("Gemini TTS request timed out after 110s")
+
+
 def main():
+    if hasattr(signal, "SIGALRM"):
+        signal.signal(signal.SIGALRM, _alarm_handler)
     ep_dir = sys.argv[1]
+    skip_existing = "--skip-existing" in sys.argv[2:]
     roteiro_path = os.path.join(ep_dir, "roteiro.json")
     audio_dir = os.path.join(ep_dir, "audios_v2")
     os.makedirs(audio_dir, exist_ok=True)
@@ -79,7 +88,7 @@ def main():
     with open(roteiro_path, "r", encoding="utf-8") as f:
         roteiro = json.load(f)
 
-    client = genai.Client(api_key=load_api_key(), http_options={"api_version": "v1beta"})
+    client = genai.Client(api_key=load_api_key(), http_options={"api_version": "v1beta", "timeout": 90000})
     ffmpeg_exe = imageio_ffmpeg.get_ffmpeg_exe()
 
     for idx, fala in enumerate(roteiro["falas"], start=1):
@@ -90,27 +99,49 @@ def main():
         wav_path = os.path.join(audio_dir, f"fala_{idx:02d}.wav")
         meta_path = os.path.join(audio_dir, f"fala_{idx:02d}.json")
 
-        print(f"Generating fala_{idx:02d} ({personagem} -> {cfg['voice']})...")
-        interaction = client.interactions.create(
-            model="gemini-3.8-flash-tts",
-            input=[{
-                "type": "user_input",
-                "content": [{
-                    "type": "text",
-                    "text": fala["texto"],
-                    "annotations": [{
-                        "type": "speech_metadata",
-                        "style": style,
+        if skip_existing and os.path.exists(wav_path) and os.path.getsize(wav_path) > 0 and os.path.exists(meta_path) and os.path.getsize(meta_path) > 0:
+            print(f"Skipping existing fala_{idx:02d} -> {wav_path}", flush=True)
+            continue
+
+        print(f"Generating fala_{idx:02d} ({personagem} -> {cfg['voice']})...", flush=True)
+        interaction = None
+        last_err = None
+        for attempt in range(4):
+            try:
+                if hasattr(signal, "SIGALRM"):
+                    signal.alarm(110)
+                interaction = client.interactions.create(
+                    model="gemini-3.8-flash-tts",
+                    input=[{
+                        "type": "user_input",
+                        "content": [{
+                            "type": "text",
+                            "text": fala["texto"],
+                            "annotations": [{
+                                "type": "speech_metadata",
+                                "style": style,
+                            }],
+                        }],
                     }],
-                }],
-            }],
-            response_format={"type": "audio"},
-            generation_config={
-                "speech_config": [
-                    {"voice": cfg["voice"]},
-                ]
-            },
-        )
+                    response_format={"type": "audio"},
+                    generation_config={
+                        "speech_config": [
+                            {"voice": cfg["voice"]},
+                        ]
+                    },
+                )
+                if hasattr(signal, "SIGALRM"):
+                    signal.alarm(0)
+                last_err = None
+                break
+            except Exception as exc:
+                if hasattr(signal, "SIGALRM"):
+                    signal.alarm(0)
+                last_err = exc
+                print(f"  Attempt {attempt + 1}/4 failed for fala_{idx:02d}: {exc}", flush=True)
+                time.sleep(15)
+        if last_err is not None or interaction is None:
+            raise last_err or RuntimeError(f"Failed generating fala_{idx:02d}")
         audio_bytes = base64.b64decode(interaction.output_audio.data)
         with open(wav_path, "wb") as wf:
             wf.write(audio_bytes)
@@ -120,9 +151,10 @@ def main():
         with open(meta_path, "w", encoding="utf-8") as mf:
             json.dump(words, mf, ensure_ascii=False, indent=2)
 
-        print(f"  OK {dur:.2f}s ({len(words)} palavras) -> {wav_path}")
+        print(f"  OK {dur:.2f}s ({len(words)} palavras) -> {wav_path}", flush=True)
+        time.sleep(3)
 
-    print("ALL V2 GEMINI VOICES GENERATED!")
+    print("ALL V2 GEMINI VOICES GENERATED!", flush=True)
 
 if __name__ == "__main__":
     main()

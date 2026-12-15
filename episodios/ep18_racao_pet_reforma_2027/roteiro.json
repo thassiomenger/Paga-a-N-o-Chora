@@ -1,0 +1,84 @@
+{
+  "episodio": "ep18_racao_pet_reforma_2027",
+  "titulo": "RAÇÃO DO BOI TEM DESCONTO, MAS A DO SEU PET PAGA IMPOSTO CHEIO EM 2027?!",
+  "gancho_topo": "IMPOSTO CHEIO NO PET?!",
+  "highlights_red": [
+    "imposto",
+    "cheio",
+    "desconto",
+    "cachorro",
+    "2027"
+  ],
+  "cta_comentario": "Seu pet merecia o desconto do boi ou tá certo pagar cheio? Comenta aqui 👇",
+  "palavras_busca_tiktok": [
+    "reforma tributaria 2027",
+    "imposto racao pet 2027",
+    "pet shop reforma tributaria"
+  ],
+  "descricao": "Na Reforma Tributária, o boi ganhou 60% de desconto na ração e no veterinário, mas cães e gatos ficaram de fora! Entenda o que muda no bolso de quem tem pet a partir de 2027.\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023 e LC 214/2025 (art. 127, XIII, art. 138, art. 243 e Anexo IX — exclusão expressa de animais domésticos); Resolução do Senado nº 61/2026",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, outraged, fast-paced Brazilian Portuguese male voice, wide-eyed disbelief at the checkout counter.",
+      "carimbo": {
+        "texto": "ABSURDO PET!",
+        "cor": "#E63946",
+        "atraso": 0.25
+      },
+      "texto": "A ração do boi ganhou 60% de desconto, mas a do seu cachorro paga imposto cheio em 2027?!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, sharp, dry-humored Brazilian Portuguese male voice, smug tax inspector tone.",
+      "carimbo": {
+        "texto": "CÃO EXCLUÍDO!",
+        "cor": "#1B3B6F",
+        "atraso": 0.3
+      },
+      "texto": "Pura verdade! A Lei Complementar 214 deu 60% pro gado, mas excluiu animais domésticos na cara dura!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Indignant, incredulous older Brazilian Portuguese male voice, frustrated neighborhood tone.",
+      "texto": "Que palhaçada! E o veterinário? Saúde não tinha 60% de desconto na Reforma?"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Ironic, mocking, fast-paced Brazilian Portuguese male voice, pointing out the fine print.",
+      "carimbo": {
+        "texto": "SÓ 30%!",
+        "cor": "#D97706",
+        "atraso": 0.25
+      },
+      "texto": "Pra gente e pra gado, sim! Pro seu pet, veterinário e plano só ganharam 30%, e com várias travas!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Desperate, panicked Brazilian Portuguese male voice, horrified by the total bill.",
+      "texto": "Misericórdia! E o banho, a tosa, o petisco e o remédio do Totó?"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Cynical, punchy, energetic Brazilian Portuguese male voice delivering the final sting.",
+      "carimbo": {
+        "texto": "PAGA E NÃO CHORA!",
+        "cor": "#E63946",
+        "atraso": 0.3
+      },
+      "texto": "Tudo na alíquota cheia, sem dó, com a CBS valendo em 2027! E aí: vai fantasiar o Totó de bezerro ou pagar sem chorar?"
+    }
+  ]
+}
