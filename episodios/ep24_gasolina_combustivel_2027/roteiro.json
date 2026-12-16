@@ -1,0 +1,79 @@
+{
+  "episodio": "ep24_gasolina_combustivel_2027",
+  "titulo": "GASOLINA COM 3 AUMENTOS DE IMPOSTO EM 2027?! A VERDADE NA BOMBA!",
+  "gancho_topo": "GASOLINA MAIS CARA?!",
+  "highlights_red": [
+    "gasolina",
+    "TRÊS",
+    "imposto",
+    "2027",
+    "CBS"
+  ],
+  "cta_comentario": "Em 2027 você vai abastecer de gasolina, etanol ou ir de ônibus? Comenta aqui 👇",
+  "palavras_busca_tiktok": [
+    "reforma tributaria 2027",
+    "gasolina imposto 2027",
+    "cbs combustiveis 2027"
+  ],
+  "descricao": "A Reforma Tributária mudou a cobrança dos combustíveis e 2027 já começa com três datas que mexem direto na bomba da gasolina e do diesel. Entenda o calendário real da CBS e do ICMS sem fake news!\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023, LC 214/2025 (arts. 172 a 180), Decreto nº 13.200/2026, Portarias MF nº 3.074/2026 e nº 3.543/2026, e Convênios ICMS nº 127 e nº 128/2026",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, high-energy Brazilian Portuguese male voice, reacting in disbelief at a gas pump",
+      "carimbo": {
+        "texto": "3 PANCADAS!",
+        "cor": "#E63946",
+        "atraso": 0.25
+      },
+      "texto": "Prepara o tanque: a gasolina vai levar TRÊS pancadas de imposto já no começo de 2027!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, sharp, fast-paced Brazilian Portuguese male voice with a smug bureaucrat tone",
+      "texto": "Calma, Zé! Na primeira semana de janeiro, PIS e Cofins acabam antes da CBS. Mas dia oito já entra setenta e nove centavos por litro!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Hopeful yet suspicious older Brazilian Portuguese male voice, asking with raised eyebrows",
+      "texto": "Ué! Então depois de janeiro dá uma trégua, né?"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Cynical, theatrical, mocking Brazilian Portuguese male voice delivering bad news with a grin",
+      "carimbo": {
+        "texto": "SOBE TUDO!",
+        "cor": "#E63946",
+        "atraso": 0.3
+      },
+      "texto": "Que nada, Seu Jorge! Em fevereiro o ICMS sobe sete centavos na gasolina e treze no diesel. E em março a CBS pula pra oitenta e quatro centavos!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Exasperated, panicked, loud Brazilian Portuguese male voice doing rapid mental math",
+      "carimbo": {
+        "texto": "R$ 2,48/LITRO!",
+        "cor": "#D97706",
+        "atraso": 0.35
+      },
+      "texto": "Oitenta e quatro de CBS mais um e sessenta e quatro de ICMS?! Dois reais e quarenta e oito só de imposto!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Playful, biting, punchy Brazilian Portuguese male voice closing with a provocative question",
+      "texto": "Acertou na bomba! Escapou do Imposto do Pecado, mas a mordida vem em três parcelas. E aí: carro ou ônibus em 2027?"
+    }
+  ]
+}

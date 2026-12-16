@@ -383,6 +383,23 @@
       },
       "drive_file_id": "1yC-rI98l_td2IZ9cfRAV34etADPqUU1Q",
       "video_url": "https://drive.google.com/uc?export=download&id=1yC-rI98l_td2IZ9cfRAV34etADPqUU1Q"
+    },
+    {
+      "episodio": "ep24_gasolina_combustivel_2027",
+      "data_publicacao": "2026-12-24",
+      "horario": "12:00",
+      "status": "em_revisao",
+      "titulo": "GASOLINA COM 3 AUMENTOS DE IMPOSTO EM 2027?! A VERDADE NA BOMBA!",
+      "video_local": "episodios/ep24_gasolina_combustivel_2027/ep24_gasolina_combustivel_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep24_gasolina_combustivel_2027/ep24_gasolina_combustivel_2027_capa.jpg",
+      "metadados_txt": "episodios/ep24_gasolina_combustivel_2027/ep24_gasolina_combustivel_2027.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1f4W2i7M9HSXxKNUztUERSu5Kw_IwFKPQ",
+      "video_url": "https://drive.google.com/uc?export=download&id=1f4W2i7M9HSXxKNUztUERSu5Kw_IwFKPQ"
     }
   ]
 }
