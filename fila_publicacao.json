@@ -369,7 +369,8 @@
       },
       "drive_file_id": "1YoEe68guUeFEUYxETQH71-3EpK9GrGma",
       "video_url": "https://drive.google.com/uc?export=download&id=1YoEe68guUeFEUYxETQH71-3EpK9GrGma",
-      "capa_local": "episodios/ep21_saude_desconto_60/ep21_saude_desconto_60_capa.jpg"
+      "capa_local": "episodios/ep21_saude_desconto_60/ep21_saude_desconto_60_capa.jpg",
+      "ig_drive_file_id": "1EEZ32jsuw_CSWVBJeo8ACG-c5b1ooR0Z"
     },
     {
       "episodio": "ep22_profissionais_liberais_30",
@@ -386,7 +387,8 @@
       },
       "drive_file_id": "17f09D_KSYlOMi2TfvteqwVqkDJ4Cko_u",
       "video_url": "https://drive.google.com/uc?export=download&id=17f09D_KSYlOMi2TfvteqwVqkDJ4Cko_u",
-      "capa_local": "episodios/ep22_profissionais_liberais_30/ep22_profissionais_liberais_30_capa.jpg"
+      "capa_local": "episodios/ep22_profissionais_liberais_30/ep22_profissionais_liberais_30_capa.jpg",
+      "ig_drive_file_id": "1H9KreIuMHIJMiKq3Pz_ZDk91eA_joYrT"
     },
     {
       "episodio": "ep23_escola_mensalidade_2027",
@@ -403,7 +405,8 @@
       },
       "drive_file_id": "10Tt5Ajh8ZqA0oADIHc14ZwyKN1xdwsZv",
       "video_url": "https://drive.google.com/uc?export=download&id=10Tt5Ajh8ZqA0oADIHc14ZwyKN1xdwsZv",
-      "capa_local": "episodios/ep23_escola_mensalidade_2027/ep23_escola_mensalidade_2027_capa.jpg"
+      "capa_local": "episodios/ep23_escola_mensalidade_2027/ep23_escola_mensalidade_2027_capa.jpg",
+      "ig_drive_file_id": "1KDBIHPGPzBZk3joBZCIorTyEx-NO9ZQq"
     },
     {
       "episodio": "ep24_gasolina_combustivel_2027",
@@ -420,7 +423,8 @@
         "tiktok": false
       },
       "drive_file_id": "1f4W2i7M9HSXxKNUztUERSu5Kw_IwFKPQ",
-      "video_url": "https://drive.google.com/uc?export=download&id=1f4W2i7M9HSXxKNUztUERSu5Kw_IwFKPQ"
+      "video_url": "https://drive.google.com/uc?export=download&id=1f4W2i7M9HSXxKNUztUERSu5Kw_IwFKPQ",
+      "ig_drive_file_id": "1GJPovSYC0HDaEnByjpJS8xMaMQ8UQnxp"
     }
   ]
 }
