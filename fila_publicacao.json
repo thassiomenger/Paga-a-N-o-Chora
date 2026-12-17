@@ -169,123 +169,141 @@
       "video_url": "https://drive.google.com/uc?export=download&id=11hrX-sr8yPsgHRdmOcHCBh0tnJdaxs8R"
     },
     {
-      "episodio": "ep11_remedios_imposto_zero",
+      "episodio": "ep11_ifood_restaurante_2027",
       "data_publicacao": "2026-12-17",
-      "horario": "18:30",
-      "status": "pausado_formato_antigo",
-      "titulo": "REMÉDIO COM IMPOSTO ZERO EM 2027?! O que a farmácia NÃO te conta!",
-      "video_local": "episodios/ep11_remedios_imposto_zero/ep11_remedios_imposto_zero_v2_oficial.mp4",
-      "metadados_txt": "episodios/ep11_remedios_imposto_zero/ep11_remedios_imposto_zero.txt",
+      "horario": "19:30",
+      "status": "agendado_nativo",
+      "titulo": "iFood 2027: Marmita -40%, Refri CHEIO?!",
+      "video_local": "episodios/ep11_ifood_restaurante_2027/ep11_ifood_restaurante_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep11_ifood_restaurante_2027/ep11_ifood_restaurante_2027_capa.jpg",
+      "metadados_txt": "episodios/ep11_ifood_restaurante_2027/ep11_ifood_restaurante_2027.txt",
       "publicado_em": {
         "youtube": false,
         "instagram": false,
         "tiktok": false
       },
-      "drive_file_id": "1QdWnvGe-JoptpMYTeIDVytbNv7ShP4B6",
-      "video_url": "https://drive.google.com/uc?export=download&id=1QdWnvGe-JoptpMYTeIDVytbNv7ShP4B6"
+      "drive_file_id": "1FfD6DZraD3Tg69ti379mB0j8MhP_W3Vk",
+      "video_url": "https://drive.google.com/uc?export=download&id=1FfD6DZraD3Tg69ti379mB0j8MhP_W3Vk",
+      "youtube_video_id": "cwj-iXqI1iE",
+      "ig_drive_file_id": "1VN8n_lDQtFJHMnPom367eRI_cDrGCvYA"
     },
     {
-      "episodio": "ep12_compras_internacionais_cbs",
+      "episodio": "ep12_mei_reforma_2027",
       "data_publicacao": "2026-12-18",
-      "horario": "12:00",
-      "status": "pausado_formato_antigo",
-      "titulo": "A TAXA DAS BLUSINHAS VOLTOU?! O que muda na Shein e Shopee em 2027!",
-      "video_local": "episodios/ep12_compras_internacionais_cbs/ep12_compras_internacionais_cbs_v2_oficial.mp4",
-      "metadados_txt": "episodios/ep12_compras_internacionais_cbs/ep12_compras_internacionais_cbs.txt",
-      "publicado_em": {
-        "youtube": false,
-        "instagram": false,
-        "tiktok": false
-      },
-      "drive_file_id": "1jGtuyqglh6oUtt_L6UpEDODiVlszXR3F",
-      "video_url": "https://drive.google.com/uc?export=download&id=1jGtuyqglh6oUtt_L6UpEDODiVlszXR3F"
-    },
-    {
-      "episodio": "ep13_saude_desconto_60",
-      "data_publicacao": "2026-12-18",
-      "horario": "18:30",
-      "status": "pausado_formato_antigo",
-      "titulo": "60% DE DESCONTO NO MÉDICO E PLANO DE SAÚDE EM 2027?! Calma que tem pegadinha!",
-      "video_local": "episodios/ep13_saude_desconto_60/ep13_saude_desconto_60_v2_oficial.mp4",
-      "metadados_txt": "episodios/ep13_saude_desconto_60/ep13_saude_desconto_60.txt",
-      "publicado_em": {
-        "youtube": false,
-        "instagram": false,
-        "tiktok": false
-      },
-      "drive_file_id": "1YoEe68guUeFEUYxETQH71-3EpK9GrGma",
-      "video_url": "https://drive.google.com/uc?export=download&id=1YoEe68guUeFEUYxETQH71-3EpK9GrGma"
-    },
-    {
-      "episodio": "ep14_profissionais_liberais_30",
-      "data_publicacao": "2026-12-19",
-      "horario": "12:00",
-      "status": "pausado_formato_antigo",
-      "titulo": "DESCONTO DE 30% QUE DOBRA O IMPOSTO?! A pegadinha de 2027 pros autônomos!",
-      "video_local": "episodios/ep14_profissionais_liberais_30/ep14_profissionais_liberais_30_v2_oficial.mp4",
-      "metadados_txt": "episodios/ep14_profissionais_liberais_30/ep14_profissionais_liberais_30.txt",
-      "publicado_em": {
-        "youtube": false,
-        "instagram": false,
-        "tiktok": false
-      },
-      "drive_file_id": "17f09D_KSYlOMi2TfvteqwVqkDJ4Cko_u",
-      "video_url": "https://drive.google.com/uc?export=download&id=17f09D_KSYlOMi2TfvteqwVqkDJ4Cko_u"
-    },
-    {
-      "episodio": "ep15_escola_mensalidade_2027",
-      "data_publicacao": "2026-12-19",
-      "horario": "18:30",
-      "status": "aprovado",
-      "titulo": "MENSALIDADE ESCOLAR MAIS CARA EM 2027?! O truque dos 60% na Educação!",
-      "video_local": "episodios/ep15_escola_mensalidade_2027/ep15_escola_mensalidade_2027_v2_oficial.mp4",
-      "metadados_txt": "episodios/ep15_escola_mensalidade_2027/ep15_escola_mensalidade_2027.txt",
-      "publicado_em": {
-        "youtube": false,
-        "instagram": false,
-        "tiktok": false
-      },
-      "drive_file_id": "10Tt5Ajh8ZqA0oADIHc14ZwyKN1xdwsZv",
-      "video_url": "https://drive.google.com/uc?export=download&id=10Tt5Ajh8ZqA0oADIHc14ZwyKN1xdwsZv"
-    },
-    {
-      "episodio": "ep16_mei_reforma_2027",
-      "data_publicacao": "2026-12-20",
-      "horario": "12:00",
-      "status": "aprovado",
+      "horario": "19:30",
+      "status": "agendado_nativo",
       "titulo": "MEI 2027: Teto R$ 110 mil e Nota Pra Tudo?!",
-      "video_local": "episodios/ep16_mei_reforma_2027/ep16_mei_reforma_2027_v2_oficial.mp4",
-      "capa_local": "episodios/ep16_mei_reforma_2027/ep16_mei_reforma_2027_capa.jpg",
-      "metadados_txt": "episodios/ep16_mei_reforma_2027/ep16_mei_reforma_2027.txt",
+      "video_local": "episodios/ep12_mei_reforma_2027/ep12_mei_reforma_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep12_mei_reforma_2027/ep12_mei_reforma_2027_capa.jpg",
+      "metadados_txt": "episodios/ep12_mei_reforma_2027/ep12_mei_reforma_2027.txt",
       "publicado_em": {
         "youtube": false,
         "instagram": false,
         "tiktok": false
       },
       "drive_file_id": "1XmH_IFqCAyNPHvC2ctdjCN3U1WIKBuHt",
-      "video_url": "https://drive.google.com/uc?export=download&id=1XmH_IFqCAyNPHvC2ctdjCN3U1WIKBuHt"
+      "video_url": "https://drive.google.com/uc?export=download&id=1XmH_IFqCAyNPHvC2ctdjCN3U1WIKBuHt",
+      "youtube_video_id": "dHCdH8NjlHo",
+      "ig_drive_file_id": "17_hFSpkO43w1WcdAdsDiZ8XVRuKXTCrY"
     },
     {
-      "episodio": "ep17_carro_imposto_pecado_2027",
-      "data_publicacao": "2026-12-20",
-      "horario": "18:30",
-      "status": "aprovado",
-      "titulo": "Carro no Imposto do Pecado em 2027?!",
-      "video_local": "episodios/ep17_carro_imposto_pecado_2027/ep17_carro_imposto_pecado_2027_v2_oficial.mp4",
-      "capa_local": "episodios/ep17_carro_imposto_pecado_2027/ep17_carro_imposto_pecado_2027_capa.jpg",
-      "metadados_txt": "episodios/ep17_carro_imposto_pecado_2027/ep17_carro_imposto_pecado_2027.txt",
+      "episodio": "ep13_uber_onibus_transporte_2027",
+      "data_publicacao": "2026-12-19",
+      "horario": "19:30",
+      "status": "agendado_nativo",
+      "titulo": "Uber +28% e Ônibus Zerado em 2027?!",
+      "video_local": "episodios/ep13_uber_onibus_transporte_2027/ep13_uber_onibus_transporte_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep13_uber_onibus_transporte_2027/ep13_uber_onibus_transporte_2027_capa.jpg",
+      "metadados_txt": "episodios/ep13_uber_onibus_transporte_2027/ep13_uber_onibus_transporte_2027.txt",
       "publicado_em": {
         "youtube": false,
         "instagram": false,
         "tiktok": false
       },
-      "drive_file_id": "1gNq9V4HGY2niDtLJEFky3f379YSUAYXX",
-      "video_url": "https://drive.google.com/uc?export=download&id=1gNq9V4HGY2niDtLJEFky3f379YSUAYXX"
+      "drive_file_id": "1zN0crPP9yW5fLwQdrHwJcKckUrPZakCL",
+      "video_url": "https://drive.google.com/uc?export=download&id=1zN0crPP9yW5fLwQdrHwJcKckUrPZakCL",
+      "youtube_video_id": "ljEBI3vIhsI",
+      "ig_drive_file_id": "17KPNkdnj429y1WqF3bgfRE43pm9MBMR0"
+    },
+    {
+      "episodio": "ep14_casa_propria_imovel_2027",
+      "data_publicacao": "2026-12-20",
+      "horario": "19:30",
+      "status": "agendado_nativo",
+      "titulo": "Casa Própria com 28% de Imposto em 2027?!",
+      "video_local": "episodios/ep14_casa_propria_imovel_2027/ep14_casa_propria_imovel_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep14_casa_propria_imovel_2027/ep14_casa_propria_imovel_2027_capa.jpg",
+      "metadados_txt": "episodios/ep14_casa_propria_imovel_2027/ep14_casa_propria_imovel_2027.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "19azH8FenXDqSf4XuYb5nn-E1FZ1dfqJR",
+      "video_url": "https://drive.google.com/uc?export=download&id=19azH8FenXDqSf4XuYb5nn-E1FZ1dfqJR",
+      "youtube_video_id": "-ukWTS_gkj4",
+      "ig_drive_file_id": "14JHZmKm9jYnsnpv1mzqs_EbmCkJPUYvT"
+    },
+    {
+      "episodio": "ep15_internet_celular_streaming_2027",
+      "data_publicacao": "2026-12-21",
+      "horario": "19:30",
+      "status": "agendado_nativo",
+      "titulo": "Celular, Internet e Spotify +Caros em 2027?!",
+      "video_local": "episodios/ep15_internet_celular_streaming_2027/ep15_internet_celular_streaming_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep15_internet_celular_streaming_2027/ep15_internet_celular_streaming_2027_capa.jpg",
+      "metadados_txt": "episodios/ep15_internet_celular_streaming_2027/ep15_internet_celular_streaming_2027.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1yC-rI98l_td2IZ9cfRAV34etADPqUU1Q",
+      "video_url": "https://drive.google.com/uc?export=download&id=1yC-rI98l_td2IZ9cfRAV34etADPqUU1Q",
+      "youtube_video_id": "UMyLY4jbhn8",
+      "ig_drive_file_id": "1oAJYW1k2pnsmPKUQUWQ-7GNoTifkJqRH"
+    },
+    {
+      "episodio": "ep16_remedios_imposto_zero",
+      "data_publicacao": "2026-12-22",
+      "horario": "19:30",
+      "status": "agendado_nativo",
+      "titulo": "Remédio com Imposto ZERO em 2027?!",
+      "video_local": "episodios/ep16_remedios_imposto_zero/ep16_remedios_imposto_zero_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep16_remedios_imposto_zero/ep16_remedios_imposto_zero.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1QdWnvGe-JoptpMYTeIDVytbNv7ShP4B6",
+      "video_url": "https://drive.google.com/uc?export=download&id=1QdWnvGe-JoptpMYTeIDVytbNv7ShP4B6",
+      "capa_local": "episodios/ep16_remedios_imposto_zero/ep16_remedios_imposto_zero_capa.jpg",
+      "youtube_video_id": "XBaZs9G-PyI",
+      "ig_drive_file_id": "1L1coLRzJaeMKAp81OCSx1xpkFyGaGNeb"
+    },
+    {
+      "episodio": "ep17_compras_internacionais_cbs",
+      "data_publicacao": "2026-12-23",
+      "horario": "19:30",
+      "status": "aprovado",
+      "titulo": "Shein e Shopee em 2027: Nova Taxa?!",
+      "video_local": "episodios/ep17_compras_internacionais_cbs/ep17_compras_internacionais_cbs_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep17_compras_internacionais_cbs/ep17_compras_internacionais_cbs.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1jGtuyqglh6oUtt_L6UpEDODiVlszXR3F",
+      "video_url": "https://drive.google.com/uc?export=download&id=1jGtuyqglh6oUtt_L6UpEDODiVlszXR3F",
+      "capa_local": "episodios/ep17_compras_internacionais_cbs/ep17_compras_internacionais_cbs_capa.jpg",
+      "ig_drive_file_id": "1zKJDVNaYf3SJRDIrCC-QKrPkfTOFPh5K"
     },
     {
       "episodio": "ep18_racao_pet_reforma_2027",
-      "data_publicacao": "2026-12-21",
-      "horario": "12:00",
+      "data_publicacao": "2026-12-24",
+      "horario": "19:30",
       "status": "aprovado",
       "titulo": "Ração do Boi Cai, a do Pet Paga Cheio?!",
       "video_local": "episodios/ep18_racao_pet_reforma_2027/ep18_racao_pet_reforma_2027_v2_oficial.mp4",
@@ -297,12 +315,13 @@
         "tiktok": false
       },
       "drive_file_id": "124OXPmOkcgEnEBKiA408Xcc1-AzgSXlJ",
-      "video_url": "https://drive.google.com/uc?export=download&id=124OXPmOkcgEnEBKiA408Xcc1-AzgSXlJ"
+      "video_url": "https://drive.google.com/uc?export=download&id=124OXPmOkcgEnEBKiA408Xcc1-AzgSXlJ",
+      "ig_drive_file_id": "1jSsrmO6OThezgKWTRpP6bL54SrnANrtf"
     },
     {
       "episodio": "ep19_higiene_limpeza_2027",
-      "data_publicacao": "2026-12-21",
-      "horario": "18:30",
+      "data_publicacao": "2026-12-25",
+      "horario": "19:30",
       "status": "aprovado",
       "titulo": "Shampoo e Sabão no Imposto Cheio em 2027?!",
       "video_local": "episodios/ep19_higiene_limpeza_2027/ep19_higiene_limpeza_2027_v2_oficial.mp4",
@@ -314,82 +333,84 @@
         "tiktok": false
       },
       "drive_file_id": "1-Y6_k-yrYunxxZ2pNUG8aoGifBQPkqUP",
-      "video_url": "https://drive.google.com/uc?export=download&id=1-Y6_k-yrYunxxZ2pNUG8aoGifBQPkqUP"
+      "video_url": "https://drive.google.com/uc?export=download&id=1-Y6_k-yrYunxxZ2pNUG8aoGifBQPkqUP",
+      "ig_drive_file_id": "1Wo9icAAYstkQL1w0FhX43oPGviQIioSj"
     },
     {
-      "episodio": "ep20_ifood_restaurante_2027",
-      "data_publicacao": "2026-12-17",
+      "episodio": "ep20_carro_imposto_pecado_2027",
+      "data_publicacao": "2026-12-26",
       "horario": "19:30",
-      "status": "agendado_nativo",
-      "titulo": "iFood 2027: Marmita -40%, Refri CHEIO?!",
-      "video_local": "episodios/ep20_ifood_restaurante_2027/ep20_ifood_restaurante_2027_v2_oficial.mp4",
-      "capa_local": "episodios/ep20_ifood_restaurante_2027/ep20_ifood_restaurante_2027_capa.jpg",
-      "metadados_txt": "episodios/ep20_ifood_restaurante_2027/ep20_ifood_restaurante_2027.txt",
+      "status": "aprovado",
+      "titulo": "Carro no Imposto do Pecado em 2027?!",
+      "video_local": "episodios/ep20_carro_imposto_pecado_2027/ep20_carro_imposto_pecado_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep20_carro_imposto_pecado_2027/ep20_carro_imposto_pecado_2027_capa.jpg",
+      "metadados_txt": "episodios/ep20_carro_imposto_pecado_2027/ep20_carro_imposto_pecado_2027.txt",
       "publicado_em": {
         "youtube": false,
         "instagram": false,
         "tiktok": false
       },
-      "drive_file_id": "1FfD6DZraD3Tg69ti379mB0j8MhP_W3Vk",
-      "video_url": "https://drive.google.com/uc?export=download&id=1FfD6DZraD3Tg69ti379mB0j8MhP_W3Vk"
+      "drive_file_id": "1gNq9V4HGY2niDtLJEFky3f379YSUAYXX",
+      "video_url": "https://drive.google.com/uc?export=download&id=1gNq9V4HGY2niDtLJEFky3f379YSUAYXX",
+      "ig_drive_file_id": "1_JWO24E_LOaxojBY8M2qQJ8YfHWt-crt"
     },
     {
-      "episodio": "ep21_uber_onibus_transporte_2027",
-      "data_publicacao": "2026-12-22",
-      "horario": "18:30",
+      "episodio": "ep21_saude_desconto_60",
+      "data_publicacao": "2026-12-27",
+      "horario": "19:30",
       "status": "aprovado",
-      "titulo": "Uber +28% e Ônibus Zerado em 2027?!",
-      "video_local": "episodios/ep21_uber_onibus_transporte_2027/ep21_uber_onibus_transporte_2027_v2_oficial.mp4",
-      "capa_local": "episodios/ep21_uber_onibus_transporte_2027/ep21_uber_onibus_transporte_2027_capa.jpg",
-      "metadados_txt": "episodios/ep21_uber_onibus_transporte_2027/ep21_uber_onibus_transporte_2027.txt",
+      "titulo": "Plano de Saúde -60% em 2027? Pegadinha!",
+      "video_local": "episodios/ep21_saude_desconto_60/ep21_saude_desconto_60_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep21_saude_desconto_60/ep21_saude_desconto_60.txt",
       "publicado_em": {
         "youtube": false,
         "instagram": false,
         "tiktok": false
       },
-      "drive_file_id": "1zN0crPP9yW5fLwQdrHwJcKckUrPZakCL",
-      "video_url": "https://drive.google.com/uc?export=download&id=1zN0crPP9yW5fLwQdrHwJcKckUrPZakCL"
+      "drive_file_id": "1YoEe68guUeFEUYxETQH71-3EpK9GrGma",
+      "video_url": "https://drive.google.com/uc?export=download&id=1YoEe68guUeFEUYxETQH71-3EpK9GrGma",
+      "capa_local": "episodios/ep21_saude_desconto_60/ep21_saude_desconto_60_capa.jpg"
     },
     {
-      "episodio": "ep22_casa_propria_imovel_2027",
-      "data_publicacao": "2026-12-23",
-      "horario": "12:00",
+      "episodio": "ep22_profissionais_liberais_30",
+      "data_publicacao": "2026-12-28",
+      "horario": "19:30",
       "status": "aprovado",
-      "titulo": "Casa Própria com 28% de Imposto em 2027?!",
-      "video_local": "episodios/ep22_casa_propria_imovel_2027/ep22_casa_propria_imovel_2027_v2_oficial.mp4",
-      "capa_local": "episodios/ep22_casa_propria_imovel_2027/ep22_casa_propria_imovel_2027_capa.jpg",
-      "metadados_txt": "episodios/ep22_casa_propria_imovel_2027/ep22_casa_propria_imovel_2027.txt",
+      "titulo": "Autônomos em 2027: Desconto que Dobra?!",
+      "video_local": "episodios/ep22_profissionais_liberais_30/ep22_profissionais_liberais_30_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep22_profissionais_liberais_30/ep22_profissionais_liberais_30.txt",
       "publicado_em": {
         "youtube": false,
         "instagram": false,
         "tiktok": false
       },
-      "drive_file_id": "19azH8FenXDqSf4XuYb5nn-E1FZ1dfqJR",
-      "video_url": "https://drive.google.com/uc?export=download&id=19azH8FenXDqSf4XuYb5nn-E1FZ1dfqJR"
+      "drive_file_id": "17f09D_KSYlOMi2TfvteqwVqkDJ4Cko_u",
+      "video_url": "https://drive.google.com/uc?export=download&id=17f09D_KSYlOMi2TfvteqwVqkDJ4Cko_u",
+      "capa_local": "episodios/ep22_profissionais_liberais_30/ep22_profissionais_liberais_30_capa.jpg"
     },
     {
-      "episodio": "ep23_internet_celular_streaming_2027",
-      "data_publicacao": "2026-12-23",
-      "horario": "18:30",
+      "episodio": "ep23_escola_mensalidade_2027",
+      "data_publicacao": "2026-12-29",
+      "horario": "19:30",
       "status": "aprovado",
-      "titulo": "Celular, Internet e Spotify +Caros em 2027?!",
-      "video_local": "episodios/ep23_internet_celular_streaming_2027/ep23_internet_celular_streaming_2027_v2_oficial.mp4",
-      "capa_local": "episodios/ep23_internet_celular_streaming_2027/ep23_internet_celular_streaming_2027_capa.jpg",
-      "metadados_txt": "episodios/ep23_internet_celular_streaming_2027/ep23_internet_celular_streaming_2027.txt",
+      "titulo": "Mensalidade Escolar +Cara em 2027?!",
+      "video_local": "episodios/ep23_escola_mensalidade_2027/ep23_escola_mensalidade_2027_v2_oficial.mp4",
+      "metadados_txt": "episodios/ep23_escola_mensalidade_2027/ep23_escola_mensalidade_2027.txt",
       "publicado_em": {
         "youtube": false,
         "instagram": false,
         "tiktok": false
       },
-      "drive_file_id": "1yC-rI98l_td2IZ9cfRAV34etADPqUU1Q",
-      "video_url": "https://drive.google.com/uc?export=download&id=1yC-rI98l_td2IZ9cfRAV34etADPqUU1Q"
+      "drive_file_id": "10Tt5Ajh8ZqA0oADIHc14ZwyKN1xdwsZv",
+      "video_url": "https://drive.google.com/uc?export=download&id=10Tt5Ajh8ZqA0oADIHc14ZwyKN1xdwsZv",
+      "capa_local": "episodios/ep23_escola_mensalidade_2027/ep23_escola_mensalidade_2027_capa.jpg"
     },
     {
       "episodio": "ep24_gasolina_combustivel_2027",
-      "data_publicacao": "2026-12-24",
-      "horario": "12:00",
+      "data_publicacao": "2026-12-30",
+      "horario": "19:30",
       "status": "em_revisao",
-      "titulo": "GASOLINA COM 3 AUMENTOS DE IMPOSTO EM 2027?! A VERDADE NA BOMBA!",
+      "titulo": "Gasolina +Cara em 2027? A Verdade na Bomba!",
       "video_local": "episodios/ep24_gasolina_combustivel_2027/ep24_gasolina_combustivel_2027_v2_oficial.mp4",
       "capa_local": "episodios/ep24_gasolina_combustivel_2027/ep24_gasolina_combustivel_2027_capa.jpg",
       "metadados_txt": "episodios/ep24_gasolina_combustivel_2027/ep24_gasolina_combustivel_2027.txt",

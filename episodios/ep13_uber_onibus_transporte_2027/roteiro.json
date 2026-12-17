@@ -1,0 +1,95 @@
+{
+  "episodio": "ep13_uber_onibus_transporte_2027",
+  "titulo": "Uber +28% e Ônibus Zerado em 2027?!",
+  "gancho_topo": "UBER VAI SUBIR 28%?",
+  "highlights_red": [
+    "28%",
+    "ÔNIBUS",
+    "DIESEL",
+    "25%",
+    "NANOEMPREENDEDOR"
+  ],
+  "cta_comentario": "Em 2027 você vai encarar o busão lotado ou vai pagar o Uber? Comenta aqui 👇",
+  "palavras_busca_tiktok": [
+    "reforma tributaria 2027",
+    "uber motorista nanoempreendedor 25 por cento",
+    "passagem onibus imposto zero 2027"
+  ],
+  "descricao": "Ônibus urbano tem isenção, mas sem abater diesel a tarifa não despenca — e o motorista de app ganhou a regra dos 25% do nanoempreendedor!\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023 (art. 156-A, § 7º), LC 214/2025 (arts. 26, IV e § 10; 49; 157; 285 e 286), LC 227/2026 e Ato Conjunto RFB/CGIBS nº 6/2026",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, energetic Brazilian Portuguese male voice, fast urgent hook delivery",
+      "carimbo": {
+        "texto": "28% NO UBER?!",
+        "cor": "#E63946",
+        "atraso": 0.25
+      },
+      "texto": "O Uber vai subir 28% em 2027 enquanto o ônibus zera a tarifa?! Calma que te enganaram!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, sharp, knowing Brazilian Portuguese male voice explaining tax loopholes",
+      "carimbo": {
+        "texto": "SEM ABATER DIESEL!",
+        "cor": "#D97706",
+        "atraso": 0.4
+      },
+      "texto": "Ônibus e metrô urbanos são isentos, mas a empresa não abate imposto do diesel nem das peças. Resultado: a passagem não despenca!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Worried, exasperated Brazilian Portuguese older male voice, relatable driver tone",
+      "carimbo": {
+        "texto": "E O MOTORISTA?!",
+        "cor": "#E63946",
+        "atraso": 0.35
+      },
+      "texto": "E eu no aplicativo? O passageiro vai sumir se a corrida explodir!"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Confident, brisk, authoritative Brazilian Portuguese male voice breaking down the math",
+      "carimbo": {
+        "texto": "REGRA DOS 25%!",
+        "cor": "#2E7D32",
+        "atraso": 0.4
+      },
+      "texto": "Respira! Motorista sem MEI vira nanoempreendedor: só 25% do bruto entra no limite. Abaixo de meio teto do MEI, zera IBS e CBS!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Alert, skeptical, fast-paced Brazilian Portuguese male voice pointing out the catch",
+      "carimbo": {
+        "texto": "VIAGEM: SÓ 40%!",
+        "cor": "#E63946",
+        "atraso": 0.35
+      },
+      "texto": "Mas a taxa do app paga CBS, e ônibus de viagem só tem 40% de desconto!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Playful, biting, direct Brazilian Portuguese male voice closing with a provocative question",
+      "carimbo": {
+        "texto": "BUSÃO OU APP?",
+        "cor": "#1B3B6F",
+        "atraso": 0.4
+      },
+      "texto": "Quem já é MEI precisa fazer conta. E você em 2027: vai de busão ou de aplicativo?"
+    }
+  ],
+  "cta_dm": "Envia no Direct pra quem usa Uber ou ônibus todo dia!"
+}

@@ -1,6 +1,6 @@
 {
   "episodio": "ep24_gasolina_combustivel_2027",
-  "titulo": "GASOLINA COM 3 AUMENTOS DE IMPOSTO EM 2027?! A VERDADE NA BOMBA!",
+  "titulo": "Gasolina +Cara em 2027? A Verdade na Bomba!",
   "gancho_topo": "GASOLINA MAIS CARA?!",
   "highlights_red": [
     "gasolina",
@@ -75,5 +75,6 @@
       "style_override": "Playful, biting, punchy Brazilian Portuguese male voice closing with a provocative question",
       "texto": "Acertou na bomba! Escapou do Imposto do Pecado, mas a mordida vem em três parcelas. E aí: carro ou ônibus em 2027?"
     }
-  ]
+  ],
+  "cta_dm": "Envia no Direct pra quem abastece o carro toda semana!"
 }

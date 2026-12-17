@@ -1,0 +1,95 @@
+{
+  "episodio": "ep14_casa_propria_imovel_2027",
+  "titulo": "Casa Própria com 28% de Imposto em 2027?!",
+  "gancho_topo": "IMPOSTO NA CASA PRÓPRIA?!",
+  "highlights_red": [
+    "28%",
+    "ZERO",
+    "50%",
+    "100 mil",
+    "ITBI"
+  ],
+  "cta_comentario": "Você prefere comprar apê pronto ou construir do zero em 2027? Comenta aqui 👇",
+  "palavras_busca_tiktok": [
+    "reforma tributaria 2027",
+    "casa propria imposto 2027",
+    "comprar imovel reforma tributaria"
+  ],
+  "descricao": "Vai ter imposto de 28% na compra da casa própria em 2027? Descubra quem paga ZERO, o desconto de 50% e a pegadinha dos materiais de construção.\n\n#ReformaTributaria #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023 e LC 214/2025 (arts. 251 a 261, com redação atualizada pela LC 227/2026)",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, high-energy Brazilian Portuguese male voice, outraged disbelief",
+      "carimbo": {
+        "texto": "28% NA CASA?!",
+        "cor": "#E63946",
+        "atraso": 0.25
+      },
+      "texto": "Vão morder 28% de imposto na sua casa própria em 2027?! Que absurdo é esse?!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sharp, sarcastic, confident Brazilian Portuguese male voice, fast explanatory tone",
+      "carimbo": {
+        "texto": "USADA: ZERO!",
+        "cor": "#2E7D32",
+        "atraso": 0.45
+      },
+      "texto": "Menos fake news, Zé! Cidadão comum que vende casa usada paga ZERO de CBS e IBS. Só entra quem negocia mais de 3 imóveis no ano!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Relieved then curious Brazilian Portuguese older male voice, everyday conversational tone",
+      "carimbo": {
+        "texto": "E NA PLANTA?",
+        "cor": "#D97706",
+        "atraso": 0.4
+      },
+      "texto": "Ufa! E quem vai financiar apartamento novo direto da construtora, vai tomar imposto cheio na cabeça?"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Clever, authoritative, crisp Brazilian Portuguese male voice, emphasizing numbers clearly",
+      "carimbo": {
+        "texto": "-100 MIL REAIS!",
+        "cor": "#1B3B6F",
+        "atraso": 0.5
+      },
+      "texto": "Nada disso! Imóvel tem 50% de desconto na alíquota. E casa nova ainda ganha redutor social de 100 mil reais antes da conta!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Alert, frustrated, rapid Brazilian Portuguese male voice warning about a hidden trap",
+      "carimbo": {
+        "texto": "TEM PEGADINHA!",
+        "cor": "#E63946",
+        "atraso": 0.35
+      },
+      "texto": "Mas tem pegadinha! Se você construir por conta própria, o cimento e o tijolo pagam imposto cheio, e o ITBI da prefeitura não sumiu!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Punchy, biting, fast-paced Brazilian Portuguese male voice closing with an engaging question",
+      "carimbo": {
+        "texto": "PRONTO OU OBRA?",
+        "cor": "#D97706",
+        "atraso": 0.4
+      },
+      "texto": "Exato! Apê pronto tem alívio, mas obra no CPF sente no bolso. Vai comprar pronto ou encarar obra? Manda no DM pro seu amigo!"
+    }
+  ],
+  "cta_dm": "Envia no Direct pra quem sonha em comprar imóvel em 2027!"
+}
