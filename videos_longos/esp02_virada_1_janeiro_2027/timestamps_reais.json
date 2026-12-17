@@ -1,0 +1,48 @@
+{
+  "total_duration": "4:02",
+  "total_seconds": 242.04,
+  "capitulos": [
+    {
+      "capitulo": "intro",
+      "timestamp": "0:00",
+      "seconds": 0.0,
+      "titulo": "O que vira a chave em 1º de janeiro de 2027"
+    },
+    {
+      "capitulo": "entra",
+      "timestamp": "0:27",
+      "seconds": 27.43,
+      "titulo": "Bloco 1: O que JÁ VALE em 1º de janeiro de 2027"
+    },
+    {
+      "capitulo": "alivia",
+      "timestamp": "0:57",
+      "seconds": 57.24,
+      "titulo": "Bloco 2: O que ALIVIA (Cesta Básica 0% + Cashback do Povo)"
+    },
+    {
+      "capitulo": "pesa",
+      "timestamp": "1:26",
+      "seconds": 85.92,
+      "titulo": "Bloco 3: O que PODE PESAR (Serviços, Saúde, Escola e Split Payment)"
+    },
+    {
+      "capitulo": "fakenews",
+      "timestamp": "2:01",
+      "seconds": 121.14,
+      "titulo": "Bloco 4: O que é FAKE NEWS pra amanhã (28%, Aluguel, Pix e Herança)"
+    },
+    {
+      "capitulo": "nota_fiscal",
+      "timestamp": "2:30",
+      "seconds": 149.66,
+      "titulo": "Nota fiscal transparente e o checklist prático de amanhã"
+    },
+    {
+      "capitulo": "checklist",
+      "timestamp": "3:33",
+      "seconds": 213.31,
+      "titulo": "Checklist de 1º de janeiro + Kit Sobrevivência 2027"
+    }
+  ]
+}

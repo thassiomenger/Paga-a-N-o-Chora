@@ -1,0 +1,48 @@
+{
+  "total_duration": "4:05",
+  "total_seconds": 245.45,
+  "capitulos": [
+    {
+      "capitulo": "intro",
+      "timestamp": "0:00",
+      "seconds": 0.0,
+      "titulo": "O susto do MEI e do Simples Nacional em 2027"
+    },
+    {
+      "capitulo": "das",
+      "timestamp": "0:29",
+      "seconds": 28.83,
+      "titulo": "O que NÃO muda para quem vende ao consumidor final (PF)"
+    },
+    {
+      "capitulo": "b2b",
+      "timestamp": "1:01",
+      "seconds": 60.71,
+      "titulo": "A armadilha do Crédito B2B: Simples Puro vs Simples Híbrido"
+    },
+    {
+      "capitulo": "split",
+      "timestamp": "1:44",
+      "seconds": 104.4,
+      "titulo": "Split Payment e o fim da folga no capital de giro"
+    },
+    {
+      "capitulo": "armadilhas",
+      "timestamp": "2:16",
+      "seconds": 136.48,
+      "titulo": "As 2 armadilhas fatais: NCM no caixa e Pix PF/PJ misturado"
+    },
+    {
+      "capitulo": "teto_mei",
+      "timestamp": "2:42",
+      "seconds": 161.65,
+      "titulo": "Estourar o teto de R$ 81 mil no MEI + margem na maquininha"
+    },
+    {
+      "capitulo": "checklist",
+      "timestamp": "3:39",
+      "seconds": 218.99,
+      "titulo": "Plano de ação em 3 passos antes de janeiro"
+    }
+  ]
+}

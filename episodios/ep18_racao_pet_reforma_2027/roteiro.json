@@ -1,6 +1,6 @@
 {
   "episodio": "ep18_racao_pet_reforma_2027",
-  "titulo": "RAÇÃO DO BOI TEM DESCONTO, MAS A DO SEU PET PAGA IMPOSTO CHEIO EM 2027?!",
+  "titulo": "Ração do Boi Cai, a do Pet Paga Cheio?!",
   "gancho_topo": "IMPOSTO CHEIO NO PET?!",
   "highlights_red": [
     "imposto",
@@ -80,5 +80,6 @@
       },
       "texto": "Tudo na alíquota cheia, sem dó, com a CBS valendo em 2027! E aí: vai fantasiar o Totó de bezerro ou pagar sem chorar?"
     }
-  ]
+  ],
+  "cta_dm": "Envia no Direct pra quem tem cachorro ou gato em casa!"
 }

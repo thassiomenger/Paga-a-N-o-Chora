@@ -1,0 +1,23 @@
+TERMOMETRO DO MEI - CONTROLE DE FATURAMENTO ANUAL,,
+Limite Anual do MEI 2027 (R$),110000,LC 238/2026 (Prospera MEI) - R$ 9.166/mes (proporcional se abrir no meio do ano)
+,,
+Mes,Faturamento Bruto do Mes (R$),% do Limite Anual
+Janeiro,5200,=B5/$B$2
+Fevereiro,4800,=B6/$B$2
+Marco,6100,=B7/$B$2
+Abril,5500,=B8/$B$2
+Maio,6400,=B9/$B$2
+Junho,5900,=B10/$B$2
+Julho,0,=B11/$B$2
+Agosto,0,=B12/$B$2
+Setembro,0,=B13/$B$2
+Outubro,0,=B14/$B$2
+Novembro,0,=B15/$B$2
+Dezembro,0,=B16/$B$2
+,,
+PAINEL RESUMO (NAO EDITAR),,
+Total Faturado no Ano (R$),=SUM(B5:B16),Soma de tudo que entrou no CNPJ no ano
+Media Mensal (Meses Preenchidos),"=AVERAGEIF(B5:B16,"">0"")",Media apenas dos meses com venda lancada
+% do Limite Anual Ja Usado,=B19/$B$2,Teto 2027 = R$ 110 mil; tolerancia +20% vai ate R$ 132 mil (fique atento acima de 75%)
+Quanto Ainda Falta para o Limite (R$),=B2-B19,Se ficar negativo voce estourou o teto
+Status do Termometro,"=IF(B21>=0.95,""RISCO DE ESTOURAR - FALE COM CONTADOR"",IF(B21>=0.75,""ATENCAO - JA PASSOU DE 75% DO LIMITE"",""OK - DENTRO DA ZONA SEGURA""))",Alerta automatico do Leao Sincericida

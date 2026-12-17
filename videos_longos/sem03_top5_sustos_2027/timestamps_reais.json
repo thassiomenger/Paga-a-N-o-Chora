@@ -1,0 +1,42 @@
+{
+  "total_duration": "4:36",
+  "total_seconds": 276.1,
+  "capitulos": [
+    {
+      "capitulo": "intro",
+      "timestamp": "0:00",
+      "seconds": 0.0,
+      "titulo": "Os 5 sustos da semana que mexem direto no seu mês"
+    },
+    {
+      "capitulo": "top5",
+      "timestamp": "0:27",
+      "seconds": 26.8,
+      "titulo": "#5 Carro no Imposto do Pecado em fev/2027: a conta no zero km vs usado"
+    },
+    {
+      "capitulo": "top4",
+      "timestamp": "1:03",
+      "seconds": 63.41,
+      "titulo": "#4 Pegadinha do iFood: prato -40%, lata cheia e o erro que custa o desconto"
+    },
+    {
+      "capitulo": "top3",
+      "timestamp": "1:45",
+      "seconds": 104.97,
+      "titulo": "#3 Uber e ônibus em 2027: a conta dos 25% do nanoempreendedor"
+    },
+    {
+      "capitulo": "top2",
+      "timestamp": "2:33",
+      "seconds": 152.93,
+      "titulo": "#2 Casa própria: 28% é fake news, mas obra no CPF pesa no bolso"
+    },
+    {
+      "capitulo": "top1",
+      "timestamp": "3:27",
+      "seconds": 207.08,
+      "titulo": "#1 Celular, internet e Spotify em janeiro: 10,5% + ICMS até 23%"
+    }
+  ]
+}

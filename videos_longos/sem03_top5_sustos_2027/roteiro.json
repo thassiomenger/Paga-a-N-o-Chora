@@ -1,0 +1,355 @@
+{
+  "episodio": "sem03_top5_sustos_2027",
+  "titulo": "CELULAR, IFOOD E UBER EM 2027?! Os 5 Maiores Sustos da Semana (O #1 Pesa no Boleto!)",
+  "formato": "16:9",
+  "resolucao": "1920x1080",
+  "voice_speed": 1.12,
+  "fonte_legal": "EC 132/2023, LC 214/2025, LC 227/2026, MP 1.399/2026, Decreto 12.955/2026, RSF 61/2026 e Ato Conjunto RFB/CGIBS 6/2026.",
+  "disclaimer": "Conteúdo estritamente educacional (EC 132/2023 e LC 214/2025). Não substitui consultoria contábil ou jurídica individual.",
+  "thumbnail": {
+    "img_principal": "episodios/ep23_internet_celular_streaming_2027/cenas/cena_01.jpg",
+    "img_secundaria": "episodios/ep20_ifood_restaurante_2027/cenas/cena_02.jpg",
+    "topo": "TOP 5 DA SEMANA • 2027",
+    "linha1": "CELULAR E",
+    "linha2": "IFOOD 2027?!",
+    "selo_baixo": "5 SUSTOS NO BOLSO"
+  },
+  "falas": [
+    {
+      "cena": "episodios/ep23_internet_celular_streaming_2027/cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "intro",
+      "titulo_capitulo": "Os 5 sustos da semana que mexem direto no seu mês",
+      "selo_topo": "ABERTURA • TOP 5 DA SEMANA",
+      "sfx": "buzzer",
+      "style_override": "Shocked, indignant, punchy Brazilian Portuguese male voice, fast urgent hook in the first seconds.",
+      "carimbo": {"texto": "MEXEU NO MÊS!", "cor": "#E63946", "atraso": 0.35},
+      "painel": {
+        "tipo": "contador_choque",
+        "tag": "CBS DE 10,5% + IMPOSTO SELETIVO 2027",
+        "titulo": "ATÉ O CELULAR E O DELIVERY ENTRARAM",
+        "numero_destaque": "10,5% + ICMS",
+        "legenda_numero": "Celular, Spotify, Uber, iFood, casa própria e carro em 2027",
+        "itens": [
+          {"rotulo": "Carro no Pecado", "valor": "De 6,3% a 30% em fev/2027"},
+          {"rotulo": "Uber Nanoempreendedor", "valor": "Regra dos 25% até R$ 162k"},
+          {"rotulo": "Celular e Streaming", "valor": "Salto de 3,65% para 10,5%"}
+        ]
+      },
+      "texto": "Celular e Spotify subindo em janeiro, carro entrando no Imposto do Pecado e iFood cobrando dois impostos diferentes no mesmo combo?! Tudo isso explodiu nos Shorts desta semana!"
+    },
+    {
+      "cena": "episodios/ep23_internet_celular_streaming_2027/cenas/cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "intro",
+      "titulo_capitulo": "Os 5 sustos da semana que mexem direto no seu mês",
+      "selo_topo": "ABERTURA • O QUE NÃO COUBE NOS SHORTS",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "lista_ranking",
+        "tag": "RANKING DECRESCENTE (#5 AO #1)",
+        "titulo": "OS 5 MAIORES SUSTOS DA SEMANA",
+        "itens": [
+          {"badge": "#5", "titulo": "Carro no Imposto do Pecado (Fev/2027)", "cor": "#1B3B6F"},
+          {"badge": "#4", "titulo": "Pegadinha do combo no iFood", "cor": "#D97706"},
+          {"badge": "#3", "titulo": "Uber e ônibus: regra dos 25%", "cor": "#2E7D32"},
+          {"badge": "#2", "titulo": "Casa própria e obra no CPF", "cor": "#1B3B6F"},
+          {"badge": "#1", "titulo": "???", "cor": "#E63946"}
+        ]
+      },
+      "texto": "Calma, Zé! Nos cinquenta segundos dos Shorts não deu tempo de abrir a calculadora. Hoje eu trago os cinco maiores sustos da semana com as contas reais no bolso — e segura até o número um porque a sua conta de celular e internet vai sentir logo em janeiro. Bora pro número cinco!"
+    },
+    {
+      "cena": "episodios/ep17_carro_imposto_pecado_2027/cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top5",
+      "titulo_capitulo": "#5 Carro no Imposto do Pecado em fev/2027: a conta no zero km vs usado",
+      "selo_topo": "#5 • CARRO NO PECADO",
+      "sfx": "pop",
+      "carimbo": {"texto": "02 DE FEV/2027!", "cor": "#E63946", "atraso": 0.45},
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "LC 214/2025 + MP 1.399/2026",
+        "titulo": "COMO FICA O IMPOSTO NO CARRO",
+        "colunas": ["Categoria", "Regra em 2027", "Alíquota Seletivo"],
+        "linhas": [
+          ["Carro flex eficiente / híbrido leve", "Troca IPI por Seletivo (fev)", "A partir de ~6,3%"],
+          ["SUV / carro potente e poluente", "Pesa por potência e emissão", "Até 30%"],
+          ["Elétrico, moto, caminhão, PCD, táxi", "Ficam protegidos na lei", "0% de Seletivo"],
+          ["Carro usado entre pessoas físicas", "Fora da incidência", "Sem Seletivo"]
+        ]
+      },
+      "texto": "No número cinco: o carro entrou no Imposto Seletivo a partir de dois de fevereiro de dois mil e vinte e sete — indo de seis vírgula três por cento até trinta por cento — enquanto motos, caminhões, PCD, taxistas e elétricos ficaram no zero!"
+    },
+    {
+      "cena": "episodios/ep17_carro_imposto_pecado_2027/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top5",
+      "titulo_capitulo": "#5 Carro no Imposto do Pecado em fev/2027: a conta no zero km vs usado",
+      "selo_topo": "#5 • CONTA NO CARRO DE R$ 100 MIL",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "SIMULAÇÃO EM CARRO DE R$ 100.000",
+        "titulo": "DO POPULAR EFICIENTE AO POLUENTE",
+        "subtitulo": "Em janeiro ainda mantiveram o IPI; em fevereiro assume o Imposto Seletivo:",
+        "barras": [
+          {"nome": "Flex econômico (faixa inicial ~6,3%)", "valor_txt": "~R$ 6.300 de Seletivo", "pct": 30, "cor": "#2E7D32"},
+          {"nome": "Modelo potente/poluente (teto 30%)", "valor_txt": "Até R$ 30.000 de Seletivo", "pct": 95, "cor": "#E63946"}
+        ],
+        "rodape": "Atenção: carro usado vendido por CPF não paga Seletivo, mas nova revisão está prevista para 2028."
+      },
+      "texto": "Agora olha a conta que não coube no Short: num carro novo de cem mil reais, a faixa inicial de seis vírgula três por cento dá cerca de seis mil e trezentos reais — parecida com o IPI que mantiveram em janeiro. Já num SUV mais poluente batendo trinta por cento, chega a trinta mil só de Seletivo! A boa notícia é que carro usado entre pessoas físicas não paga nada disso — mas fica de olho na revisão prevista pra dois mil e vinte e oito."
+    },
+    {
+      "cena": "episodios/ep20_ifood_restaurante_2027/cenas/cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "top4",
+      "titulo_capitulo": "#4 Pegadinha do iFood: prato -40%, lata cheia e o erro que custa o desconto",
+      "selo_topo": "#4 • IFOOD & RESTAURANTE",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "COMBO DIVIDIDO!", "cor": "#E63946", "atraso": 0.4},
+      "painel": {
+        "tipo": "colunas_mercado",
+        "tag": "LC 214/2025 (ARTS. 273–276) + DEC. 12.955/2026",
+        "titulo": "SEU PEDIDO DIVIDIDO NA NOTA",
+        "colunas": [
+          {"titulo": "40% DE DESCONTO", "cor": "#2E7D32", "itens": ["Prato feito e marmita", "Lanche feito na hora", "Suco espremido na hora"]},
+          {"titulo": "IMPOSTO CHEIO", "cor": "#E63946", "itens": ["Refrigerante em lata (+Seletivo)", "Água garrafinha", "Sobremesa industrializada"]},
+          {"titulo": "FORA DA BASE", "cor": "#1B3B6F", "itens": ["Taxa do aplicativo (iFood)", "Gorjeta até 15% (garçom)", "Desde que destacado!"]}
+        ]
+      },
+      "texto": "No número quatro: no iFood e no restaurante, comida feita na hora e suco natural têm quarenta por cento de desconto no imposto — mas o refrigerante em lata e a sobremesa pronta pagam imposto cheio, e a lata ainda leva Imposto do Pecado!"
+    },
+    {
+      "cena": "episodios/ep20_ifood_restaurante_2027/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top4",
+      "titulo_capitulo": "#4 Pegadinha do iFood: prato -40%, lata cheia e o erro que custa o desconto",
+      "selo_topo": "#4 • CONTA NO COMBO DE R$ 60",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "ARMADILHA PARA DONO DE RESTAURANTE E CLIENTE",
+        "titulo": "ONDE MORA O PREJUÍZO NO COMBO",
+        "itens": [
+          {"icone": "1", "titulo": "Combo de R$ 60 (R$ 40 prato + R$ 20 lata/doce)", "desc": "O restaurante precisa separar os NCMs no caixa: 40% off nos R$ 40 e cheio nos R$ 20.", "cor": "#2E7D32"},
+          {"icone": "2", "titulo": "Erro que derruba o desconto inteiro", "desc": "Se lançar tudo como 'Combo #1' num código só sem segregar, perde os 40% em cima do prato!", "cor": "#E63946"},
+          {"icone": "3", "titulo": "Gorjeta até 15% fora do imposto", "desc": "Só escapa da CBS/IBS se vier destacada no cupom e repassada integralmente à equipe.", "cor": "#1B3B6F"}
+        ]
+      },
+      "texto": "E olha a pegadinha num combo de sessenta reais — quarenta reais do prato mais vinte reais da lata com sobremesa: pro restaurante aplicar os quarenta por cento de desconto na comida, ele é obrigado a separar cada item no sistema! Se lançar tudo num código único de combo, o Fisco cobra cheio em cima do prato inteiro — e se a gorjeta de quinze por cento não vier destacada na nota, entra na mordida também!"
+    },
+    {
+      "cena": "episodios/ep20_ifood_restaurante_2027/cenas/cena_06.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top4",
+      "titulo_capitulo": "#4 Pegadinha do iFood: prato -40%, lata cheia e o erro que custa o desconto",
+      "selo_topo": "#4 • RUMO AO #3",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "RESUMO DO #4",
+        "titulo": "SUCO DA CASA vs LATA",
+        "subtitulo": "Em 2027, o preço do combo muda conforme o que vem dentro da sacola.",
+        "cards": [
+          {"titulo": "Prato + suco natural", "valor": "-40% no imposto", "cor": "#2E7D32"},
+          {"titulo": "Lata + doce pronto", "valor": "Cheio + Seletivo", "cor": "#E63946"}
+        ],
+        "rodape": "Do delivery pro caminho do trabalho: olha a regra dos 25% no Uber (#3)!"
+      },
+      "texto": "Já aprendi: em dois mil e vinte e sete eu peço suco da casa e deixo a latinha no mercado! Agora olha o número três no transporte!"
+    },
+    {
+      "cena": "episodios/ep21_uber_onibus_transporte_2027/cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top3",
+      "titulo_capitulo": "#3 Uber e ônibus em 2027: a conta dos 25% do nanoempreendedor",
+      "selo_topo": "#3 • UBER & TRANSPORTE",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "REGRA DOS 25%!", "cor": "#2E7D32", "atraso": 0.45},
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "ATO CONJUNTO RFB/CGIBS 6/2026 + LC 214",
+        "titulo": "COMO FICA QUEM DIRIGE E QUEM PEGA TRANSPORTE",
+        "colunas": ["Modal / Perfil", "Regra 2027", "Efeito prático"],
+        "linhas": [
+          ["Ônibus e metrô urbano", "Isenção de CBS/IBS", "Não abate diesel; tarifa não despenca"],
+          ["Ônibus rodoviário (viagem)", "Desconto de 40%", "Paga 60% da alíquota padrão"],
+          ["Motorista app PF (sem MEI)", "Nanoempreendedor (25%)", "Isento até R$ 162 mil brutos/ano"],
+          ["Taxa cobrada pelo app (Uber/99)", "Tributada normalmente", "Paga CBS sobre a comissão"]
+        ]
+      },
+      "texto": "No número três: ônibus urbano tem isenção, mas sem abater diesel e peças a passagem não despenca; já o motorista de aplicativo sem MEI entrou na regra do nanoempreendedor contando só vinte e cinco por cento do bruto!"
+    },
+    {
+      "cena": "episodios/ep21_uber_onibus_transporte_2027/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top3",
+      "titulo_capitulo": "#3 Uber e ônibus em 2027: a conta dos 25% do nanoempreendedor",
+      "selo_topo": "#3 • CONTA EXATA DO MOTORISTA",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "CÁLCULO DO NANOEMPREENDEDOR (LC 214 ART. 26)",
+        "titulo": "ATÉ QUANTO O MOTORISTA PF FATURA SEM CBS/IBS?",
+        "subtitulo": "O teto do nanoempreendedor é metade do MEI (R$ 40.500), mas só 25% do bruto conta:",
+        "barras": [
+          {"nome": "Faturamento bruto de R$ 13.500/mês (R$ 162 mil/ano)", "valor_txt": "25% = R$ 40.500", "pct": 55, "cor": "#2E7D32"},
+          {"nome": "Acima de R$ 162.000 brutos/ano (na PF)", "valor_txt": "Passa a pagar CBS/IBS", "pct": 95, "cor": "#E63946"}
+        ],
+        "rodape": "Atenção: quem já tem CNPJ MEI não acumula como nanoempreendedor PF na mesma atividade."
+      },
+      "texto": "Faz a conta na ponta do lápis porque quase ninguém mostrou esse número: o limite do nanoempreendedor é metade do MEI — quarenta mil e quinhentos reais por ano. Só que como a lei conta apenas vinte e cinco por cento da receita bruta do motorista ou entregador na pessoa física, ele pode faturar até cento e sessenta e dois mil reais por ano — cerca de treze mil e quinhentos por mês brutos — com ZERO de CBS e IBS! Agora, a comissão do aplicativo paga CBS, e quem já usa CNPJ MEI precisa calcular se vale continuar no MEI ou migrar."
+    },
+    {
+      "cena": "episodios/ep22_casa_propria_imovel_2027/cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top2",
+      "titulo_capitulo": "#2 Casa própria: 28% é fake news, mas obra no CPF pesa no bolso",
+      "selo_topo": "#2 • CASA PRÓPRIA 2027",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "USADA = ZERO!", "cor": "#2E7D32", "atraso": 0.45},
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "LC 214/2025 (ARTS. 251–261) + LC 227/2026",
+        "titulo": "FAKE NEWS DOS 28% NA CASA PRÓPRIA",
+        "subtitulo": "Pessoa física que vende a própria casa usada paga ZERO de CBS/IBS.",
+        "cards": [
+          {"titulo": "Imóvel usado (PF comum)", "valor": "0% CBS/IBS", "cor": "#2E7D32"},
+          {"titulo": "Imóvel novo (construtora)", "valor": "-50% + Redutor R$ 100k", "cor": "#1B3B6F"}
+        ],
+        "rodape": "Só vira contribuinte pessoa física quem negocia mais de 3 imóveis no ano."
+      },
+      "texto": "Em segundo lugar: não existe imposto de vinte e oito por cento na compra da casa própria! Cidadão comum vendendo imóvel usado paga zero de CBS e IBS, e imóvel novo da construtora tem cinquenta por cento de desconto mais redutor social de cem mil reais!"
+    },
+    {
+      "cena": "episodios/ep22_casa_propria_imovel_2027/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top2",
+      "titulo_capitulo": "#2 Casa própria: 28% é fake news, mas obra no CPF pesa no bolso",
+      "selo_topo": "#2 • APÊ DE R$ 300 MIL vs OBRA",
+      "sfx": "thud",
+      "carimbo": {"texto": "OBRA NO CPF PESA!", "cor": "#E63946", "atraso": 0.55},
+      "painel": {
+        "tipo": "cupom_fiscal",
+        "tag": "EXEMPLO PRÁTICO: IMÓVEL NOVO DE R$ 300.000 EM 2027",
+        "titulo": "CONSTRUTORA vs CONSTRUIR NO CPF",
+        "antes_titulo": "APÊ NOVO R$ 300 MIL",
+        "antes_linhas": [
+          "Valor do imóvel ........ R$ 300.000",
+          "- Redutor social ....... R$ 100.000",
+          "Base restante .......... R$ 200.000",
+          "CBS 2027 c/ -50% (5,25%) ~R$ 10.500",
+          "(~3,5% efetivos do imóvel!)"
+        ],
+        "depois_titulo": "OBRA NO CPF (POR CONTA)",
+        "depois_linhas": [
+          "Cimento, tijolo e piso:",
+          "Pagam alíquota CHEIA!",
+          "Pedreiro PF não dá crédito",
+          "+ ITBI da prefeitura segue",
+          "igual fora da Reforma!"
+        ]
+      },
+      "texto": "Olha essa conta num apartamento novo de trezentos mil reais em dois mil e vinte e sete: você abate cem mil reais do redutor social, sobram duzentos mil na base; aplicando metade da nova alíquota de dez vírgula cinco por cento, dá cerca de dez mil e quinhentos reais de CBS — perto de três vírgula cinco por cento do valor total! Já se você resolver construir por conta própria no CPF, o cimento, o tijolo e o piso pagam imposto cheio, sem crédito da mão de obra, e o ITBI da prefeitura continua cobrado normalmente."
+    },
+    {
+      "cena": "episodios/ep22_casa_propria_imovel_2027/cenas/cena_06.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "top2",
+      "titulo_capitulo": "#2 Casa própria: 28% é fake news, mas obra no CPF pesa no bolso",
+      "selo_topo": "#2 • INDO PRO CAMPEÃO (#1)",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "LIÇÃO DO #2",
+        "titulo": "COMPARE ANTES DE BATER O MARTELO",
+        "subtitulo": "Na transição de 2027, o redutor de R$ 100 mil ajuda muito mais o imóvel pronto.",
+        "cards": [
+          {"titulo": "Apê pronto / planta", "valor": "Redutor R$ 100 mil", "cor": "#2E7D32"},
+          {"titulo": "Material de obra PF", "valor": "Sem redutor / cheio", "cor": "#E63946"}
+        ],
+        "rodape": "Agora segura o #1: a conta mensal do seu celular, Wi-Fi e streaming em janeiro!"
+      },
+      "texto": "Quem vai comprar apê respira aliviado, mas quem vai reformar já separa o orçamento! Agora segura o campeão de susto da semana: número um!"
+    },
+    {
+      "cena": "episodios/ep23_internet_celular_streaming_2027/cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top1",
+      "titulo_capitulo": "#1 Celular, internet e Spotify em janeiro: 10,5% + ICMS até 23%",
+      "selo_topo": "#1 • CELULAR, WI-FI E STREAMING",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "3,65% -> 10,5%!", "cor": "#E63946", "atraso": 0.4},
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "RSF 61/2026 + COMUNICADO RFB DE 14/12/2026",
+        "titulo": "POR QUE TELECOM E APPS SENTEM EM JANEIRO",
+        "colunas": ["Serviço", "PIS/Cofins até 2026", "CBS+IBS em Jan/2027"],
+        "linhas": [
+          ["Celular e Internet (telecom)", "3,65% (cumulativo)", "10,5% (pode abater créditos)"],
+          ["Streaming nacional (ex: CNPJ BR)", "9,25% (não cumulativo)", "10,5% (diferença pequena)"],
+          ["Spotify / Apps cobrados de fora", "Fugiam de parte do tributo", "10,5% inteiros na cobrança"],
+          ["ICMS estadual na telecom", "Até 17% a 23%", "Continua inteiro até 2028!"]
+        ]
+      },
+      "texto": "E no topo do ranking, número um: em janeiro acaba o PIS e Cofins e entra a CBS de dez vírgula quatro mais zero vírgula um de IBS — dez vírgula cinco por cento na veia pro seu celular, internet e aplicativos como o Spotify!"
+    },
+    {
+      "cena": "episodios/ep23_internet_celular_streaming_2027/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top1",
+      "titulo_capitulo": "#1 Celular, internet e Spotify em janeiro: 10,5% + ICMS até 23%",
+      "selo_topo": "#1 • FATURA DE R$ 300 NO MÊS",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "SIMULAÇÃO EM R$ 300/MÊS DE CONECTIVIDADE",
+        "titulo": "POR QUE O CELULAR SENTE MAIS QUE A NETFLIX",
+        "subtitulo": "Operadoras de telecom saem de 3,65% e o ICMS pesado só começa a cair em 2029:",
+        "barras": [
+          {"nome": "Streaming com CNPJ no Brasil (já pagava 9,25%)", "valor_txt": "Sobe só ~1,25 p.p.", "pct": 32, "cor": "#1B3B6F"},
+          {"nome": "Celular + Internet (saía de 3,65% p/ 10,5%)", "valor_txt": "Salto federal + ICMS até 23%", "pct": 85, "cor": "#E63946"}
+        ],
+        "rodape": "Operadoras ganham crédito sobre equipamentos/antenas, o que pode amortecer parte do repasse."
+      },
+      "texto": "Aqui tá a conta real em trezentos reais por mês somando celular, internet de casa e streaming: quem já tinha operação no Brasil pagando nove vírgula vinte e cinco por cento sente uma diferença pequena. Mas as operadoras de celular e banda larga saíam de três vírgula sessenta e cinco por cento pra dez vírgula cinco — e o ICMS pesado dos estados, de dezessete a vinte e três por cento, continua inteiro até dois mil e vinte e oito! O que pode segurar parte do aumento é que agora a operadora abate crédito na compra de antenas e cabos."
+    },
+    {
+      "cena": "episodios/ep23_internet_celular_streaming_2027/cenas/cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top1",
+      "titulo_capitulo": "#1 Celular, internet e Spotify em janeiro: 10,5% + ICMS até 23%",
+      "selo_topo": "CASHBACK + BLINDAGEM 2027",
+      "sfx": "chime",
+      "painel": {
+        "tipo": "cta_final",
+        "tag": "CADÚNICO ATUALIZADO PODE DEVOLVER ATÉ R$ 37/MÊS",
+        "titulo": "KIT SOBREVIVÊNCIA 2027",
+        "subtitulo": "Guia Ilustrado + Calculadora CLT/MEI/PJ + Checklist CadÚnico & Negócios",
+        "itens": [
+          "1. Confira os links oficiais no 1º comentário fixado e na aba Links do canal",
+          "2. Se tem CadÚnico, alinhe o CPF do titular do pós-pago e da internet!"
+        ],
+        "aviso_endscreen": "PRÓXIMO VÍDEO ->"
+      },
+      "texto": "E atenção quem tem baixa renda no CadÚnico atualizado: o Cashback também pode devolver até cerca de trinta e sete reais na fatura de internet e pós-pago se o CPF do titular bater com o cadastro! Pra conferir todos os detalhes, calcular seu bolso em 2027 e baixar nosso Kit Sobrevivência e ferramentas práticas, toca nos links do primeiro comentário fixado aqui embaixo ou na aba Links do canal — e já clica no próximo vídeo na tela!"
+    }
+  ]
+}

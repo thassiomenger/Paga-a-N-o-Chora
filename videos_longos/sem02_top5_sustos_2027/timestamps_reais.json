@@ -1,0 +1,42 @@
+{
+  "total_duration": "4:40",
+  "total_seconds": 280.46,
+  "capitulos": [
+    {
+      "capitulo": "intro",
+      "timestamp": "0:00",
+      "seconds": 0.0,
+      "titulo": "O Pix mordido na hora e a nova CBS de 10,5% em 2027"
+    },
+    {
+      "capitulo": "top5",
+      "timestamp": "0:22",
+      "seconds": 21.97,
+      "titulo": "#5 Imposto da Herança (ITCMD até 8%): a conta real e o fim do turismo"
+    },
+    {
+      "capitulo": "top4",
+      "timestamp": "1:05",
+      "seconds": 64.67,
+      "titulo": "#4 Remédio, médico e plano pet: por que 60% off ainda sobe em 2027"
+    },
+    {
+      "capitulo": "top3",
+      "timestamp": "1:54",
+      "seconds": 114.49,
+      "titulo": "#3 Mensalidade escolar e material: desconto na fachada, cheio no recreio"
+    },
+    {
+      "capitulo": "top2",
+      "timestamp": "2:32",
+      "seconds": 151.77,
+      "titulo": "#2 Shein e Shopee em 2027: a conta com 10,5% no checkout"
+    },
+    {
+      "capitulo": "top1",
+      "timestamp": "3:14",
+      "seconds": 194.37,
+      "titulo": "#1 Split Payment no Pix e o desconto de 30% que dobra o imposto do autônomo"
+    }
+  ]
+}

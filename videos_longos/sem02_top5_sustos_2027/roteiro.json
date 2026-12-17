@@ -1,0 +1,421 @@
+{
+  "episodio": "sem02_top5_sustos_2027",
+  "titulo": "PIX MORDIDO NA HORA?! Os 5 Novos Sustos de 2027 (Herança, Farmácia, Escola, Shein e Autônomos)",
+  "formato": "16:9",
+  "resolucao": "1920x1080",
+  "fonte_legal": "EC 132/2023, LC 214/2025, LC 227/2026, Decreto 12.955/2026, Lei 15.502/2026 e Resolução SF nº 61/2026 (CBS de 10,5%, efetiva 10,4% + IBS 0,1% em 2027).",
+  "disclaimer": "Conteúdo estritamente educacional (EC 132/2023 e LC 214/2025). Não substitui consultoria contábil ou jurídica individual.",
+  "thumbnail": {
+    "img_principal": "videos_longos/sem02_top5_sustos_2027/cenas/cena_01.jpg",
+    "img_secundaria": "videos_longos/sem02_top5_sustos_2027/cenas/cena_06.jpg",
+    "topo": "REFORMA TRIBUTÁRIA 2027",
+    "linha1": "PIX MORDIDO",
+    "linha2": "NA HORA?!",
+    "selo_baixo": "5 SUSTOS DE 2027"
+  },
+  "prompts_cenas": [
+    "Zé do Boleto holding his smartphone looking completely shocked and wide-eyed as Leão Sincericida in dark-blue suit mischievously bites a chunk out of a glowing digital Pix payment coin flying out of the phone screen, dramatic comic action lines, vibrant colors.",
+    "Seu Jorge looking anxious holding house keys and a small family house deed while Leão Sincericida stands beside him holding an official red rubber stamp and a big ledger book, dramatic warm lighting.",
+    "Zé do Boleto at a pharmacy counter shocked looking at a long receipt next to vitamin bottles and prescription boxes, with a cute worried small dog sitting beside him looking up, warm comic book colors.",
+    "Zé do Boleto overwhelmed holding a stack of school tuition bills while surrounded by a backpack, notebooks, pencils and a miniature globe, while Leão Sincericida points smugly toward a chalkboard.",
+    "Zé do Boleto holding cardboard international delivery packages at his front door looking stunned as Leão Sincericida pops out holding an invoice clipboard and calculator, comic contrast.",
+    "Seu Jorge and Zé do Boleto looking relieved checking an organized checklist notebook together while Leão Sincericida leans against a giant calculator winking knowingly to the viewer."
+  ],
+  "falas": [
+    {
+      "cena": "cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "intro",
+      "titulo_capitulo": "O Pix mordido na hora e a nova CBS de 10,5% em 2027",
+      "selo_topo": "ABERTURA • TOP 5 DA SEMANA",
+      "sfx": "buzzer",
+      "style_override": "Shocked, indignant, punchy Brazilian Portuguese male voice, fast urgent hook in the first seconds.",
+      "carimbo": {"texto": "MORDIDA NO PIX?!", "cor": "#E63946", "atraso": 0.35},
+      "painel": {
+        "tipo": "contador_choque",
+        "tag": "SENADO CRAVOU PARA 2027 (RSF 61/2026)",
+        "titulo": "O NOVO PACOTE DE JANEIRO",
+        "numero_destaque": "10,5% CBS+IBS",
+        "legenda_numero": "10,4% CBS Federal + 0,1% IBS (alíquota de transição em 2027)",
+        "itens": [
+          {"rotulo": "Split Payment", "valor": "Banco fatia imposto na hora"},
+          {"rotulo": "Shein / Shopee", "valor": "+10,5% direto no checkout"},
+          {"rotulo": "Saúde, Escola e Pet", "valor": "Desconto que ainda encarece"}
+        ]
+      },
+      "texto": "Imposto mordido na hora do Pix, dez vírgula cinco por cento no checkout da Shein e desconto de trinta por cento que faz o autônomo pagar o dobro em 2027?!"
+    },
+    {
+      "cena": "cenas/cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "intro",
+      "titulo_capitulo": "O Pix mordido na hora e a nova CBS de 10,5% em 2027",
+      "selo_topo": "ABERTURA • EPISÓDIOS 9 A 15",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "lista_ranking",
+        "tag": "RANKING DECRESCENTE",
+        "titulo": "OS 5 NOVOS SUSTOS DA SEMANA",
+        "itens": [
+          {"badge": "#5", "titulo": "Herança (ITCMD) até 8% e fim do truque", "cor": "#1B3B6F"},
+          {"badge": "#4", "titulo": "Remédio, Médico e Plano Pet", "cor": "#2E7D32"},
+          {"badge": "#3", "titulo": "Mensalidade Escolar + Material", "cor": "#D97706"},
+          {"badge": "#2", "titulo": "Shein e Shopee (+10,5% em 2027)", "cor": "#1B3B6F"},
+          {"badge": "#1", "titulo": "???", "cor": "#E63946"}
+        ]
+      },
+      "texto": "Calma, Zé! Nos sete Shorts desta semana a gente soltou a bomba — agora eu vou abrir a conta real no bolso que não coube em cinquenta segundos: da herança até a mordida automática do Pix no número um. Segura até o final e bora pro número cinco!"
+    },
+    {
+      "cena": "cenas/cena_02.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "top5",
+      "titulo_capitulo": "#5 Imposto da Herança (ITCMD até 8%): a conta real e o fim do turismo",
+      "selo_topo": "#5 • HERANÇA E DOAÇÃO",
+      "sfx": "pop",
+      "carimbo": {"texto": "VALOR DE MERCADO!", "cor": "#E63946", "atraso": 0.6},
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "EC 132/2023 + LC 227/2026",
+        "titulo": "O QUE MUDOU NO ITCMD",
+        "colunas": ["Regra", "Como era antes", "Regra nova obrigatória"],
+        "linhas": [
+          ["Alíquota nos Estados", "Podia ser fixa (ex: 4%)", "Progressiva até 8%"],
+          ["Avaliação do imóvel", "Muitos usavam valor antigo", "Valor de mercado real"],
+          ["Doações picadas", "Brecha p/ diluir alíquota", "Soma doações entre mesmas partes"],
+          ["VGBL / PGBL", "Estados tentavam cobrar", "Fora da cobrança (STF)"]
+        ]
+      },
+      "texto": "No número cinco: a LC duzentos e vinte e sete obrigou todo estado a cobrar o imposto da herança com faixas progressivas até oito por cento, pelo valor de mercado e somando doações picadas!"
+    },
+    {
+      "cena": "cenas/cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top5",
+      "titulo_capitulo": "#5 Imposto da Herança (ITCMD até 8%): a conta real e o fim do turismo",
+      "selo_topo": "#5 • CONTA NO INVENTÁRIO",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "EXEMPLO: IMÓVEL DE R$ 500 MIL",
+        "titulo": "QUANTO CUSTA PASSAR O IMÓVEL",
+        "subtitulo": "Comparativo do ITCMD antes de cartório e honorários de inventário",
+        "barras": [
+          {"nome": "Estado com alíquota de 4%", "valor_txt": "R$ 20.000", "pct": 48, "cor": "#2E7D32"},
+          {"nome": "Estado no teto progressivo de 8%", "valor_txt": "R$ 40.000", "pct": 95, "cor": "#E63946"}
+        ],
+        "rodape": "Acabou o 'turismo de inventário': o imposto vai pro estado onde o falecido morava."
+      },
+      "texto": "Agora faz a conta que não coube no Short: num imóvel de quinhentos mil reais, sair de quatro por cento pra oito por cento dobra o imposto de vinte mil pra quarenta mil reais — fora cartório e advogado. E acabou o chamado turismo de inventário: não adianta mais abrir o processo num estado com imposto menor, porque agora o dinheiro vai pro estado onde o falecido morava. Além disso, bens no exterior também passam a ser tributáveis!"
+    },
+    {
+      "cena": "cenas/cena_02.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top5",
+      "titulo_capitulo": "#5 Imposto da Herança (ITCMD até 8%): a conta real e o fim do turismo",
+      "selo_topo": "#5 • SEM FAKE NEWS",
+      "sfx": "chime",
+      "carimbo": {"texto": "VGBL PROTEGIDO!", "cor": "#2E7D32", "atraso": 0.5},
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "RESUMO DO #5",
+        "titulo": "O QUE ESTÁ SALVO (POR ENQUANTO)",
+        "subtitulo": "Não há aumento automático em janeiro: cada estado precisa aprovar sua lei de faixas.",
+        "cards": [
+          {"titulo": "VGBL e PGBL", "valor": "Isento (STF)", "cor": "#2E7D32"},
+          {"titulo": "Bens no exterior", "valor": "Agora entra", "cor": "#E63946"}
+        ],
+        "rodape": "Da herança pra farmácia: olha a pegadinha dos 60% no #4!"
+      },
+      "texto": "Mas sem pânico: cada estado ainda precisa aprovar sua lei, e VGBL e PGBL ficaram fora. Agora olha o susto número quatro na saúde e na farmácia!"
+    },
+    {
+      "cena": "cenas/cena_03.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top4",
+      "titulo_capitulo": "#4 Remédio, médico e plano pet: por que 60% off ainda sobe em 2027",
+      "selo_topo": "#4 • FARMÁCIA & SAÚDE",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "SUPLEMENTO CHEIO!", "cor": "#E63946", "atraso": 0.5},
+      "painel": {
+        "tipo": "colunas_mercado",
+        "tag": "LC 214/2025 — FARMÁCIA E SAÚDE",
+        "titulo": "O BALCÃO EM 3 FAIXAS",
+        "colunas": [
+          {"titulo": "0% (ZERADO)", "cor": "#2E7D32", "itens": ["Câncer, diabetes, coração", "HIV e doenças raras", "Vacinas e Farmácia Popular"]},
+          {"titulo": "60% OFF", "cor": "#1B3B6F", "itens": ["Demais remédios (Anvisa)", "Fórmulas manipuladas", "Consulta médica e dentista"]},
+          {"titulo": "CHEIO / PET 30%", "cor": "#E63946", "itens": ["Vitaminas e suplementos", "Cosméticos de farmácia", "Plano Pet (só 30% off)"]}
+        ]
+      },
+      "texto": "No número quatro: remédio só zera para lista de doenças graves e Farmácia Popular; consulta e demais remédios têm sessenta por cento de desconto no imposto — mas vitamina, suplemento e plano do pet pagam bem mais caro!"
+    },
+    {
+      "cena": "cenas/cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top4",
+      "titulo_capitulo": "#4 Remédio, médico e plano pet: por que 60% off ainda sobe em 2027",
+      "selo_topo": "#4 • A CONTA DO MÉDICO",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "POR QUE PODE SUBIR EM JAN/2027",
+        "titulo": "60% OFF NA CBS DE 10,4% + IBS 0,1%",
+        "subtitulo": "O corte é no imposto, não no preço da consulta — e clínica não abate folha:",
+        "barras": [
+          {"nome": "Antes: PIS/Cofins (Lucro Presumido)", "valor_txt": "3,65%", "pct": 55, "cor": "#2E7D32"},
+          {"nome": "2027: 40% da CBS (10,4%) + IBS (0,1%)", "valor_txt": "4,20% (+ISS inteiro)", "pct": 78, "cor": "#E63946"}
+        ],
+        "rodape": "Salário de médico e enfermeiro não gera crédito tributário; ICMS dos remédios só sai até 2032."
+      },
+      "texto": "E olha o que ninguém conta na ponta do lápis: na farmácia, se você gastar trezentos reais entre um remédio comum com sessenta por cento de desconto e suplementos no imposto cheio, o alívio real só vem quando o ICMS sumir lá em dois mil e trinta e dois. E na clínica médica particular, pagar quarenta por cento da nova alíquota de dez vírgula cinco já dá quatro vírgula dois por cento — maior que os três vírgula sessenta e cinco atuais de PIS e Cofins — porque salário de médico não gera crédito!"
+    },
+    {
+      "cena": "cenas/cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "top4",
+      "titulo_capitulo": "#4 Remédio, médico e plano pet: por que 60% off ainda sobe em 2027",
+      "selo_topo": "#4 • PLANO HUMANO vs PET",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "ATENÇÃO NA MENSALIDADE",
+        "titulo": "PLANO DE SAÚDE vs PLANO PET",
+        "subtitulo": "Operadoras aplicam 60% off apenas sobre a margem (prêmio menos sinistros).",
+        "cards": [
+          {"titulo": "Plano humano", "valor": "60% sobre margem", "cor": "#1B3B6F"},
+          {"titulo": "Plano do pet", "valor": "Só 30% de desconto", "cor": "#E63946"}
+        ],
+        "rodape": "Do hospital pra sala de aula: olha o susto #3 no boleto escolar!"
+      },
+      "texto": "E no plano de saúde, os sessenta por cento incidem só na margem da operadora — enquanto o plano do seu cachorro só ganhou trinta por cento. Agora olha o número três na educação!"
+    },
+    {
+      "cena": "cenas/cena_04.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top3",
+      "titulo_capitulo": "#3 Mensalidade escolar e material: desconto na fachada, cheio no recreio",
+      "selo_topo": "#3 • EDUCAÇÃO EM 2027",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "4,16% > 3,65%!", "cor": "#E63946", "atraso": 0.4},
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "LC 214/2025 (ARTS. 129 E ANEXO II)",
+        "titulo": "O QUE TEM DESCONTO vs IMPOSTO CHEIO",
+        "colunas": ["Item escolar", "Regra 2027", "Impacto prático"],
+        "linhas": [
+          ["Escola, faculdade e pós", "60% off (4,16% CBS)", "Acima dos 3,65% atuais"],
+          ["Livros físicos e digitais", "Imunidade / 0%", "Livres de imposto"],
+          ["Inglês, cursinho e reforço", "Sem desconto (cheio)", "10,4% CBS + 0,1% IBS"],
+          ["Mochila, caderno e cantina", "Sem desconto (cheio)", "Tributação padrão"]
+        ]
+      },
+      "texto": "No número três: a escola ganhou sessenta por cento de desconto na Educação, mas em janeiro de dois mil e vinte e sete a CBS reduzida vira quatro vírgula dezesseis por cento — acima dos três vírgula sessenta e cinco atuais!"
+    },
+    {
+      "cena": "cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top3",
+      "titulo_capitulo": "#3 Mensalidade escolar e material: desconto na fachada, cheio no recreio",
+      "selo_topo": "#3 • FOLHA E EXTRAS",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "PACOTE DE R$ 1.900/MÊS NA FAMÍLIA",
+        "titulo": "ONDE REALMENTE PESA NA MATRÍCULA",
+        "itens": [
+          {"icone": "1", "titulo": "Salário de professor não gera crédito", "desc": "O maior custo da escola é folha de pagamento — não abate imposto como acontece na indústria.", "cor": "#E63946"},
+          {"icone": "2", "titulo": "Inglês e cursinho fora da lista", "desc": "Um curso de R$ 400/mês não entra no Anexo II de ensino regular e sofre impacto cheio.", "cor": "#D97706"},
+          {"icone": "3", "titulo": "Só o livro escapou da mordida", "desc": "Caderno, estojo, mochila e lanche da cantina pagam alíquota cheia normalmente.", "cor": "#2E7D32"}
+        ]
+      },
+      "texto": "Faz a conta numa família com mensalidade de mil e quinhentos reais mais quatrocentos reais do curso de inglês: primeiro, o maior custo do colégio é o salário dos professores, que não gera crédito pra escola abater. Segundo, curso livre de idiomas, pré-vestibular, cantina, mochila e caderno ficaram de fora do corte de sessenta por cento. No fim, só o livro escapou!"
+    },
+    {
+      "cena": "cenas/cena_04.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "top3",
+      "titulo_capitulo": "#3 Mensalidade escolar e material: desconto na fachada, cheio no recreio",
+      "selo_topo": "#3 • RESUMO",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "OLHO NO CONTRATO",
+        "titulo": "DESCONTO NA FACHADA, CONTA NO RECREIO",
+        "subtitulo": "Compare quanto do reajuste da escola vem de inflação/dissídio e quanto é carga tributária.",
+        "cards": [
+          {"titulo": "Ensino regular", "valor": "4,16% CBS + ISS", "cor": "#D97706"},
+          {"titulo": "Idiomas e material", "valor": "Sem desconto", "cor": "#E63946"}
+        ],
+        "rodape": "E agora o susto #2 direto do seu carrinho internacional!"
+      },
+      "texto": "Deram desconto na fachada e cobraram no recreio! Agora segura o número dois no seu carrinho da Shein e Shopee!"
+    },
+    {
+      "cena": "cenas/cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top2",
+      "titulo_capitulo": "#2 Shein e Shopee em 2027: a conta com 10,5% no checkout",
+      "selo_topo": "#2 • COMPRAS GRINGAS",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "10,5% NO CHECKOUT!", "cor": "#E63946", "atraso": 0.45},
+      "painel": {
+        "tipo": "cupom_fiscal",
+        "tag": "SIMULAÇÃO DE COMPRA DE R$ 200 (<= US$ 50)",
+        "titulo": "REMESSA CONFORME: 2026 vs 2027",
+        "antes_titulo": "2026 (0% II + ICMS)",
+        "antes_linhas": [
+          "Produto ............... R$ 200,00",
+          "Imp. Importação ....... R$   0,00",
+          "+ ICMS (~20% por dentro) R$ 50,00",
+          "Total aproximado ...... R$ 250,00"
+        ],
+        "depois_titulo": "2027 (+10,5% CBS/IBS)",
+        "depois_linhas": [
+          "Produto ............... R$ 200,00",
+          "+ CBS (10,4%) + IBS (0,1%) R$ 21,00",
+          "+ ICMS estadual ....... ~R$ 50,00+",
+          "Total no checkout ..... ~R$ 271,00+"
+        ]
+      },
+      "texto": "Em segundo lugar: em 2026 o Imposto de Importação até cinquenta dólares zerou, mas pra janeiro de dois mil e vinte e sete o Senado cravou dez vírgula quatro de CBS mais zero vírgula um de IBS direto no checkout da Shein, Shopee e AliExpress!"
+    },
+    {
+      "cena": "cenas/cena_05.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top2",
+      "titulo_capitulo": "#2 Shein e Shopee em 2027: a conta com 10,5% no checkout",
+      "selo_topo": "#2 • REGRAS DE IMPORTAÇÃO",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "LC 214/2025 (ART. 96) + LEI 15.502/2026",
+        "titulo": "3 DETALHES DO CHECKOUT INTERNACIONAL",
+        "itens": [
+          {"icone": "1", "titulo": "Recolhimento antes do embarque", "desc": "Plataformas do Remessa Conforme já embutem CBS/IBS na tela de pagamento.", "cor": "#1B3B6F"},
+          {"icone": "2", "titulo": "Briga pelo ICMS sobre a CBS", "desc": "Se os estados incluírem a CBS na base do ICMS, a compra de R$ 200 passa de R$ 271.", "cor": "#E63946"},
+          {"icone": "3", "titulo": "Acima de US$ 50 continua pesado", "desc": "Passou de 50 dólares? Soma 60% de II (com desconto de US$ 20) + ICMS + CBS/IBS.", "cor": "#D97706"}
+        ]
+      },
+      "texto": "E tem dois detalhes importantes: primeiro, a plataforma estrangeira já recolhe tudo no pagamento antes mesmo do pacote embarcar, sem esperar os Correios. Segundo: se os estados incluírem a nova CBS dentro da base de cálculo do ICMS, o valor passa fácil de duzentos e setenta e um reais — e se a compra passar de cinquenta dólares, volta o imposto de sessenta por cento com dedutor de vinte dólares somado em cima!"
+    },
+    {
+      "cena": "cenas/cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top2",
+      "titulo_capitulo": "#2 Shein e Shopee em 2027: a conta com 10,5% no checkout",
+      "selo_topo": "#2 • RUMO AO #1",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "PLACAR DO #2",
+        "titulo": "NÃO VOLTOU — TROCOU DE NOME",
+        "subtitulo": "Compare o preço final com frete e tributos antes de fechar o carrinho em 2027.",
+        "cards": [
+          {"titulo": "Imp. Importação <= $50", "valor": "0% (Lei 2026)", "cor": "#2E7D32"},
+          {"titulo": "CBS + IBS em 2027", "valor": "+10,5% na tela", "cor": "#E63946"}
+        ],
+        "rodape": "Agora prepara o coração pro #1: Pix mordido na hora e autônomo pagando o dobro!"
+      },
+      "texto": "A taxa das blusinhas não morreu — só trocou de CPF. Agora segura o campeão de susto: número um!"
+    },
+    {
+      "cena": "cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top1",
+      "titulo_capitulo": "#1 Split Payment no Pix e o desconto de 30% que dobra o imposto do autônomo",
+      "selo_topo": "#1 • SPLIT PAYMENT + AUTÔNOMOS",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "SPLIT PAYMENT!", "cor": "#E63946", "atraso": 0.4},
+      "painel": {
+        "tipo": "linha_tempo",
+        "tag": "DECRETO 12.955/2026 + LC 214/2025",
+        "titulo": "COMO O SPLIT PAYMENT ENTRA EM 2027",
+        "etapas": [
+          {"ano": "JAN 2027", "titulo": "Estreia gradual entre empresas (B2B)", "desc": "Começa opcional em boleto, TED e Pix com nota entre CNPJs, antes de chegar no cartão e varejo.", "cor": "#E63946"},
+          {"ano": "NA PRÁTICA", "titulo": "Banco fatia na liquidação", "desc": "Vendeu R$ 10.000? O banco já retém a CBS/IBS pro Fisco e deposita só o líquido no caixa.", "cor": "#1B3B6F"},
+          {"ano": "PIX PESSOAL", "titulo": "100% fora da mordida", "desc": "Pix pro churrasco, mesada ou transferência entre CPFs sem venda comercial não entra.", "cor": "#2E7D32"}
+        ]
+      },
+      "texto": "No topo do ranking, número um: o Split Payment, onde o banco separa o imposto na hora do pagamento, junto com o desconto de trinta por cento que quase dobra o imposto dos autônomos e profissionais liberais!"
+    },
+    {
+      "cena": "cenas/cena_01.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top1",
+      "titulo_capitulo": "#1 Split Payment no Pix e o desconto de 30% que dobra o imposto do autônomo",
+      "selo_topo": "#1 • IMPACTO NO CAIXA",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "FIM DA FOLGA DE CAIXA",
+        "titulo": "ANTES vs COM SPLIT PAYMENT",
+        "subtitulo": "No comércio, o imposto deixará de ficar 30 dias girando na conta da loja.",
+        "cards": [
+          {"titulo": "Modelo antigo", "valor": "Recebe 100% e paga mês seguinte", "cor": "#64748B"},
+          {"titulo": "Split Payment", "valor": "Recebe líquido na hora", "cor": "#E63946"}
+        ],
+        "rodape": "Se você mistura Pix pessoal com vendas da loja, 2027 exige conta separada já."
+      },
+      "texto": "Olha o impacto no caixa: o Decreto doze mil novecentos e cinquenta e cinco colocou o Split Payment pra começar aos poucos em 2027, primeiro nas vendas entre empresas por boleto, TED e Pix antes dos cartões e do varejo. Antes, o comerciante vendia dez mil reais, usava tudo de capital de giro e só pagava o imposto no mês seguinte. Com o Split, o banco já trava a parte do Fisco na hora! E o Pix pessoal pro amigo continua fora — desde que você não misture CPF com CNPJ."
+    },
+    {
+      "cena": "cenas/cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top1",
+      "titulo_capitulo": "#1 Split Payment no Pix e o desconto de 30% que dobra o imposto do autônomo",
+      "selo_topo": "#1 • PEGADINHA DO ART. 127",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "3,65% -> 7,28%!", "cor": "#E63946", "atraso": 0.5},
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "18 PROFISSÕES DE CONSELHO (LC 214 ART. 127)",
+        "titulo": "POR QUE 30% OFF DOBRA O IMPOSTO",
+        "subtitulo": "Advogado, contador, engenheiro, arquiteto, veterinário, personal no Lucro Presumido:",
+        "barras": [
+          {"nome": "Antes: PIS + Cofins (Lucro Presumido)", "valor_txt": "3,65%", "pct": 48, "cor": "#2E7D32"},
+          {"nome": "2027: CBS 10,4% com 30% de desconto", "valor_txt": "7,28% (o dobro!)", "pct": 92, "cor": "#E63946"}
+        ],
+        "rodape": "Colocou sócio investidor/PJ? Perde os 30%! Simples puro escapa do Split, mas B2B sofre no híbrido."
+      },
+      "texto": "E pra fechar o combo do número um, o artigo cento e vinte e sete deu trinta por cento de desconto pra dezoito profissões como advogado, contador, engenheiro, arquiteto e personal trainer. Só que setenta por cento da CBS de dez vírgula quatro dá sete vírgula vinte e oito por cento — o dobro dos três vírgula sessenta e cinco de PIS e Cofins no Lucro Presumido, sem crédito de folha! E colocou sócio investidor ou outra empresa no CNPJ? Perde o desconto na hora!"
+    },
+    {
+      "cena": "cenas/cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top1",
+      "titulo_capitulo": "#1 Split Payment no Pix e o desconto de 30% que dobra o imposto do autônomo",
+      "selo_topo": "BLINDE SEU CAIXA PARA 2027",
+      "sfx": "chime",
+      "painel": {
+        "tipo": "cta_final",
+        "tag": "LINKS NA DESCRIÇÃO E 1º COMENTÁRIO FIXADO",
+        "titulo": "KIT SOBREVIVÊNCIA 2027",
+        "subtitulo": "Guia Ilustrado + Calculadora CLT/MEI/PJ + Conta Separada + Maquininha + ERP",
+        "itens": [
+          "1. Clica no Kit Sobrevivência 2027 aqui embaixo pra calcular seu regime",
+          "2. Separe sua conta PF/PJ e prepare o caixa antes de janeiro"
+        ],
+        "aviso_endscreen": "VEJA O VÍDEO #1 ->"
+      },
+      "texto": "Se você é autônomo, MEI, comerciante ou CLT e quer saber se vale ficar no Simples puro, ir pro híbrido ou separar sua conta antes de janeiro, eu deixei aqui embaixo na descrição e no primeiro comentário fixado o Kit Sobrevivência 2027 com calculadora e as ferramentas práticas — clica lá agora e já assiste o primeiro Top 5 aqui na tela!"
+    }
+  ]
+}

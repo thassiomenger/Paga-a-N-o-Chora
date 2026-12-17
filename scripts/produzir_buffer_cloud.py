@@ -19,7 +19,7 @@ FILA_PATH = os.path.join(BASE_DIR, "fila_publicacao.json")
 CONFIG_PATH = os.path.join(BASE_DIR, "config_automacao.json")
 REF_IMAGE_PATH = os.path.join(BASE_DIR, "identidade-visual", "personagens_oficiais.jpg")
 
-ACTIVE_BUFFER_STATUSES = {"na_fila_buffer", "aprovado", "em_revisao"}
+ACTIVE_BUFFER_STATUSES = {"na_fila_buffer", "aprovado"}
 
 
 def load_api_key() -> str:
@@ -89,20 +89,18 @@ def generate_script_and_prompts(client: genai.Client, fila: dict, next_ep_num: i
 
     prompt = (
         "Você é o roteirista-chefe e pesquisador jurídico do canal brasileiro 'Paga e Não Chora' "
-        "(humor ácido sobre impostos e Reforma Tributária do Brasil em vídeos curtos 9:16 de 50 a 58 segundos — Fase 1 de crescimento).\n\n"
+        "(humor ácido sobre impostos e Reforma Tributária do Brasil em vídeos curtos 9:16 de 35 a 46 segundos — Fase 1 de crescimento).\n\n"
         f"Episódios já produzidos (NÃO repita nenhum destes temas):\n{chr(10).join(covered)}\n\n"
         "TAREFA:\n"
         "1. Use o Google Search para escolher UM tema inédito, muito relevante para o bolso do brasileiro comum "
-        "na Reforma Tributária do Brasil (EC 132/2023, LC 214/2025 e normas/regulamentações vigentes em 2026/2027 — "
-        "ex.: profissionais liberais/autônomos com desconto de 30%, Split Payment automático no Pix/cartão, "
-        "serviços médicos e planos de saúde, medicamentos com imposto zero/60%, herança/ITCMD progressivo, "
-        "compras internacionais/importação, Simples Nacional, transporte/passagem, educação, etc.).\n"
+        "na Reforma Tributária do Brasil (EC 132/2023, LC 214/2025, LC 238/2026 Prospera MEI teto R$ 110 mil em 2027, RSF 61/2026 e normas vigentes em 2026/2027).\n"
         "2. Cheque os fatos legais reais antes de escrever.\n"
-        "3. Crie o roteiro completo com duração falada entre 50 e 58 segundos (~115 a 135 palavras no total, 6 falas curtas e ágeis cobrindo cena_01.jpg a cena_06.jpg).\n"
-        "4. REGRA OBRIGATÓRIA DE GANCHO APELATIVO: A fala 1 (cena_01.jpg) precisa prender quem está rolando o feed "
-        "nos primeiros 2 a 3 segundos com choque de realidade ou indignação direta, usando 'style_override' expressivo/indignado "
-        "e 'carimbo' com 'atraso' entre 0.2 e 0.35.\n"
-        "5. Use pelo menos 2 dos 3 personagens oficiais (NUNCA coloque mais de 2 falas seguidas apenas do 'LEÃO SINCERICIDA' sem uma reação curta do 'ZÉ DO BOLETO' ou 'SEU JORGE' para quebrar a monotonia) e feche a última fala com uma pergunta curta binária ou CTA de envio por DM:\n"
+        "3. Crie o roteiro completo com duração falada entre 35 e 46 segundos (~95 a 120 palavras no total, 6 falas curtas e ágeis cobrindo cena_01.jpg a cena_06.jpg).\n"
+        "4. REGRA OBRIGATÓRIA DE GANCHO APELATIVO: A fala 1 (cena_01.jpg) deve ter NO MÁXIMO 12 palavras (<= 3,5s) e prender quem está rolando o feed "
+        "logo no início com choque direto no bolso (R$ ou %), usando 'style_override' expressivo/indignado "
+        "e 'carimbo' com 'atraso' entre 0.25 e 0.35 (a montagem ajusta Cena 1 para não tapar o gancho_topo).\n"
+        "5. Use pelo menos 2 dos 3 personagens oficiais (máximo 1 a 2 falas seguidas do mesmo personagem), título curto com <= 52 caracteres, "
+        "e feche com pergunta curta binária + 'cta_dm' específico para envio por Direct no Instagram:\n"
         "   - 'LEÃO SINCERICIDA' (cor_selo '#1B3B6F')\n"
         "   - 'ZÉ DO BOLETO' (cor_selo '#2E7D32')\n"
         "   - 'SEU JORGE' (cor_selo '#D97706')\n"
@@ -112,10 +110,11 @@ def generate_script_and_prompts(client: genai.Client, fila: dict, next_ep_num: i
         "Responda SOMENTE com um objeto JSON válido (sem markdown nem explicações fora do JSON) neste formato:\n"
         "{\n"
         f'  "slug": "{ep_prefix}tema_em_snake_case",\n'
-        '  "titulo": "Título chamativo do vídeo",\n'
+        '  "titulo": "Título curto <= 52 chars",\n'
         '  "gancho_topo": "FRASE CURTA DE 2 A 4 PALAVRAS!",\n'
         '  "highlights_red": ["palavra1", "palavra2", "palavra3", "palavra4", "palavra5"],\n'
-        '  "cta_comentario": "Pergunta curta e direta para a 1ª linha do Instagram Reels? Comenta aqui 👇",\n'
+        '  "cta_comentario": "Pergunta curta e binária para a 1ª linha do Instagram Reels? Comenta aqui 👇",\n'
+        '  "cta_dm": "Envia no Direct pra quem precisa ver isso antes de janeiro!",\n'
         '  "palavras_busca_tiktok": ["reforma tributaria 2027", "termo especifico do tema", "impostos 2027"],\n'
         '  "descricao": "Descrição curta de 2 frases.\\n\\n#ReformaTributaria #Impostos #PagaENaoChora",\n'
         '  "fonte_legal": "EC 132/2023 e LC 214/2025 (...)",\n'
@@ -213,11 +212,12 @@ SECTION_RE = re.compile(
 def load_google_credentials():
     """Load and refresh Google OAuth credentials from GDRIVE_TOKEN_JSON or local token_gdrive.json."""
     token_raw = os.environ.get("GDRIVE_TOKEN_JSON", "").strip()
-    if not token_raw:
-        local_token_path = os.path.join(BASE_DIR, "token_gdrive.json")
-        if os.path.exists(local_token_path):
-            with open(local_token_path, "r", encoding="utf-8") as f:
-                token_raw = f.read().strip()
+    local_token_path = os.path.join(BASE_DIR, "token_gdrive.json")
+    used_local_file = False
+    if not token_raw and os.path.exists(local_token_path):
+        with open(local_token_path, "r", encoding="utf-8") as f:
+            token_raw = f.read().strip()
+        used_local_file = True
     if not token_raw:
         return None
 
@@ -227,6 +227,9 @@ def load_google_credentials():
     creds = Credentials.from_authorized_user_info(json.loads(token_raw))
     if creds.expired and creds.refresh_token:
         creds.refresh(Request())
+        if used_local_file:
+            with open(local_token_path, "w", encoding="utf-8") as wf:
+                wf.write(creds.to_json())
     return creds
 
 
@@ -397,6 +400,7 @@ def main() -> None:
             "gancho_topo": plan_data.get("gancho_topo", ""),
             "highlights_red": plan_data.get("highlights_red", []),
             "cta_comentario": plan_data.get("cta_comentario", ""),
+            "cta_dm": plan_data.get("cta_dm", ""),
             "palavras_busca_tiktok": plan_data.get("palavras_busca_tiktok", []),
             "descricao": plan_data["descricao"],
             "fonte_legal": plan_data["fonte_legal"],

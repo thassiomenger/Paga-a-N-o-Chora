@@ -1,0 +1,491 @@
+{
+  "episodio": "sem01_top5_sustos_2027",
+  "titulo": "Reforma Tributária 2027: Os 5 Maiores Sustos de Imposto no Seu Bolso (O #1 Vai Aparecer na Nota!)",
+  "formato": "16:9",
+  "resolucao": "1920x1080",
+  "fonte_legal": "EC 132/2023, LC 214/2025 e PLP 138/2025 (vigência gradual a partir de 1º de janeiro de 2027).",
+  "disclaimer": "Conteúdo estritamente educacional (EC 132/2023 e LC 214/2025). Não substitui consultoria contábil ou jurídica individual.",
+  "falas": [
+    {
+      "cena": "episodios/ep07_maior_imposto_do_mundo/cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "intro",
+      "titulo_capitulo": "O susto de 2027 que ninguém te contou inteiro",
+      "selo_topo": "ABERTURA • TOP 5 DA SEMANA",
+      "sfx": "buzzer",
+      "style_override": "Shocked, indignant, punchy Brazilian Portuguese male voice, fast hook in the first seconds as if reacting to breaking tax news.",
+      "carimbo": {"texto": "28% NA NOTA?!", "cor": "#E63946", "atraso": 0.4},
+      "painel": {
+        "tipo": "contador_choque",
+        "tag": "VIGÊNCIA INICIAL: JAN/2027",
+        "titulo": "O QUE MUDA NO SEU BOLSO",
+        "numero_destaque": "26,5% a 28%",
+        "legenda_numero": "Alíquota padrão estimada (Ministério da Fazenda)",
+        "itens": [
+          {"rotulo": "Imposto na Nota", "valor": "Escancarado por fora"},
+          {"rotulo": "Cerveja e Refri", "valor": "Imposto Seletivo (Pecado)"},
+          {"rotulo": "Cashback CadÚnico", "valor": "Devolução no CPF em 2027"}
+        ]
+      },
+      "texto": "Vinte e oito por cento de imposto na nota fiscal, taxa extra na cerveja e governo prometendo devolver dinheiro no CPF?! Tudo isso começando já em janeiro de 2027!"
+    },
+    {
+      "cena": "episodios/ep07_maior_imposto_do_mundo/cenas/cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "intro",
+      "titulo_capitulo": "O susto de 2027 que ninguém te contou inteiro",
+      "selo_topo": "ABERTURA • O QUE NÃO COUBE NOS SHORTS",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "lista_ranking",
+        "tag": "RANKING DECRESCENTE",
+        "titulo": "OS 5 MAIORES SUSTOS DA SEMANA",
+        "itens": [
+          {"badge": "#5", "titulo": "IPVA de Jatinho, Lancha e Iate", "cor": "#1B3B6F"},
+          {"badge": "#4", "titulo": "Fake News dos 28% no Aluguel (e Airbnb)", "cor": "#1B3B6F"},
+          {"badge": "#3", "titulo": "Churrasco, Cesta Básica e Armadilha do MEI", "cor": "#D97706"},
+          {"badge": "#2", "titulo": "Cashback do Povo no CPF", "cor": "#2E7D32"},
+          {"badge": "#1", "titulo": "???", "cor": "#E63946"}
+        ]
+      },
+      "texto": "Calma, Zé. Nos Shorts desta semana a gente só deu o susto — porque em cinquenta segundos não cabe a conta real no seu bolso. Hoje eu vou abrir os cinco maiores sustos da Reforma Tributária, com os números e as exceções da lei que quase ninguém explica."
+    },
+    {
+      "cena": "episodios/ep06_imposto_na_nota_fiscal/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "intro",
+      "titulo_capitulo": "O susto de 2027 que ninguém te contou inteiro",
+      "selo_topo": "SEGURA ATÉ O #1",
+      "sfx": "chime",
+      "carimbo": {"texto": "SEGURA ATÉ O #1!", "cor": "#1B3B6F", "atraso": 0.6},
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "NO TOPO DO RANKING (#1)",
+        "titulo": "POR DENTRO vs POR FORA",
+        "subtitulo": "A conta matemática que muda o jeito de ler qualquer preço no Brasil",
+        "cards": [
+          {"titulo": "Antes (Escondido)", "valor": "25% por dentro", "cor": "#64748B"},
+          {"titulo": "Equivalente real", "valor": "33,3% por fora!", "cor": "#E63946"}
+        ],
+        "rodape": "Fica até o #1 pra entender essa pegadinha na nota fiscal. Bora pro #5!"
+      },
+      "texto": "E segura até o número um, porque a conta de imposto por dentro versus imposto por fora vai mudar o jeito que você olha cada preço no Brasil. Bora pro número cinco!"
+    },
+    {
+      "cena": "episodios/ep08_ipva_jatinho_lancha/cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top5",
+      "titulo_capitulo": "#5 IPVA de jatinho e lancha: a brecha que ainda trava a cobrança",
+      "selo_topo": "#5 • IPVA DE LUXO",
+      "sfx": "pop",
+      "carimbo": {"texto": "IPVA DE LUXO!", "cor": "#E63946", "atraso": 0.5},
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "EMENDA CONSTITUCIONAL 132/2023",
+        "titulo": "QUEM PAGAVA IPVA vs QUEM ENTRA",
+        "colunas": ["Veículo", "Antes", "Com a Reforma"],
+        "linhas": [
+          ["Carro popular", "Paga todo ano", "Continua pagando"],
+          ["Jatinho / Helicóptero", "R$ 0 (STF)", "Liberado p/ Estados"],
+          ["Lancha / Iate privado", "R$ 0 (STF)", "Liberado p/ Estados"],
+          ["Avião agrícola / Pesca", "Isento", "Continua isento"]
+        ]
+      },
+      "texto": "No número cinco: você paga IPVA todo ano no seu carro popular... e dono de jatinho, helicóptero e iate pagava zero! A Reforma mudou a Constituição pra liberar essa cobrança."
+    },
+    {
+      "cena": "episodios/ep08_ipva_jatinho_lancha/cenas/cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top5",
+      "titulo_capitulo": "#5 IPVA de jatinho e lancha: a brecha que ainda trava a cobrança",
+      "selo_topo": "#5 • CONTA NO BOLSO",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "SIMULAÇÃO DE IPVA ANUAL",
+        "titulo": "QUANTO DÁ NA PONTA DO LÁPIS",
+        "subtitulo": "Comparativo ilustrativo com alíquotas de referência",
+        "barras": [
+          {"nome": "Carro popular (R$ 60 mil • ~4%)", "valor_txt": "R$ 2.400 / ano", "pct": 18, "cor": "#2E7D32"},
+          {"nome": "Lancha privada (R$ 2 mi • ~2%)", "valor_txt": "R$ 40.000 / ano", "pct": 48, "cor": "#D97706"},
+          {"nome": "Jatinho (R$ 20 mi • ~2%)", "valor_txt": "R$ 400.000 / ano", "pct": 95, "cor": "#E63946"}
+        ],
+        "rodape": "Valores estimados — alíquota depende de lei estadual e normas gerais."
+      },
+      "texto": "Até aí você viu no Short. Agora olha o que não coube lá: primeiro, faz a conta no bolso. Num carro popular de sessenta mil reais pagando quatro por cento de IPVA, você deixa dois mil e quatrocentos reais por ano. Numa lancha de dois milhões ou num jatinho de vinte milhões, mesmo uma alíquota de dois por cento bateria quarenta mil ou quatrocentos mil reais por ano!"
+    },
+    {
+      "cena": "episodios/ep08_ipva_jatinho_lancha/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top5",
+      "titulo_capitulo": "#5 IPVA de jatinho e lancha: a brecha que ainda trava a cobrança",
+      "selo_topo": "#5 • AS 2 BRECHAS DA LEI",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "BRECHA NA LEI!", "cor": "#E63946", "atraso": 0.8},
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "PLP 138/2025 + LC 214/2025",
+        "titulo": "POR QUE AINDA NÃO CAIU NO BOLETO?",
+        "itens": [
+          {"icone": "1", "titulo": "Falta lei geral no Congresso", "desc": "Sem piso nacional, um estado pode cobrar 0,5% só pra atrair registros de jatinhos (guerra fiscal).", "cor": "#E63946"},
+          {"icone": "2", "titulo": "Registro no exterior", "desc": "Aeronaves registradas fora do país podem escapar do IPVA estadual.", "cor": "#D97706"},
+          {"icone": "3", "titulo": "Compra nova em 2027 paga Seletivo", "desc": "Mesmo se o IPVA anual demorar, comprar/importar lancha ou jatinho novo em 2027 já leva Imposto do Pecado.", "cor": "#1B3B6F"}
+        ]
+      },
+      "texto": "Só que tem duas brechas gigantes: primeiro, sem a lei geral aprovada no Congresso pra travar alíquota mínima, um estado pode cobrar meio por cento só pra atrair o registro dos jatinhos do país inteiro — e tem milionário que já registra aeronave no exterior. Segundo: mesmo que o IPVA anual atrase, na hora de comprar ou importar lancha ou jatinho particular novo em dois mil e vinte e sete, o Imposto Seletivo já entra mordendo."
+    },
+    {
+      "cena": "episodios/ep08_ipva_jatinho_lancha/cenas/cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top5",
+      "titulo_capitulo": "#5 IPVA de jatinho e lancha: a brecha que ainda trava a cobrança",
+      "selo_topo": "#5 • RESUMO",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "PLACAR DO #5",
+        "titulo": "CARRO VELHO vs HANGAR",
+        "subtitulo": "Enquanto a regulamentação anda, quem já tem boleto garantido todo janeiro é você.",
+        "cards": [
+          {"titulo": "Seu carro popular", "valor": "Todo janeiro", "cor": "#E63946"},
+          {"titulo": "Jatinho / Iate", "valor": "Aguardando lei geral", "cor": "#1B3B6F"}
+        ],
+        "rodape": "Agora segura o #4, porque a corrente de WhatsApp do aluguel assustou o país inteiro."
+      },
+      "texto": "Ou seja: o carro velho já paga todo janeiro; o jatinho ainda tá discutindo o regulamento. Agora olha o número quatro!"
+    },
+    {
+      "cena": "episodios/ep05_aluguel_fake_news/cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top4",
+      "titulo_capitulo": "#4 Fake news dos 28% no aluguel (e a pegadinha do Airbnb)",
+      "selo_topo": "#4 • ALUGUEL 28%?",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "É FAKE NEWS!", "cor": "#E63946", "atraso": 0.9},
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "REGRA PESSOA FÍSICA (LC 214/2025)",
+        "titulo": "QUEM FICA DE FORA DO NOVO IMPOSTO",
+        "colunas": ["Situação do proprietário", "Imposto CBS/IBS", "Como paga"],
+        "linhas": [
+          ["1, 2 ou 3 imóveis alugados", "NÃO ENTRA", "Só IR normal"],
+          ["+3 imóveis E <= R$ 240 mil/ano", "NÃO ENTRA", "Só IR normal"],
+          ["+3 imóveis E > R$ 240 mil/ano", "ENTRA", "Com desconto de 70%"]
+        ]
+      },
+      "texto": "No número quatro tá aquela corrente de WhatsApp dizendo que todo aluguel vai levar vinte e oito por cento de imposto! Na lei, pessoa física só entra se tiver mais de três imóveis e faturar mais de duzentos e quarenta mil por ano."
+    },
+    {
+      "cena": "episodios/ep05_aluguel_fake_news/cenas/cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top4",
+      "titulo_capitulo": "#4 Fake news dos 28% no aluguel (e a pegadinha do Airbnb)",
+      "selo_topo": "#4 • ALÍQUOTA REAL",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "REDUÇÃO DE 70% NA LOCAÇÃO",
+        "titulo": "NEM QUEM ENTRA PAGA 28%!",
+        "subtitulo": "Alíquota padrão estimada (28%) x descontos reais da LC 214/2025",
+        "barras": [
+          {"nome": "Alíquota cheia padrão", "valor_txt": "28,0%", "pct": 95, "cor": "#64748B"},
+          {"nome": "Temporada / Airbnb (até 90 dias • -40%)", "valor_txt": "~16,8%", "pct": 58, "cor": "#D97706"},
+          {"nome": "Aluguel normal (-70% de desconto)", "valor_txt": "~8,4%", "pct": 30, "cor": "#2E7D32"}
+        ],
+        "rodape": "Ainda há redutor social de R$ 600/mês por imóvel residencial."
+      },
+      "texto": "Mas olha os três detalhes da Lei Complementar duzentos e quatorze que quase ninguém contou: primeiro, mesmo quem ultrapassa esse limite não paga vinte e oito por cento! Locação de imóveis tem setenta por cento de redução na alíquota — na prática, uma alíquota cheia de vinte e oito por cento cai pra cerca de oito vírgula quatro por cento."
+    },
+    {
+      "cena": "episodios/ep05_aluguel_fake_news/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top4",
+      "titulo_capitulo": "#4 Fake news dos 28% no aluguel (e a pegadinha do Airbnb)",
+      "selo_topo": "#4 • PEGADINHA DO AIRBNB",
+      "sfx": "thud",
+      "carimbo": {"texto": "REDUTOR R$ 600", "cor": "#2E7D32", "atraso": 0.7},
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "3 DETALHES QUE NINGUÉM CONTA",
+        "titulo": "ATÉ O AIRBNB MUDOU DE FAIXA",
+        "itens": [
+          {"icone": "1", "titulo": "Redutor social de R$ 600/mês", "desc": "Abate R$ 600 por imóvel residencial antes de calcular o imposto (corrigido pela inflação).", "cor": "#2E7D32"},
+          {"icone": "2", "titulo": "Aluguel por temporada (<= 90 dias)", "desc": "Estilo Airbnb entra como hotelaria: desconto cai de 70% pra 40% (~16,8%).", "cor": "#E63946"},
+          {"icone": "3", "titulo": "Gatilho imediato de R$ 288 mil", "desc": "Passou de R$ 288 mil no próprio ano? Já passa a pagar no mesmo ano, sem esperar o seguinte.", "cor": "#D97706"}
+        ]
+      },
+      "texto": "Segundo: no aluguel residencial existe um redutor social de seiscentos reais por mês por imóvel, corrigido pela inflação, que abate a base do imposto. Terceiro — e aqui tá a armadilha: aluguel por temporada de até noventa dias, estilo Airbnb, entra na regra de hotelaria, com desconto menor — quarenta por cento, não setenta. E se a pessoa física passar de duzentos e oitenta e oito mil reais no próprio ano, já cai na tributação na hora, sem esperar o ano seguinte!"
+    },
+    {
+      "cena": "episodios/ep05_aluguel_fake_news/cenas/cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top4",
+      "titulo_capitulo": "#4 Fake news dos 28% no aluguel (e a pegadinha do Airbnb)",
+      "selo_topo": "#4 • VEREDITO",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "RESUMO DO #4",
+        "titulo": "SEM DESCULPA NO BOLETO",
+        "subtitulo": "Para a imensa maioria dos inquilinos e pequenos proprietários, a regra não cria 28% no aluguel.",
+        "cards": [
+          {"titulo": "Pequeno proprietário", "valor": "0% CBS/IBS", "cor": "#2E7D32"},
+          {"titulo": "Grande locador", "valor": "~8,4% (com redutor)", "cor": "#1B3B6F"}
+        ],
+        "rodape": "Do aluguel pro carrinho do mercado: olha o susto #3 do Seu Jorge!"
+      },
+      "texto": "Então pro dono da minha kitnet: zero desculpa na lei pra enfiar vinte e oito por cento no meu boleto!"
+    },
+    {
+      "cena": "episodios/ep02_cesta_basica_carne/cenas/cena_02.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "top3",
+      "titulo_capitulo": "#3 Carne zerou, cerveja subiu: a conta real no carrinho e no MEI",
+      "selo_topo": "#3 • CHURRASCO & MERCADINHO",
+      "sfx": "pop",
+      "carimbo": {"texto": "CARNE = ZERO!", "cor": "#2E7D32", "atraso": 0.6},
+      "painel": {
+        "tipo": "colunas_mercado",
+        "tag": "CESTA BÁSICA vs IMPOSTO DO PECADO",
+        "titulo": "O CARRINHO DIVIDIDO EM 3 FAIXAS",
+        "colunas": [
+          {"titulo": "IMPOSTO ZERO", "cor": "#2E7D32", "itens": ["Arroz e Feijão", "Carnes (boi, porco, frango)", "Leite, ovos e café", "Pão francês e frutas"]},
+          {"titulo": "60% OFF", "cor": "#1B3B6F", "itens": ["Mel natural", "Sucos naturais", "Alguns lácteos/insumos"]},
+          {"titulo": "CHEIO + PECADO", "cor": "#E63946", "itens": ["Biscoito recheado (cheio)", "Lasanha congelada (cheio)", "Cerveja (+ Seletivo)", "Refrigerante (+ Seletivo)"]}
+        ]
+      },
+      "texto": "No número três eu quase infartei! A carne, o arroz e o feijão zeraram na Cesta Básica... mas a cerveja e o refrigerante caíram no Imposto do Pecado, e biscoito recheado ficou no imposto cheio!"
+    },
+    {
+      "cena": "episodios/ep01_imposto_do_pecado/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top3",
+      "titulo_capitulo": "#3 Carne zerou, cerveja subiu: a conta real no carrinho e no MEI",
+      "selo_topo": "#3 • CHURRASCO DE R$ 200",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "EXEMPLO PRÁTICO NO CARRINHO",
+        "titulo": "CHURRASCO DE R$ 200 EM 2027",
+        "subtitulo": "O que alivia no açougue encontra o governo esperando na geladeira de bebidas.",
+        "cards": [
+          {"titulo": "R$ 100 na carne + básico", "valor": "0% CBS/IBS", "cor": "#2E7D32"},
+          {"titulo": "R$ 100 em cerveja e refri", "valor": "Padrão + Seletivo", "cor": "#E63946"}
+        ],
+        "rodape": "A partir de 2027 começa o Imposto Seletivo (MP/LC 214/2025)."
+      },
+      "texto": "Vamos botar no papel um churrasco de duzentos reais no mercado: na carne de cem reais, você deixa de pagar imposto de consumo; mas na cerveja e no refrigerante, além do imposto padrão, entra o Imposto Seletivo a partir de dois mil e vinte e sete — ou seja, o que você alivia no açougue, parte volta na geladeira de bebidas."
+    },
+    {
+      "cena": "episodios/ep02_cesta_basica_carne/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top3",
+      "titulo_capitulo": "#3 Carne zerou, cerveja subiu: a conta real no carrinho e no MEI",
+      "selo_topo": "#3 • ARMADILHA DO MEI / SIMPLES",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "OLHO NO MEI!", "cor": "#E63946", "atraso": 0.5},
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "IMPACTO PRÁTICO NO CNPJ PEQUENO",
+        "titulo": "ATENÇÃO: MEI E SIMPLES NACIONAL",
+        "itens": [
+          {"icone": "1", "titulo": "Venda pro consumidor final (PF)", "desc": "Segue no DAS único sem drama — o cliente final não usa crédito tributário.", "cor": "#2E7D32"},
+          {"icone": "2", "titulo": "Venda pra outra empresa (B2B)", "desc": "No Simples normal, seu cliente PJ só abate o imposto pequeno pago dentro do DAS (crédito menor).", "cor": "#E63946"},
+          {"icone": "3", "titulo": "Cadastro de produto (NCM) no caixa", "desc": "Misturar item 0%, 60% e cheio no PDV faz o lojista pagar imposto errado do próprio bolso.", "cor": "#D97706"}
+        ]
+      },
+      "texto": "E pro Seu Jorge — e pra todo MEI e pequeno comércio no Simples Nacional — tem uma armadilha invisível: você continua podendo pagar sua guia única, o DAS, sem virar bicho de sete cabeças. Mas se você vende pra outras empresas, o cliente PJ só aproveita crédito do valor pequenininho que você pagou dentro do DAS — o que pode fazer fornecedor maior parecer mais barato se você não fizer conta. E se o sistema do caixa errar o código de produto entre alíquota zero, sessenta por cento e cheia, quem paga o pato é o caixa da loja!"
+    },
+    {
+      "cena": "episodios/ep02_cesta_basica_carne/cenas/cena_06.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "top3",
+      "titulo_capitulo": "#3 Carne zerou, cerveja subiu: a conta real no carrinho e no MEI",
+      "selo_topo": "#3 • RECADO DO MERCADINHO",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "LIÇÃO DO #3",
+        "titulo": "CADERNINHO JÁ ERA EM 2027",
+        "subtitulo": "Quem tem CNPJ pequeno precisa revisar preço, cadastro de produtos e se atende PF ou PJ.",
+        "cards": [
+          {"titulo": "PF no balcão", "valor": "DAS simples", "cor": "#2E7D32"},
+          {"titulo": "Cliente empresa", "valor": "Avaliar crédito híbrido", "cor": "#D97706"}
+        ],
+        "rodape": "E agora o #2: dinheiro voltando pro bolso via CPF na nota."
+      },
+      "texto": "Já vou ligar pro meu contador e revisar o sistema do caixa antes que eu pire de vez!"
+    },
+    {
+      "cena": "episodios/ep03_cashback_do_povo/cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top2",
+      "titulo_capitulo": "#2 Cashback do Povo em 2027: quanto volta de verdade no seu CPF",
+      "selo_topo": "#2 • CASHBACK DO POVO",
+      "sfx": "chime",
+      "carimbo": {"texto": "NÃO É GOLPE!", "cor": "#2E7D32", "atraso": 0.7},
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "~73 MILHÕES DE BRASILEIROS (LC 214/2025)",
+        "titulo": "QUEM RECEBE E QUANTO VOLTA",
+        "colunas": ["Requisito / Conta", "Regra oficial", "Percentual de volta"],
+        "linhas": [
+          ["Público-alvo", "CadÚnico (até 1/2 SM/pessoa)", "Elegível"],
+          ["Luz, água, esgoto e gás", "Com CPF do titular", "100% da CBS (2027)"],
+          ["Demais compras tributadas", "Pedir CPF na nota", "20% da CBS (2027)"],
+          ["Imposto do Pecado", "Cigarro, álcool, etc.", "0% (fora do cashback)"]
+        ]
+      },
+      "texto": "Em segundo lugar, a notícia que parecia golpe do Pix mas é lei: em janeiro de dois mil e vinte e sete começa o Cashback Tributário pra cerca de setenta e três milhões de pessoas no CadÚnico com renda de até meio salário mínimo por pessoa."
+    },
+    {
+      "cena": "episodios/ep03_cashback_do_povo/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top2",
+      "titulo_capitulo": "#2 Cashback do Povo em 2027: quanto volta de verdade no seu CPF",
+      "selo_topo": "#2 • CALENDÁRIO EM 2 TEMPOS",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "linha_tempo",
+        "tag": "O QUE NINGUÉM AVISA",
+        "titulo": "CASHBACK NÃO ENTRA TUDO DE UMA VEZ",
+        "etapas": [
+          {"ano": "JAN 2027", "titulo": "Entra apenas a CBS (Federal)", "desc": "Devolve 100% da CBS na luz, água, esgoto e gás de cozinha + 20% nas demais compras.", "cor": "#2E7D32"},
+          {"ano": "2029 a 2032", "titulo": "Entra o IBS (Estados e Municípios)", "desc": "Conforme ICMS e ISS são substituídos gradualmente pelo IBS, a devolução estadual/municipal soma junto.", "cor": "#1B3B6F"},
+          {"ano": "2033", "titulo": "Sistema 100% em vigor", "desc": "Devolução completa de CBS + IBS nos moldes definitivos da Reforma.", "cor": "#D97706"}
+        ]
+      },
+      "texto": "Agora anota o que ninguém avisa sobre esse dinheiro: primeiro, o calendário tem dois tempos. Em janeiro de dois mil e vinte e sete, volta apenas o imposto federal — a CBS: cem por cento na conta de luz, água, esgoto e gás de cozinha, e vinte por cento nas demais compras tributadas. A parte dos estados e municípios — o IBS — só entra no cashback a partir de dois mil e vinte e nove."
+    },
+    {
+      "cena": "episodios/ep03_cashback_do_povo/cenas/cena_05.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top2",
+      "titulo_capitulo": "#2 Cashback do Povo em 2027: quanto volta de verdade no seu CPF",
+      "selo_topo": "#2 • CONTA REAL E CHECKLIST",
+      "sfx": "thud",
+      "carimbo": {"texto": "ATUALIZE O CADÚNICO!", "cor": "#E63946", "atraso": 0.9},
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "ESTIMATIVA NA CBS (~8,8%) + TRAVAS",
+        "titulo": "CONTA NO BOLSO E ERRO QUE TRAVA",
+        "itens": [
+          {"icone": "$", "titulo": "Luz (R$ 200) + Gás (R$ 110) = R$ 310", "desc": "Com CBS perto de 8,8%, volta cerca de R$ 27/mês só nessas contas + 20% da CBS nas compras.", "cor": "#2E7D32"},
+          {"icone": "!", "titulo": "Erro nº 1: CadÚnico desatualizado", "desc": "Se o cadastro passou de 24 meses sem atualizar no CRAS, o sistema bloqueia a devolução.", "cor": "#E63946"},
+          {"icone": "!", "titulo": "Erro nº 2: Titularidade da conta", "desc": "O CPF na conta de luz/água precisa bater com alguém inscrito no CadÚnico da família.", "cor": "#D97706"}
+        ]
+      },
+      "texto": "Fazendo uma conta pé no chão: com a CBS estimada perto de oito vírgula oito por cento, em trezentos e dez reais somados de luz e gás, são cerca de vinte e sete reais voltando só nessas contas básicas, mais vinte por cento da CBS nas outras compras com CPF na nota — exceto itens do Imposto do Pecado, que não dão cashback. E o erro número um que pode travar tudo: o CadÚnico precisa estar atualizado nos últimos vinte e quatro meses e o CPF do titular da conta de luz e água tem que bater com o cadastro da família!"
+    },
+    {
+      "cena": "episodios/ep06_imposto_na_nota_fiscal/cenas/cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "top1",
+      "titulo_capitulo": "#1 28% escancarados na nota fiscal: a conta que muda tudo em janeiro",
+      "selo_topo": "#1 • O CHOQUE DA NOTA FISCAL",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "IMPOSTO POR FORA!", "cor": "#E63946", "atraso": 0.5},
+      "painel": {
+        "tipo": "cupom_fiscal",
+        "tag": "CAMPEÃO DE SUSTO (#1)",
+        "titulo": "COMO O CUPOM VAI MUDAR",
+        "antes_titulo": "ANTES (Escondido)",
+        "antes_linhas": [
+          "Produto X ............ R$ 100,00",
+          "Imposto dentro do preço (oculto)",
+          "Total pago ........... R$ 100,00"
+        ],
+        "depois_titulo": "NOVO (Por Fora)",
+        "depois_linhas": [
+          "Produto (loja) ....... R$ 78,12",
+          "+ CBS / IBS (~28%) ... R$ 21,88",
+          "Total na nota ........ R$ 100,00"
+        ]
+      },
+      "texto": "E o campeão de susto da semana, número um: alíquota padrão estimada entre vinte e seis vírgula cinco e vinte e oito por cento — uma das maiores do mundo por causa da chuva de exceções — e agora estampada por fora na sua nota fiscal!"
+    },
+    {
+      "cena": "episodios/ep06_imposto_na_nota_fiscal/cenas/cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top1",
+      "titulo_capitulo": "#1 28% escancarados na nota fiscal: a conta que muda tudo em janeiro",
+      "selo_topo": "#1 • A PEGADINHA MATEMÁTICA",
+      "sfx": "thud",
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "POR DENTRO vs POR FORA",
+        "titulo": "A CONTA QUE CONFUNDE TODO MUNDO",
+        "subtitulo": "No sistema antigo, a alíquota parecia menor porque incidia sobre ela mesma:",
+        "barras": [
+          {"nome": "25% 'por dentro' (modelo antigo ICMS/PIS)", "valor_txt": "R$ 25 de R$ 100", "pct": 62, "cor": "#64748B"},
+          {"nome": "Mesmo imposto medido 'por fora'", "valor_txt": "33,3% sobre R$ 75!", "pct": 95, "cor": "#E63946"},
+          {"nome": "Nova alíquota padrão estimada 'por fora'", "valor_txt": "26,5% a 28,0%", "pct": 78, "cor": "#1B3B6F"}
+        ],
+        "rodape": "Transparência total: agora você vê separado o que é do comércio e o que vai pro governo."
+      },
+      "texto": "Só que aqui tá a matemática que derruba muita gente: no Brasil antigo, o imposto era cobrado por dentro. Um imposto de vinte e cinco por cento por dentro num produto de cem reais significava setenta e cinco reais de produto e vinte e cinco de tributo — o que, calculado por fora, já equivale a trinta e três vírgula três por cento! Ou seja, o imposto sempre foi pesado; a diferença é que agora a nota fiscal vai mostrar a conta nua e crua: quanto vai pro comerciante e quanto vai pro governo."
+    },
+    {
+      "cena": "episodios/ep07_maior_imposto_do_mundo/cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top1",
+      "titulo_capitulo": "#1 28% escancarados na nota fiscal: a conta que muda tudo em janeiro",
+      "selo_topo": "#1 • CALENDÁRIO OFICIAL",
+      "sfx": "pop",
+      "carimbo": {"texto": "1º DE JAN/2027", "cor": "#1B3B6F", "atraso": 0.6},
+      "painel": {
+        "tipo": "linha_tempo",
+        "tag": "TRANSIÇÃO OFICIAL SEM SUSTO",
+        "titulo": "OS 28% NÃO ENTRAM DE UMA VEZ EM 2027",
+        "etapas": [
+          {"ano": "1º JAN 2027", "titulo": "Fim do PIS/Cofins + Entra CBS (~8,8%)", "desc": "Começa a cobrança real do imposto federal novo e do Imposto Seletivo.", "cor": "#E63946"},
+          {"ano": "2029 a 2032", "titulo": "ICMS e ISS caem; IBS sobe", "desc": "Transição gradual de 20% ao ano dos impostos estaduais e municipais.", "cor": "#D97706"},
+          {"ano": "2033", "titulo": "Fim completo do sistema antigo", "desc": "Ficam apenas CBS + IBS + Imposto Seletivo em todo o país.", "cor": "#2E7D32"}
+        ]
+      },
+      "texto": "E atenção na data: em primeiro de janeiro de dois mil e vinte e sete, não entram os vinte e oito por cento de uma vez — acabam PIS e Cofins e entra a CBS cheia, perto de oito vírgula oito por cento, enquanto ICMS e ISS vão sendo trocados pelo IBS entre dois mil e vinte e nove e dois mil e trinta e dois."
+    },
+    {
+      "cena": "episodios/ep06_imposto_na_nota_fiscal/cenas/cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "top1",
+      "titulo_capitulo": "#1 28% escancarados na nota fiscal: a conta que muda tudo em janeiro",
+      "selo_topo": "FAÇA A SUA CONTA AGORA",
+      "sfx": "chime",
+      "painel": {
+        "tipo": "cta_final",
+        "tag": "LINKS NA DESCRIÇÃO E 1º COMENTÁRIO FIXADO",
+        "titulo": "KIT SOBREVIVÊNCIA 2027",
+        "subtitulo": "Guia Ilustrado + Calculadora CLT/MEI/PJ + Checklist de Blindagem",
+        "itens": [
+          "1. Clica no link aqui embaixo na descrição ou comentário fixado",
+          "2. Simule seu imposto e separe conta PF/PJ e caixa sem susto"
+        ],
+        "aviso_endscreen": "PRÓXIMO VÍDEO ->"
+      },
+      "texto": "Se você é CLT, MEI ou dono de negócio e não quer descobrir na marra se vai pagar mais ou menos, eu deixei aqui embaixo na descrição e no primeiro comentário fixado o link pro nosso Kit Prático e Guia de Bolso da Reforma dois mil e vinte e sete — clica lá agora pra conferir o seu caso, e já aproveita pra assistir o próximo vídeo aqui na tela!"
+    }
+  ]
+}

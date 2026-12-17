@@ -1,9 +1,10 @@
 name: Buffer Diário — Paga e Não Chora
 
 on:
-  schedule:
-    # 19:00 America/Sao_Paulo (UTC-3) = 22:00 UTC
-    - cron: "0 22 * * *"
+  # Pausado temporariamente enquanto validamos o novo formato pré-virada 2027 (use workflow_dispatch manual se precisar)
+  # schedule:
+  #   # 19:00 America/Sao_Paulo (UTC-3) = 22:00 UTC
+  #   - cron: "0 22 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -55,6 +56,9 @@ jobs:
           name: episodio-gerado-${{ github.run_id }}
           path: |
             episodios/*/*_v2_oficial.mp4
+            episodios/*/*_yt.mp4
+            episodios/*/*_ig.mp4
+            episodios/*/*_tt.mp4
             episodios/*/*_capa.jpg
             episodios/*/*.txt
           if-no-files-found: ignore
@@ -67,6 +71,7 @@ jobs:
           git add fila_publicacao.json episodios/*/roteiro.json episodios/*/*.txt episodios/*/*_capa.jpg
           if ! git diff --cached --quiet; then
             git commit -m "chore: atualiza buffer de episodios"
+            git pull --rebase
             git push
           else
             echo "No repository changes to commit."

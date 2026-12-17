@@ -1,0 +1,105 @@
+{
+  "canal": "Paga e Não Chora",
+  "handle": "@pagaenaochoraoficial",
+  "fuso_horario": "America/Sao_Paulo",
+  "google_drive_longos_url": "https://drive.google.com/drive/folders/1azfKmERDRQEP3HGCS-989l4Gy1KYaQ_K",
+  "padrao_semanal": {
+    "formato_hibrido": "2 vídeos longos 16:9 por semana (4–6 min) + 2 Shorts/dia (12h00 e 18h30 YouTube / 12h00 e 20h00 IG e TikTok a partir de 18/12)",
+    "buffer_minimo_quarta": "Manter sempre 2 semanas de vídeos especiais de quarta-feira prontos em backup (sem validade semanal)",
+    "quarta_feira": {
+      "horario_padrao": "19:00",
+      "tipo": "Especial de 1 Assunto Forte (Busca/Evergreen + Backup)",
+      "regra": "Tema único aprofundado (alta busca no YouTube/Google e alta conversão para o Kit/afiliados). Produzido com 2 semanas de antecedência como backup."
+    },
+    "sabado": {
+      "horario_padrao": "20:00",
+      "tipo": "Top 5 da Semana (Curado dos últimos Shorts)",
+      "regra": "Ranking decrescente (#5 ao #1) escolhendo apenas os 5 melhores Shorts da semana, com aprofundamento inédito no bolso e ponte via 'Vídeo Relacionado'."
+    }
+  },
+  "videos_longos": [
+    {
+      "episodio": "sem01_top5_sustos_2027",
+      "tipo": "top5_semanal",
+      "titulo": "Reforma Tributária 2027: Os 5 Maiores Sustos de Imposto no Seu Bolso (O #1 Vai Aparecer na Nota!)",
+      "shorts_cobertos": [
+        "ep01_imposto_do_pecado",
+        "ep02_cesta_basica_carne",
+        "ep03_cashback_do_povo",
+        "ep04_cinco_impostos_paozinho",
+        "ep05_aluguel_fake_news",
+        "ep06_imposto_na_nota_fiscal",
+        "ep07_maior_imposto_do_mundo",
+        "ep08_ipva_jatinho_lancha"
+      ],
+      "data_oficial": "2026-12-16",
+      "horario_oficial": "19:00",
+      "duracao": "06:01",
+      "arquivo_video": "videos_longos/sem01_top5_sustos_2027/sem01_top5_sustos_2027_16x9.mp4",
+      "status": "publicado",
+      "destino": "Somente YouTube (16:9)"
+    },
+    {
+      "episodio": "sem02_top5_sustos_2027",
+      "tipo": "top5_semanal",
+      "titulo": "PIX MORDIDO NA HORA?! Os 5 Novos Sustos de 2027 (Herança, Farmácia, Escola, Shein e Autônomos)",
+      "shorts_cobertos": [
+        "ep09_heranca_itcmd",
+        "ep10_split_payment_pix_cartao",
+        "ep11_remedios_imposto_zero",
+        "ep12_compras_internacionais_cbs",
+        "ep13_saude_desconto_60",
+        "ep14_profissionais_liberais_30",
+        "ep15_escola_mensalidade_2027"
+      ],
+      "data_oficial": "2026-12-19",
+      "horario_oficial": "20:00",
+      "duracao": "04:40",
+      "arquivo_video": "videos_longos/sem02_top5_sustos_2027/sem02_top5_sustos_2027_16x9.mp4",
+      "status": "pronto_para_agendar_youtube_studio",
+      "destino": "Somente YouTube (16:9)"
+    },
+    {
+      "episodio": "esp01_mei_simples_2027",
+      "tipo": "tema_unico_quarta",
+      "titulo": "MEI e Simples Nacional em 2027: O Que Muda no Seu Caixa (Split Payment, Crédito B2B e Armadilhas)",
+      "data_oficial": "2026-12-23",
+      "horario_oficial": "19:00",
+      "duracao": "04:05",
+      "arquivo_video": "videos_longos/esp01_mei_simples_2027/esp01_mei_simples_2027_16x9.mp4",
+      "status": "pausado_regravar_audio_teto_110k",
+      "observacao": "PAUSADO NO STUDIO: o MP4 atual (local e Drive) ainda cita o teto antigo de R$ 81 mil em 2027, contradizendo o ep16 (R$ 110 mil pela LC 238/2026). O roteiro.json foi atualizado; regravar áudios e remontar o 16x9 antes de publicar.",
+      "destino": "Somente YouTube (16:9)"
+    },
+    {
+      "episodio": "sem03_top5_sustos_2027",
+      "tipo": "top5_semanal",
+      "titulo": "CELULAR, IFOOD E UBER EM 2027?! Os 5 Maiores Sustos da Semana (O #1 Pesa no Boleto!)",
+      "shorts_cobertos": [
+        "ep17_carro_imposto_pecado_2027",
+        "ep20_ifood_restaurante_2027",
+        "ep21_uber_onibus_transporte_2027",
+        "ep22_casa_propria_imovel_2027",
+        "ep23_internet_celular_streaming_2027"
+      ],
+      "data_oficial": "2026-12-26",
+      "horario_oficial": "20:00",
+      "duracao": "04:36",
+      "arquivo_video": "videos_longos/sem03_top5_sustos_2027/sem03_top5_sustos_2027_16x9.mp4",
+      "status": "pronto_para_agendar_youtube_studio",
+      "destino": "Somente YouTube (16:9)"
+    },
+    {
+      "episodio": "esp02_virada_1_janeiro_2027",
+      "tipo": "tema_unico_quarta",
+      "titulo": "1º de Janeiro de 2027: O Que Muda DE VERDADE no Seu Bolso Amanhã (Checklist Completo)",
+      "data_oficial": "2026-12-30",
+      "horario_oficial": "19:00",
+      "duracao": "04:02",
+      "arquivo_video": "videos_longos/esp02_virada_1_janeiro_2027/esp02_virada_1_janeiro_2027_16x9.mp4",
+      "status": "pausado_regravar_audio_teto_110k",
+      "observacao": "PAUSADO NO STUDIO: o MP4 atual (local e Drive) ainda cita o teto antigo de R$ 81 mil em 2027, contradizendo o ep16 (R$ 110 mil pela LC 238/2026). O roteiro.json foi atualizado; regravar áudios e remontar o 16x9 antes de publicar.",
+      "destino": "Somente YouTube (16:9)"
+    }
+  ]
+}

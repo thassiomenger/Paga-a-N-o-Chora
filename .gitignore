@@ -11,3 +11,8 @@ episodios/*/audios_v2/
 episodios/*/cenas/
 episodios/*/*.wav
 episodios/*/*.mp4
+videos_longos/*/audios_v2/
+videos_longos/*/cenas/
+videos_longos/*/previews/
+videos_longos/*/*.wav
+videos_longos/*/*.mp4

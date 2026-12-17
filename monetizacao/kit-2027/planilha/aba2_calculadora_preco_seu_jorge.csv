@@ -1,0 +1,13 @@
+CALCULADORA DE PRECO DO SEU JORGE (MEI / COMERCIO / SERVICO),Valor,Observacao
+Custo do Produto ou Servico (R$),45,Quanto voce paga pela mercadoria ou material
+Custo Fixo Rateado por Venda (R$),10,"Aluguel, luz, internet divididos pelas vendas do mes"
+Taxa da Maquininha ou Pix (%),3.5%,Coloque a taxa real que sua maquininha cobra
+Imposto / DAS Estimado sobre a Venda (%),5%,No Simples Nacional use % real (ex: 4%-6%); no MEI o DAS e fixo mensal (~1.3% p/ R$ 6 mil/mes)
+Margem de Lucro Desejada (%),25%,Quanto voce quer que sobre livre de verdade
+Preco que Voce Cobra Hoje (R$),85,Digite quanto voce cobra hoje do cliente
+,,
+RESULTADO AUTOMATICO (NAO EDITAR),,
+Preco Minimo Recomendado (R$),"=IF((1-B4-B5-B6)<=0,""MARGEM INVIAVEL"",(B2+B3)/(1-B4-B5-B6))",Abaixo disso voce nao atinge sua margem (trava automatica contra soma >= 100%)
+Lucro Liquido no Preco Recomendado (R$),=B10*(1-B4-B5)-B2-B3,O que sobra limpo no seu bolso por venda
+Lucro Liquido no Preco que Voce Cobra Hoje (R$),=B7*(1-B4-B5)-B2-B3,O que realmente sobra hoje depois das taxas
+Situacao do Seu Preco Hoje,"=IF(B7<B10,""PREJUIZO OU MARGEM BAIXA - REVISAR PRECO"",""OK - PRECO SAUDAVEL"")",Alerta automatico de comparacao

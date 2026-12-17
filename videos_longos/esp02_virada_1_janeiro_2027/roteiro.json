@@ -1,0 +1,270 @@
+{
+  "episodio": "esp02_virada_1_janeiro_2027",
+  "titulo": "1º de Janeiro de 2027: O Que Muda DE VERDADE no Seu Bolso Amanhã (Checklist Completo)",
+  "formato": "16:9",
+  "resolucao": "1920x1080",
+  "voice_speed": 1.0,
+  "fonte_legal": "EC 132/2023, LC 214/2025, LC 227/2026, Decreto 12.955/2026, Lei 15.502/2026 e RSF 61/2026 (CBS 10,4% + IBS 0,1% em 1º/01/2027).",
+  "disclaimer": "Conteúdo estritamente educacional (EC 132/2023 e LC 214/2025). Não substitui consultoria contábil ou jurídica individual.",
+  "thumbnail": {
+    "img_principal": "videos_longos/esp02_virada_1_janeiro_2027/cenas/cena_01.jpg",
+    "img_secundaria": "videos_longos/esp02_virada_1_janeiro_2027/cenas/cena_06.jpg",
+    "topo": "1º DE JANEIRO 2027",
+    "linha1": "MUDA TUDO",
+    "linha2": "AMANHÃ?!",
+    "selo_baixo": "CHECKLIST REAL"
+  },
+  "prompts_cenas": [
+    "Zé do Boleto looking frantically at a giant wall calendar flipping to January 2027 surrounded by confetti and flying tax bills while Leão Sincericida in dark-blue suit stands calmly holding a stopwatch and tax code book.",
+    "Seu Jorge behind a supermarket checkout ringing up beer, soda and an international parcel box while Leão Sincericida stamps a red mark on the cash register screen.",
+    "Zé do Boleto smiling holding a grocery basket full of beef, rice, beans, eggs and a glowing utility bill showing money coins bouncing back to him.",
+    "Zé do Boleto at a school gate and clinic desk holding a tuition slip, stethoscope bill and calculator looking confused while Leão Sincericida points at an upward percentage arrow.",
+    "Leão Sincericida crossing out scary fake news rumors on a large blackboard while Zé do Boleto relaxes holding house keys and his smartphone Pix screen.",
+    "Zé do Boleto, Seu Jorge and Leão Sincericida standing together holding an organized 2027 survival checklist folder and calculator, crisp comic style."
+  ],
+  "falas": [
+    {
+      "cena": "cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "intro",
+      "titulo_capitulo": "O que vira a chave em 1º de janeiro de 2027",
+      "selo_topo": "ESPECIAL VIRADA 2027",
+      "sfx": "buzzer",
+      "style_override": "Urgent, shocked, fast-paced Brazilian Portuguese male voice, opening with New Year Eve anxiety.",
+      "carimbo": {"texto": "VIRADA 2027!", "cor": "#E63946", "atraso": 0.35},
+      "painel": {
+        "tipo": "contador_choque",
+        "tag": "VIGÊNCIA REAL: 1º DE JANEIRO DE 2027",
+        "titulo": "ACABOU O ANO-TESTE DE 2026",
+        "numero_destaque": "10,5% HOJE",
+        "legenda_numero": "10,4% CBS Federal + 0,1% IBS (fim de PIS e Cofins)",
+        "itens": [
+          {"rotulo": "Já começa a valer", "valor": "CBS, Pecado, Cashback e Shein"},
+          {"rotulo": "Alivia no carrinho", "valor": "Cesta Básica 0% na CBS"},
+          {"rotulo": "NÃO entra amanhã", "valor": "28% cheios (só em 2033)"}
+        ]
+      },
+      "texto": "Amanhã é primeiro de janeiro de dois mil e vinte e sete! Tudo que eu comprar já vai subir vinte e oito por cento na nota fiscal de uma vez?!"
+    },
+    {
+      "cena": "cenas/cena_01.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "intro",
+      "titulo_capitulo": "O que vira a chave em 1º de janeiro de 2027",
+      "selo_topo": "SEM PÂNICO • CHECKLIST DA VIRADA",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "lista_ranking",
+        "tag": "MAPA DO SEU BOLSO EM 2027",
+        "titulo": "TUDO DIVIDIDO EM 4 BLOCOS CLAROS",
+        "itens": [
+          {"badge": "01", "titulo": "O que JÁ ENTRA em 1º de janeiro", "cor": "#E63946"},
+          {"badge": "02", "titulo": "O que ALIVIA no mercado e nas contas", "cor": "#2E7D32"},
+          {"badge": "03", "titulo": "O que PODE PESAR (saúde, escola, autônomo)", "cor": "#D97706"},
+          {"badge": "04", "titulo": "O que é FAKE NEWS pra amanhã", "cor": "#1B3B6F"}
+        ]
+      },
+      "texto": "Calma, Zé! Dois mil e vinte e seis foi só o ano-teste nos sistemas. Em primeiro de janeiro de dois mil e vinte e sete a chave vira de verdade — mas não do jeito que o WhatsApp espalhou! Eu separei em quatro blocos o que já entra amanhã, o que alivia, o que pesa e o que é pura mentira. Bora pro bloco um!"
+    },
+    {
+      "cena": "cenas/cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "entra",
+      "titulo_capitulo": "Bloco 1: O que JÁ VALE em 1º de janeiro de 2027",
+      "selo_topo": "01 • O QUE JÁ ENTRA AMANHÃ",
+      "sfx": "thud",
+      "carimbo": {"texto": "VALE AMANHÃ!", "cor": "#E63946", "atraso": 0.5},
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "ENTRA EM VIGOR EM 1º/01/2027",
+        "titulo": "O PACOTE QUE ESTREIA NA VIRADA",
+        "itens": [
+          {"icone": "1", "titulo": "Fim de PIS/Cofins -> Entra CBS de 10,4% (+0,1% IBS)", "desc": "O Senado cravou 10,5% somados na transição de 2027 (Resolução SF 61/2026).", "cor": "#E63946"},
+          {"icone": "2", "titulo": "Estreia do Imposto Seletivo (Pecado)", "desc": "Taxa extra em cigarros, bebidas alcoólicas, açucaradas, veículos poluentes e luxo.", "cor": "#D97706"},
+          {"icone": "3", "titulo": "Compras internacionais (Shein / Shopee)", "desc": "Imposto de Importação segue 0% até US$ 50, mas entra +10,5% de CBS/IBS no checkout.", "cor": "#1B3B6F"}
+        ]
+      },
+      "texto": "Bloco um — o que já vale na virada: primeiro, acabam de vez o PIS e a Cofins e entra a CBS cheia de dez vírgula quatro por cento mais zero vírgula um de IBS. Segundo: começa o Imposto Seletivo — o famoso Imposto do Pecado — na cerveja, refrigerante, cigarro e carro mais poluente. Terceiro: nas comprinhas da Shein e Shopee até cinquenta dólares, entra dez vírgula cinco por cento direto no checkout!"
+    },
+    {
+      "cena": "cenas/cena_03.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "alivia",
+      "titulo_capitulo": "Bloco 2: O que ALIVIA (Cesta Básica 0% + Cashback do Povo)",
+      "selo_topo": "02 • O QUE ALIVIA NO BOLSO",
+      "sfx": "chime",
+      "carimbo": {"texto": "CASHBACK ATIVO!", "cor": "#2E7D32", "atraso": 0.45},
+      "painel": {
+        "tipo": "colunas_mercado",
+        "tag": "ALÍVIO IMEDIATO NA CBS FEDERAL",
+        "titulo": "CARRINHO ZERO E DINHEIRO DE VOLTA",
+        "colunas": [
+          {"titulo": "CESTA BÁSICA 0%", "cor": "#2E7D32", "itens": ["Arroz, feijão e leite", "Carnes (boi, porco, frango)", "Ovos, café e pão francês", "Frutas e legumes"]},
+          {"titulo": "REMÉDIO GRAVE 0%", "cor": "#1B3B6F", "itens": ["Câncer, diabetes, HIV", "Doenças raras e coração", "Vacinas e Farmácia Popular"]},
+          {"titulo": "CASHBACK CADÚNICO", "cor": "#D97706", "itens": ["Até 1/2 SM por pessoa", "100% CBS: luz, água e gás", "20% CBS: demais compras", "Exige CPF na nota!"]}
+        ]
+      },
+      "texto": "Bloco dois — o que alivia a partir de janeiro: na Cesta Básica Nacional, carnes, arroz, feijão, leite, pão francês, ovos e café ficam com zero por cento na parte federal! Remédios pra doenças graves e Farmácia Popular também zeram a CBS. E pra cerca de setenta e três milhões de pessoas no CadÚnico atualizado, começa o Cashback devolvendo cem por cento da CBS na luz, água e gás e vinte por cento nas outras compras com CPF na nota!"
+    },
+    {
+      "cena": "cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "pesa",
+      "titulo_capitulo": "Bloco 3: O que PODE PESAR (Serviços, Saúde, Escola e Split Payment)",
+      "selo_topo": "03 • ONDE PODE PESAR",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "OLHO NA CONTA!", "cor": "#E63946", "atraso": 0.5},
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "COMPARATIVO: PIS/COFINS (3,65%) vs CBS 2027",
+        "titulo": "SERVIÇOS QUE SENTEM A VIRADA",
+        "subtitulo": "Folha de salários não gera crédito — por isso mesmo com desconto pode subir:",
+        "barras": [
+          {"nome": "Antes (Lucro Presumido PIS/Cofins)", "valor_txt": "3,65%", "pct": 45, "cor": "#64748B"},
+          {"nome": "Saúde e Educação (-60% de desconto)", "valor_txt": "4,16% a 4,20%", "pct": 58, "cor": "#D97706"},
+          {"nome": "18 Profissões Art. 127 (-30% desconto)", "valor_txt": "7,28% (o dobro!)", "pct": 92, "cor": "#E63946"}
+        ],
+        "rodape": "Split Payment começa gradual no B2B (boleto, TED e Pix PJ) antes do varejo."
+      },
+      "texto": "Bloco três — onde aperta: em serviços como clínicas médicas e escolas, mesmo com sessenta por cento de desconto, a alíquota de janeiro dá entre quatro vírgula dezesseis e quatro vírgula vinte por cento, acima dos três vírgula sessenta e cinco de PIS e Cofins — e inglês, cursinho, cantina e suplementos ficam fora do desconto! Já dezoito profissões liberais no Lucro Presumido sobem de três vírgula sessenta e cinco pra sete vírgula vinte e oito. E no B2B começa o Split Payment aos poucos!"
+    },
+    {
+      "cena": "cenas/cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "fakenews",
+      "titulo_capitulo": "Bloco 4: O que é FAKE NEWS pra amanhã (28%, Aluguel, Pix e Herança)",
+      "selo_topo": "04 • O QUE NÃO MUDA AMANHÃ",
+      "sfx": "pop",
+      "carimbo": {"texto": "FAKE NEWS!", "cor": "#2E7D32", "atraso": 0.4},
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "BOATOS DE WHATSAPP DESMENTIDOS",
+        "titulo": "CALMA QUE ISSO NÃO ENTRA DE CARA",
+        "colunas": ["Boato / Medo", "Verdade em 1º/01/2027"],
+        "linhas": [
+          ["'Vai tudo pra 28% amanhã'", "FALSO: ICMS e ISS só saem entre 2029 e 2033"],
+          ["'Todo aluguel sobe 28%'", "FALSO: PF até 3 imóveis ou <= R$ 240 mil/ano fica fora"],
+          ["'Pix pessoal será taxado'", "FALSO: Split Payment é só pra vendas comerciais"],
+          ["'Herança dobra amanhã'", "FALSO: Depende de lei estadual própria do ITCMD"]
+        ]
+      },
+      "texto": "E bloco quatro — respira com os quatro boatos que NÃO acontecem amanhã: primeiro, os vinte e oito por cento cheios não entram em dois mil e vinte e sete — ICMS e ISS só migram pro IBS entre dois mil e vinte e nove e dois mil e trinta e três. Segundo, quem tem até três imóveis alugados fica fora do novo imposto. Terceiro, seu Pix pessoal pro amigo segue livre. Quarto, herança só sobe quando cada estado aprovar sua lei!"
+    },
+    {
+      "cena": "cenas/cena_02.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "nota_fiscal",
+      "titulo_capitulo": "Nota fiscal transparente e o checklist prático de amanhã",
+      "selo_topo": "05 • NA NOTA FISCAL DE AMANHÃ",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "cupom_fiscal",
+        "tag": "TRANSPARÊNCIA PROGRESSIVA EM 2027",
+        "titulo": "O QUE APARECE NO CUPOM FISCAL",
+        "antes_titulo": "ATÉ 2026 (Teste)",
+        "antes_linhas": [
+          "Produto ............ R$ 100,00",
+          "PIS/Cofins ocultos no preço",
+          "CBS/IBS só em destaque teste"
+        ],
+        "depois_titulo": "A PARTIR DE 1º/01/2027",
+        "depois_linhas": [
+          "Produto (sem PIS/Cofins)",
+          "+ CBS (10,4%) + IBS (0,1%)",
+          "Destaque por fora na NF-e!"
+        ]
+      },
+      "texto": "Espera, Leão! E já amanhã, primeiro de janeiro, o cliente vai olhar pro meu cupom fiscal no caixa do mercadinho e ver o imposto novo estampado por fora?!"
+    },
+    {
+      "cena": "cenas/cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "nota_fiscal",
+      "titulo_capitulo": "Nota fiscal transparente e o checklist prático de amanhã",
+      "selo_topo": "05 • POR DENTRO vs POR FORA",
+      "sfx": "thud",
+      "carimbo": {"texto": "DESTAQUE NA NOTA!", "cor": "#1B3B6F", "atraso": 0.5},
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "NÃO CAIA EM PEGADINHA DE PREÇO",
+        "titulo": "PIS E COFINS SAEM PRA CBS ENTRAR",
+        "subtitulo": "Em produtos que já pagavam 9,25% de PIS/Cofins por dentro, a troca é quase neutra.",
+        "cards": [
+          {"titulo": "Antes (9,25% por dentro)", "valor": "~10,19% por fora", "cor": "#64748B"},
+          {"titulo": "Agora em 2027 (CBS)", "valor": "10,4% por fora", "cor": "#1B3B6F"}
+        ],
+        "rodape": "Se o preço subir 10% dizendo que 'é imposto novo', desconfie: PIS e Cofins acabaram!"
+      },
+      "texto": "Nas notas eletrônicas já começa o destaque real dos dez vírgula quatro de CBS e zero vírgula um de IBS! Mas atenção na conta: muita coisa no Brasil já pagava nove vírgula vinte e cinco por cento de PIS e Cofins por dentro — que medido por fora já dava mais de dez por cento! Então se alguém subir o preço inteiro dizendo que o imposto apareceu do nada, faz a conta antes!"
+    },
+    {
+      "cena": "cenas/cena_03.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "nota_fiscal",
+      "titulo_capitulo": "Nota fiscal transparente e o checklist prático de amanhã",
+      "selo_topo": "05 • AÇÃO RÁPIDA PRO CPF",
+      "sfx": "chime",
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "PARA QUEM É CLT OU TEM CADÚNICO",
+        "titulo": "2 MINUTOS NO APP MEU CADÚNICO",
+        "itens": [
+          {"icone": "1", "titulo": "Confira a data da última atualização", "desc": "Passou de 24 meses? Agende no CRAS para não travar o Cashback de 100% na luz, água e gás.", "cor": "#2E7D32"},
+          {"icone": "2", "titulo": "CPF na conta de luz e água", "desc": "O titular da conta precisa estar no mesmo cadastro familiar do CadÚnico.", "cor": "#1B3B6F"},
+          {"icone": "3", "titulo": "Peça CPF na nota em janeiro", "desc": "É o CPF na nota que garante os 20% de devolução da CBS nas demais compras.", "cor": "#D97706"}
+        ]
+      },
+      "texto": "Boa! E pra família que tem direito ao Cashback, o passo de dois minutos hoje é abrir o aplicativo Meu CadÚnico, conferir se o cadastro foi atualizado nos últimos vinte e quatro meses e checar se a conta de luz e água está no CPF de alguém da família!"
+    },
+    {
+      "cena": "cenas/cena_06.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "nota_fiscal",
+      "titulo_capitulo": "Nota fiscal transparente e o checklist prático de amanhã",
+      "selo_topo": "05 • AÇÃO RÁPIDA PRO MEI",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "PARA QUEM É MEI OU TEM COMÉRCIO",
+        "titulo": "3 TAREFAS PRO PEQUENO NEGÓCIO",
+        "itens": [
+          {"icone": "1", "titulo": "Separar conta e Pix PF do CNPJ", "desc": "Evite que compras pessoais entrem no cálculo do teto de R$ 110 mil do MEI.", "cor": "#E63946"},
+          {"icone": "2", "titulo": "Revisar código NCM no caixa", "desc": "Separar itens 0%, 60% off e Imposto do Pecado evita pagar imposto errado.", "cor": "#D97706"},
+          {"icone": "3", "titulo": "Checar clientes PJ (B2B)", "desc": "Avaliar com contador se fica no Simples Puro ou simula o Simples Híbrido.", "cor": "#1B3B6F"}
+        ]
+      },
+      "texto": "E pra quem tem mercadinho, é MEI ou autônomo: separa a conta do Pix pessoal da conta do negócio hoje, revisa o cadastro dos produtos no caixa e vê se você vende pra outras empresas! Assim você entra em janeiro dormindo tranquilo."
+    },
+    {
+      "cena": "cenas/cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "checklist",
+      "titulo_capitulo": "Checklist de 1º de janeiro + Kit Sobrevivência 2027",
+      "selo_topo": "SEU PLANO PARA JANEIRO",
+      "sfx": "chime",
+      "painel": {
+        "tipo": "cta_final",
+        "tag": "LINKS NA DESCRIÇÃO E 1º COMENTÁRIO FIXADO",
+        "titulo": "KIT SOBREVIVÊNCIA 2027",
+        "subtitulo": "Atualize CadÚnico • Ponha CPF na Nota • Separe Conta PF/PJ • Simule na Calculadora",
+        "itens": [
+          "1. Clica no Kit Sobrevivência 2027 aqui embaixo pra calcular o seu caso",
+          "2. Confira conta separada PagBank, maquininha Ton e ERP Tiny"
+        ],
+        "aviso_endscreen": "PRÓXIMO VÍDEO ->"
+      },
+      "texto": "Então anota o checklist de primeiro de janeiro: se tem direito ao Cashback, confira o CadÚnico e o CPF na conta de luz; se é MEI, autônomo ou comerciante, separe conta pessoal da conta do negócio e simule seus preços hoje. O Kit Sobrevivência 2027 com guia ilustrado, calculadora pronta e ferramentas práticas está aqui embaixo na descrição e no primeiro comentário fixado — clica lá agora e já acompanha o próximo vídeo na tela!"
+    }
+  ]
+}

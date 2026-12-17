@@ -18,7 +18,6 @@ def parse_description_and_hashtags(raw_desc: str):
     for line in lines:
         stripped = line.strip()
         tags_in_line = re.findall(r"#\w+", stripped)
-        # If a line consists solely of hashtags, keep it out of body_lines
         if tags_in_line and re.sub(r"#\w+|\s+", "", stripped) == "":
             found_tags.extend(tags_in_line)
         else:
@@ -27,7 +26,6 @@ def parse_description_and_hashtags(raw_desc: str):
                 found_tags.extend(tags_in_line)
 
     body = "\n".join(body_lines).strip()
-    # Deduplicate hashtags preserving order and strip #Shorts from base tags
     seen = set()
     unique_tags = []
     for tag in found_tags:
@@ -46,23 +44,36 @@ def build_instagram_cta(roteiro: dict, titulo: str) -> str:
     custom_cta = (roteiro.get("cta_comentario") or "").strip()
     if custom_cta:
         return custom_cta
-    return f"{titulo} Você concorda ou acha que vai pesar no bolso? Comenta aqui 👇"
+    return f"O que você acha dessa virada de 2027? Responde nos comentários 👇"
 
 
-def build_tiktok_search_line(roteiro: dict) -> str:
-    """Return a search-friendly keyword line for TikTok SEO."""
+def build_instagram_dm_cta(roteiro: dict) -> str:
+    """Return a specific Direct-share trigger for Instagram Reels (Sends per Reach)."""
+    custom_dm = (roteiro.get("cta_dm") or "").strip()
+    if custom_dm:
+        return custom_dm
+    return "Envia no Direct pra quem precisa fazer essa conta antes de janeiro!"
+
+
+def build_tiktok_seo_paragraph(roteiro: dict, titulo: str) -> str:
+    """Build a natural conversational Portuguese paragraph integrating TikTok search keywords."""
     raw_kw = roteiro.get("palavras_busca_tiktok")
+    kws = []
     if isinstance(raw_kw, list):
         kws = [str(k).strip() for k in raw_kw if str(k).strip()]
-        if kws:
-            return "Busca: " + " | ".join(kws)
     elif isinstance(raw_kw, str) and raw_kw.strip():
-        return "Busca: " + raw_kw.strip()
-    return "Busca: reforma tributaria 2027 | impostos brasil | paga e nao chora"
+        kws = [k.strip() for k in raw_kw.split("|") if k.strip()]
+    if not kws:
+        kws = ["Reforma Tributária 2027", "impostos no Brasil"]
+    joined = ", ".join(kws[:3])
+    return (
+        f"Muita gente está pesquisando sobre {joined}. "
+        f"Nesse episódio rápido, o Leão Sincericida e a turma mostram na prática o impacto no seu bolso em janeiro."
+    )
 
 
 def generate_metadata_for_episode(ep_dir: str) -> str:
-    """Generate <episodio>.txt from roteiro.json inside ep_dir with per-platform blocks."""
+    """Generate <episodio>.txt from roteiro.json inside ep_dir with distinct per-platform blocks."""
     roteiro_path = os.path.join(ep_dir, "roteiro.json")
     if not os.path.exists(roteiro_path):
         raise FileNotFoundError(f"roteiro.json not found in {ep_dir}")
@@ -72,6 +83,8 @@ def generate_metadata_for_episode(ep_dir: str) -> str:
 
     episodio = roteiro["episodio"]
     titulo = roteiro["titulo"].strip()
+    if len(titulo) > 55:
+        print(f"WARNING [{episodio}]: titulo com {len(titulo)} chars (>55); pode cortar no feed mobile.")
     fonte_legal = roteiro.get("fonte_legal", "").strip()
     raw_desc = roteiro.get("descricao", "").strip()
 
@@ -79,15 +92,18 @@ def generate_metadata_for_episode(ep_dir: str) -> str:
     if not body:
         body = titulo
 
-    yt_tags_list = list(base_tags) + ["#Shorts"]
+    yt_tags_list = list(base_tags[:4]) + ["#Shorts"]
     yt_tags = " ".join(yt_tags_list)
-    ig_tt_tags = " ".join(base_tags[:5]) if base_tags else "#ReformaTributaria #Impostos #EconomiaBrasil #PagaENaoChora"
+    ig_tt_tags = " ".join(base_tags[:5]) if base_tags else "#ReformaTributaria2027 #Impostos #EconomiaBrasil #PagaENaoChora"
 
     yt_block = f"{titulo}\n\n{body}\n\n{yt_tags}".strip()
+
     ig_cta = build_instagram_cta(roteiro, titulo)
-    ig_block = f"{ig_cta}\n\n{body}\n\nSalva esse vídeo e manda pra quem precisa ver isso!\n\n{ig_tt_tags}".strip()
-    tt_search = build_tiktok_search_line(roteiro)
-    tt_block = f"{titulo}\n\n{body}\n\n{tt_search}\n\n{ig_tt_tags}".strip()
+    ig_dm = build_instagram_dm_cta(roteiro)
+    ig_block = f"{ig_cta}\n\n{ig_dm}\n\n{ig_tt_tags}".strip()
+
+    tt_seo = build_tiktok_seo_paragraph(roteiro, titulo)
+    tt_block = f"{titulo}\n\n{tt_seo}\n\nSalva esse vídeo pra conferir na virada! {ig_tt_tags}".strip()
 
     video_filename = f"{episodio}_v2_oficial.mp4"
 
@@ -100,6 +116,7 @@ def generate_metadata_for_episode(ep_dir: str) -> str:
         f"TIKTOK:\n{tt_block}\n\n"
         f"FONTE LEGAL:\n{fonte_legal}\n\n"
         f"ARQUIVO DE VÍDEO:\n{video_filename}\n"
+        f"VARIANTES POR REDE:\n{episodio}_yt.mp4 | {episodio}_ig.mp4 | {episodio}_tt.mp4\n"
     )
 
     out_path = os.path.join(ep_dir, f"{episodio}.txt")
