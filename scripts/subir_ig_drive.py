@@ -13,24 +13,36 @@ CONFIG_PATH = os.path.join(BASE_DIR, "config_automacao.json")
 FILA_PATH = os.path.join(BASE_DIR, "fila_publicacao.json")
 
 
-def upload_ig_variant(service, local_path: str, folder_id: str) -> str:
-    """Upload _ig.mp4 to folder_id if missing, or return existing Drive file ID."""
+def upload_ig_variant(service, local_path: str, folder_id: str, replace: bool = False) -> str:
+    """Upload _ig.mp4 to folder_id, optionally replacing existing file in-place."""
     fname = os.path.basename(local_path)
     q = f"name = '{fname}' and '{folder_id}' in parents and trashed = false"
     res = service.files().list(q=q, fields="files(id, name, size)", pageSize=5).execute()
     files = res.get("files", [])
-    if files and int(files[0].get("size", 0)) > 1_000_000:
-        print(f"  [SKIP] Ja existe no Drive: {fname} (ID {files[0]['id']})")
-        return files[0]["id"]
+    media = MediaFileUpload(local_path, mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
+    if files:
+        existing_id = files[0]["id"]
+        if replace:
+            updated = service.files().update(fileId=existing_id, media_body=media, fields="id, name").execute()
+            print(f"  [UPD] Substituido no Drive: {fname} (ID {updated['id']})")
+            return updated["id"]
+        if int(files[0].get("size", 0)) > 1_000_000:
+            print(f"  [SKIP] Ja existe no Drive: {fname} (ID {existing_id})")
+            return existing_id
 
     meta = {"name": fname, "parents": [folder_id]}
-    media = MediaFileUpload(local_path, mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
     uploaded = service.files().create(body=meta, media_body=media, fields="id, name").execute()
     print(f"  [UP] Enviado: {fname} -> ID {uploaded['id']}")
     return uploaded["id"]
 
 
 def main():
+    import argparse
+    parser = argparse.ArgumentParser(description="Subir variantes _ig.mp4 para pasta 04 - Instagram Reels V2 no Drive.")
+    parser.add_argument("--replace", nargs="+", default=[], help="Slugs de episodios para substituir mesmo ja existindo no Drive")
+    args = parser.parse_args()
+    replace_set = set(args.replace)
+
     with open(CONFIG_PATH, "r", encoding="utf-8") as f:
         config = json.load(f)
     raiz_id = config["google_drive"]["pasta_raiz_id"]
@@ -59,7 +71,7 @@ def main():
         if not os.path.exists(v2_path):
             continue
         print(f"Processando {slug}...")
-        file_id = upload_ig_variant(service, ig_path, folder_id)
+        file_id = upload_ig_variant(service, ig_path, folder_id, replace=(slug in replace_set))
         if ep.get("ig_drive_file_id") != file_id:
             ep["ig_drive_file_id"] = file_id
             updated += 1

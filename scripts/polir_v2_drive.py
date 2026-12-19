@@ -47,7 +47,7 @@ def upgrade_episode(ffmpeg_exe: str, slug: str) -> None:
         "-filter_complex", filter_complex,
         "-map", "[v]", "-map", "[a]",
         "-c:v", "libx264", "-profile:v", "high", "-preset", "fast", "-crf", "19",
-        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+        "-c:a", "aac", "-ar", "44100", "-b:a", "192k", "-movflags", "+faststart",
         out_v2,
     ], check=True)
 

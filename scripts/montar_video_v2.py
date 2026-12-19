@@ -454,7 +454,7 @@ def export_platform_variants(ffmpeg_exe, out_video):
         "-vf", "fps=30,scale=1080:1920:flags=lanczos,setsar=1,format=yuv420p",
         "-af", "aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,loudnorm=I=-14:TP=-1.5:LRA=11",
         "-c:v", "libx264", "-profile:v", "high", "-preset", "fast", "-crf", "19", "-g", "60", "-keyint_min", "60",
-        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+        "-c:a", "aac", "-ar", "44100", "-b:a", "192k", "-movflags", "+faststart",
         yt_path,
     ], check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 
@@ -463,10 +463,10 @@ def export_platform_variants(ffmpeg_exe, out_video):
         ffmpeg_exe, "-y", "-i", out_video,
         "-map_metadata", "-1", "-fflags", "+bitexact",
         "-vf", "setpts=PTS/1.006,crop=1060:1884:12:16,scale=1080:1920:flags=lanczos,eq=contrast=1.02:saturation=1.03,tpad=stop_mode=clone:stop_duration=0.18,fps=30,setsar=1,format=yuv420p",
-        "-af", "asetrate=44100*1.006,aresample=44100,apad=pad_dur=0.18,loudnorm=I=-14:TP=-1.5:LRA=11",
+        "-af", "aresample=44100,asetrate=44100*1.006,aresample=44100,apad=pad_dur=0.18,loudnorm=I=-14:TP=-1.5:LRA=11",
         "-shortest",
         "-c:v", "libx264", "-profile:v", "high", "-preset", "fast", "-crf", "18", "-g", "30", "-keyint_min", "30",
-        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+        "-c:a", "aac", "-ar", "44100", "-b:a", "192k", "-movflags", "+faststart",
         ig_path,
     ], check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 
@@ -475,10 +475,10 @@ def export_platform_variants(ffmpeg_exe, out_video):
         ffmpeg_exe, "-y", "-i", out_video,
         "-map_metadata", "-1", "-fflags", "+bitexact",
         "-vf", "setpts=PTS/0.993,rotate=0.00436:fillcolor=black:bilinear=1,crop=1056:1878:6:24,scale=1080:1920:flags=lanczos,eq=contrast=1.015:saturation=0.985,tpad=stop_mode=clone:stop_duration=0.32,fps=30,setsar=1,format=yuv420p",
-        "-af", "asetrate=44100*0.993,aresample=44100,apad=pad_dur=0.32,loudnorm=I=-14:TP=-1.5:LRA=11",
+        "-af", "aresample=44100,asetrate=44100*0.993,aresample=44100,apad=pad_dur=0.32,loudnorm=I=-14:TP=-1.5:LRA=11",
         "-shortest",
-        "-c:v", "libx264", "-profile:v", "high", "-preset", "fast", "-crf", "19", "-g", "45", "-keyint_min", "45",
-        "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
+        "-c:v", "libx264", "-profile:v", "high", "-preset", "fast", "-crf", "21", "-g", "45", "-keyint_min", "45",
+        "-c:a", "aac", "-ar", "44100", "-b:a", "160k", "-movflags", "+faststart",
         tt_path,
     ], check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 
