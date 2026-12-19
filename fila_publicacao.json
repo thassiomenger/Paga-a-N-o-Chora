@@ -179,13 +179,15 @@
       "metadados_txt": "episodios/ep11_ifood_restaurante_2027/ep11_ifood_restaurante_2027.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "1FfD6DZraD3Tg69ti379mB0j8MhP_W3Vk",
       "video_url": "https://drive.google.com/uc?export=download&id=1FfD6DZraD3Tg69ti379mB0j8MhP_W3Vk",
       "youtube_video_id": "cwj-iXqI1iE",
-      "ig_drive_file_id": "1VN8n_lDQtFJHMnPom367eRI_cDrGCvYA"
+      "ig_drive_file_id": "1VN8n_lDQtFJHMnPom367eRI_cDrGCvYA",
+      "instagram_media_id": "18131060821925758",
+      "instagram_permalink": "https://www.instagram.com/reel/DhJP-XBJsoY/"
     },
     {
       "episodio": "ep12_mei_reforma_2027",
@@ -286,7 +288,7 @@
       "episodio": "ep17_compras_internacionais_cbs",
       "data_publicacao": "2026-12-23",
       "horario": "19:30",
-      "status": "aprovado",
+      "status": "agendado_nativo",
       "titulo": "Shein e Shopee em 2027: Nova Taxa?!",
       "video_local": "episodios/ep17_compras_internacionais_cbs/ep17_compras_internacionais_cbs_v2_oficial.mp4",
       "metadados_txt": "episodios/ep17_compras_internacionais_cbs/ep17_compras_internacionais_cbs.txt",
@@ -298,13 +300,14 @@
       "drive_file_id": "1jGtuyqglh6oUtt_L6UpEDODiVlszXR3F",
       "video_url": "https://drive.google.com/uc?export=download&id=1jGtuyqglh6oUtt_L6UpEDODiVlszXR3F",
       "capa_local": "episodios/ep17_compras_internacionais_cbs/ep17_compras_internacionais_cbs_capa.jpg",
-      "ig_drive_file_id": "1zKJDVNaYf3SJRDIrCC-QKrPkfTOFPh5K"
+      "ig_drive_file_id": "1zKJDVNaYf3SJRDIrCC-QKrPkfTOFPh5K",
+      "youtube_video_id": "fJar2-CfPrM"
     },
     {
       "episodio": "ep18_racao_pet_reforma_2027",
       "data_publicacao": "2026-12-24",
       "horario": "19:30",
-      "status": "aprovado",
+      "status": "agendado_nativo",
       "titulo": "Ração do Boi Cai, a do Pet Paga Cheio?!",
       "video_local": "episodios/ep18_racao_pet_reforma_2027/ep18_racao_pet_reforma_2027_v2_oficial.mp4",
       "capa_local": "episodios/ep18_racao_pet_reforma_2027/ep18_racao_pet_reforma_2027_capa.jpg",
@@ -316,13 +319,14 @@
       },
       "drive_file_id": "124OXPmOkcgEnEBKiA408Xcc1-AzgSXlJ",
       "video_url": "https://drive.google.com/uc?export=download&id=124OXPmOkcgEnEBKiA408Xcc1-AzgSXlJ",
-      "ig_drive_file_id": "1jSsrmO6OThezgKWTRpP6bL54SrnANrtf"
+      "ig_drive_file_id": "1jSsrmO6OThezgKWTRpP6bL54SrnANrtf",
+      "youtube_video_id": "hCLaPQmynmg"
     },
     {
       "episodio": "ep19_higiene_limpeza_2027",
       "data_publicacao": "2026-12-25",
       "horario": "19:30",
-      "status": "aprovado",
+      "status": "agendado_nativo",
       "titulo": "Shampoo e Sabão no Imposto Cheio em 2027?!",
       "video_local": "episodios/ep19_higiene_limpeza_2027/ep19_higiene_limpeza_2027_v2_oficial.mp4",
       "capa_local": "episodios/ep19_higiene_limpeza_2027/ep19_higiene_limpeza_2027_capa.jpg",
@@ -334,13 +338,14 @@
       },
       "drive_file_id": "1-Y6_k-yrYunxxZ2pNUG8aoGifBQPkqUP",
       "video_url": "https://drive.google.com/uc?export=download&id=1-Y6_k-yrYunxxZ2pNUG8aoGifBQPkqUP",
-      "ig_drive_file_id": "1Wo9icAAYstkQL1w0FhX43oPGviQIioSj"
+      "ig_drive_file_id": "1Wo9icAAYstkQL1w0FhX43oPGviQIioSj",
+      "youtube_video_id": "o-VPyfTBvWo"
     },
     {
       "episodio": "ep20_carro_imposto_pecado_2027",
       "data_publicacao": "2026-12-26",
       "horario": "19:30",
-      "status": "aprovado",
+      "status": "agendado_nativo",
       "titulo": "Carro no Imposto do Pecado em 2027?!",
       "video_local": "episodios/ep20_carro_imposto_pecado_2027/ep20_carro_imposto_pecado_2027_v2_oficial.mp4",
       "capa_local": "episodios/ep20_carro_imposto_pecado_2027/ep20_carro_imposto_pecado_2027_capa.jpg",
@@ -352,13 +357,14 @@
       },
       "drive_file_id": "1gNq9V4HGY2niDtLJEFky3f379YSUAYXX",
       "video_url": "https://drive.google.com/uc?export=download&id=1gNq9V4HGY2niDtLJEFky3f379YSUAYXX",
-      "ig_drive_file_id": "1_JWO24E_LOaxojBY8M2qQJ8YfHWt-crt"
+      "ig_drive_file_id": "1_JWO24E_LOaxojBY8M2qQJ8YfHWt-crt",
+      "youtube_video_id": "s32xyu3yiUc"
     },
     {
       "episodio": "ep21_saude_desconto_60",
       "data_publicacao": "2026-12-27",
       "horario": "19:30",
-      "status": "aprovado",
+      "status": "agendado_nativo",
       "titulo": "Plano de Saúde -60% em 2027? Pegadinha!",
       "video_local": "episodios/ep21_saude_desconto_60/ep21_saude_desconto_60_v2_oficial.mp4",
       "metadados_txt": "episodios/ep21_saude_desconto_60/ep21_saude_desconto_60.txt",
@@ -370,13 +376,14 @@
       "drive_file_id": "1YoEe68guUeFEUYxETQH71-3EpK9GrGma",
       "video_url": "https://drive.google.com/uc?export=download&id=1YoEe68guUeFEUYxETQH71-3EpK9GrGma",
       "capa_local": "episodios/ep21_saude_desconto_60/ep21_saude_desconto_60_capa.jpg",
-      "ig_drive_file_id": "1EEZ32jsuw_CSWVBJeo8ACG-c5b1ooR0Z"
+      "ig_drive_file_id": "1EEZ32jsuw_CSWVBJeo8ACG-c5b1ooR0Z",
+      "youtube_video_id": "la12xAExnxI"
     },
     {
       "episodio": "ep22_profissionais_liberais_30",
       "data_publicacao": "2026-12-28",
       "horario": "19:30",
-      "status": "aprovado",
+      "status": "agendado_nativo",
       "titulo": "Autônomos em 2027: Desconto que Dobra?!",
       "video_local": "episodios/ep22_profissionais_liberais_30/ep22_profissionais_liberais_30_v2_oficial.mp4",
       "metadados_txt": "episodios/ep22_profissionais_liberais_30/ep22_profissionais_liberais_30.txt",
@@ -388,7 +395,8 @@
       "drive_file_id": "17f09D_KSYlOMi2TfvteqwVqkDJ4Cko_u",
       "video_url": "https://drive.google.com/uc?export=download&id=17f09D_KSYlOMi2TfvteqwVqkDJ4Cko_u",
       "capa_local": "episodios/ep22_profissionais_liberais_30/ep22_profissionais_liberais_30_capa.jpg",
-      "ig_drive_file_id": "1H9KreIuMHIJMiKq3Pz_ZDk91eA_joYrT"
+      "ig_drive_file_id": "1H9KreIuMHIJMiKq3Pz_ZDk91eA_joYrT",
+      "youtube_video_id": "1sNBsqCQmAw"
     },
     {
       "episodio": "ep23_escola_mensalidade_2027",

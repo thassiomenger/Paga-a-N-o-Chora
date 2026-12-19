@@ -95,6 +95,12 @@ def refresh_token(cfg: dict) -> None:
         print("Tokens de Pagina Facebook nao expiram ou sao renovados pelo Meta Business.")
 
 
+def _check(res, step):
+    """Raise with the Meta response body so failures are diagnosable in logs."""
+    if not res.ok:
+        raise RuntimeError(f"{step} falhou: HTTP {res.status_code} - {res.text[:2000]}")
+
+
 def publish_reel(cfg: dict, video_path: str, caption: str, thumb_offset: int = 0) -> None:
     """Upload a local Reel via Meta Resumable Upload API and publish immediately."""
     base = cfg.get("api_base", "https://graph.instagram.com").rstrip("/")
@@ -116,7 +122,7 @@ def publish_reel(cfg: dict, video_path: str, caption: str, thumb_offset: int = 0
         },
         timeout=30,
     )
-    init_res.raise_for_status()
+    _check(init_res, "1/4 init")
     init_data = init_res.json()
     container_id = init_data["id"]
     upload_uri = init_data.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{container_id}"
@@ -134,7 +140,7 @@ def publish_reel(cfg: dict, video_path: str, caption: str, thumb_offset: int = 0
             data=vf,
             timeout=300,
         )
-    up_res.raise_for_status()
+    _check(up_res, "2/4 upload")
 
     print("3/4 Aguardando Meta processar o video...")
     deadline = time.time() + 180
@@ -144,7 +150,7 @@ def publish_reel(cfg: dict, video_path: str, caption: str, thumb_offset: int = 0
             params={"fields": "status_code,status", "access_token": token},
             timeout=30,
         )
-        st_res.raise_for_status()
+        _check(st_res, "3/4 status")
         st_data = st_res.json()
         code = st_data.get("status_code", "")
         if code == "FINISHED":
@@ -161,7 +167,7 @@ def publish_reel(cfg: dict, video_path: str, caption: str, thumb_offset: int = 0
         data={"creation_id": container_id, "access_token": token},
         timeout=30,
     )
-    pub_res.raise_for_status()
+    _check(pub_res, "4/4 publish")
     media_id = pub_res.json()["id"]
 
     link_res = requests.get(
