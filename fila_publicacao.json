@@ -200,13 +200,15 @@
       "metadados_txt": "episodios/ep12_mei_reforma_2027/ep12_mei_reforma_2027.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "1XmH_IFqCAyNPHvC2ctdjCN3U1WIKBuHt",
       "video_url": "https://drive.google.com/uc?export=download&id=1XmH_IFqCAyNPHvC2ctdjCN3U1WIKBuHt",
       "youtube_video_id": "dHCdH8NjlHo",
-      "ig_drive_file_id": "17_hFSpkO43w1WcdAdsDiZ8XVRuKXTCrY"
+      "ig_drive_file_id": "17_hFSpkO43w1WcdAdsDiZ8XVRuKXTCrY",
+      "instagram_media_id": "18444001180176584",
+      "instagram_permalink": "https://www.instagram.com/reel/DhJQjRlBCBY/"
     },
     {
       "episodio": "ep13_uber_onibus_transporte_2027",
