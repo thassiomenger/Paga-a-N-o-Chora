@@ -1,0 +1,94 @@
+{
+  "episodio": "ep25_adiamento_marco_2027",
+  "titulo": "URGENTE: Reforma Adiada para Março de 2027?!",
+  "gancho_topo": "URGENTE: REFORMA ADIADA?",
+  "highlights_red": [
+    "ADIADA",
+    "MARÇO",
+    "STF",
+    "PIS",
+    "Cofins",
+    "2027"
+  ],
+  "cta_comentario": "Você acha que o STF vai aprovar o adiamento pra março ou manter 1º de janeiro? Comenta aqui 👇",
+  "cta_dm": "Envia no Direct pra quem já tava comemorando que o imposto acabou!",
+  "palavras_busca_tiktok": [
+    "reforma tributaria adiada 2027",
+    "cbs 1 de marco 2027",
+    "stf reforma tributaria 2027"
+  ],
+  "descricao": "Plantão urgente! Ministério da Fazenda, AGU e Comitê Gestor do IBS acolheram o pedido das confederações e vão propor acordo ao STF para adiar de 1º de janeiro para 1º de março de 2027 o início da CBS, IBS e Imposto Seletivo. Mas cuidado: PIS, Cofins, IPI e IOF-Seguros seguem cobrados até 28 de fevereiro e tudo ainda depende da homologação do STF!\n\n#ReformaTributaria #STF #CBS #Impostos #PagaENaoChora",
+  "fonte_legal": "EC 132/2023, LC 214/2025, ADIs 8053 e 8071 (STF) e Nota Conjunta MF/AGU/CG-IBS de 19/12/2026",
+  "prompts_cenas": [
+    "Seu Jorge and Zé do Boleto celebrating with confetti in front of a giant wall calendar flipping from January to March while Leão Sincericida in a dark-blue suit holds a red megaphone and a wooden judge gavel with a skeptical smirk.",
+    "Leão Sincericida standing in front of the neoclassical STF supreme court building holding a sealed court agreement folder with small business sector representatives (industry, retail, agriculture, transport) blurred in the background.",
+    "Zé do Boleto at a supermarket checkout counter holding paper tax bills and receipts while Leão Sincericida points at an endless conveyor belt filled with old tax stamps and invoices rolling forward.",
+    "Leão Sincericida pointing upward at a giant wooden judge gavel suspended dramatically in mid-air inside a courtroom while Seu Jorge sweats nervously looking at an invoice laptop screen.",
+    "Zé do Boleto comparing a grocery basket, an electricity bill and a receipt on his smartphone while Leão Sincericida stands next to a simple two-column timeline chalkboard comparing January and March.",
+    "Zé do Boleto, Seu Jorge and Leão Sincericida standing together holding an organized survival plan clipboard and red pen, alert and humorous comic expressions."
+  ],
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Urgent, shocked, breaking-news energy Brazilian Portuguese male voice, reacting in disbelief",
+      "carimbo": {
+        "texto": "ADIADA?!",
+        "cor": "#E63946",
+        "atraso": 1.6
+      },
+      "texto": "Urgente! O governo aceitou adiar o novo imposto de janeiro pra março?!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sharp, fast-paced, authoritative yet ironic Brazilian Portuguese male voice delivering breaking news",
+      "texto": "Calma, Zé! Fazenda, AGU e Comitê Gestor acolheram o pedido das confederações e vão propor acordo ao STF pra CBS, IBS e Imposto Seletivo começarem em primeiro de março!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Overjoyed, relieved, slightly naive older Brazilian Portuguese grocery owner voice celebrating prematurely",
+      "carimbo": {
+        "texto": "SEM IMPOSTO?!",
+        "cor": "#2E7D32",
+        "atraso": 0.25
+      },
+      "texto": "Opa! Então janeiro e fevereiro vão ser dois meses sem pagar imposto?!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Cynical, sharp, fast Brazilian Portuguese male voice bursting the bubble with dry humor",
+      "carimbo": {
+        "texto": "PIS E COFINS!",
+        "cor": "#E63946",
+        "atraso": 0.3
+      },
+      "texto": "Sonha, Seu Jorge! Janeiro e fevereiro viram teste estendido, mas PIS, Cofins, IPI e IOF-Seguros seguem cobrados normalmente até vinte e oito de fevereiro!"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Suspicious, anxious, confused Brazilian Portuguese male voice double-checking the catch",
+      "texto": "Peraí... então já tá tudo garantido pra primeiro de março?"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Punchy, biting, provocative Brazilian Portuguese male voice closing with a cliffhanger question",
+      "carimbo": {
+        "texto": "DEPENDE DO STF!",
+        "cor": "#D97706",
+        "atraso": 0.35
+      },
+      "texto": "Ainda não! Tudo depende do STF homologar o acordo. Até lá, primeiro de janeiro segue valendo. E aí: o Supremo aprova ou mantém janeiro?"
+    }
+  ]
+}

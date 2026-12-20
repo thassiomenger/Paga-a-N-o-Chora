@@ -17,6 +17,7 @@ EPISODES = [
     "esp01_mei_simples_2027",
     "sem03_top5_sustos_2027",
     "esp02_virada_1_janeiro_2027",
+    "esp03_adiamento_marco_2027",
 ]
 
 

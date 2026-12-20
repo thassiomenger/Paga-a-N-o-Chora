@@ -61,8 +61,51 @@ def parse_youtube_metadata(ep_dir: str, slug: str) -> tuple[str, str, list[str]]
     return title[:100], description, tags[:15]
 
 
-def resolve_video_path(ep_dir: str, slug: str) -> str:
-    """Prefer _yt.mp4 variant, falling back to _v2_oficial.mp4."""
+def parse_youtube_longo_metadata(ep_dir: str, slug: str) -> tuple[str, str, list[str]]:
+    """Extract long-form YouTube title, clean description (section 2), and tags."""
+    roteiro_path = os.path.join(ep_dir, "roteiro.json")
+    txt_path = os.path.join(ep_dir, "metadados_youtube_longo.txt")
+
+    roteiro = {}
+    if os.path.exists(roteiro_path):
+        with open(roteiro_path, "r", encoding="utf-8") as f:
+            roteiro = json.load(f)
+
+    title = roteiro.get("titulo", slug)
+    description = ""
+
+    if os.path.exists(txt_path):
+        with open(txt_path, "r", encoding="utf-8") as f:
+            raw = f.read()
+        m = re.search(
+            r"2\.\s*DESCRIÇÃO PRONTA PARA COLAR NO YOUTUBE STUDIO.*?\n-{5,}\n(.*?)(?:\n-{5,}\n\s*3\.|\Z)",
+            raw,
+            re.S,
+        )
+        if m:
+            description = m.group(1).strip()
+
+    tags = [
+        "Reforma Tributária 2027",
+        "CBS",
+        "IBS",
+        "STF",
+        "Impostos",
+        "Paga e Não Chora",
+        "PIS e Cofins",
+        "1º de Março 2027",
+    ]
+    return title[:100], description, tags[:15]
+
+
+def resolve_video_path(ep_dir: str, slug: str, longo: bool = False) -> str:
+    """Resolve video path for either Shorts (_yt.mp4 / _v2_oficial.mp4) or long-form (_16x9.mp4)."""
+    if longo:
+        long_mp4 = os.path.join(ep_dir, f"{slug}_16x9.mp4")
+        if os.path.exists(long_mp4):
+            return long_mp4
+        raise FileNotFoundError(f"Video longo nao encontrado em {ep_dir} ({slug}_16x9.mp4)")
+
     yt_mp4 = os.path.join(ep_dir, f"{slug}_yt.mp4")
     if os.path.exists(yt_mp4):
         return yt_mp4
@@ -76,6 +119,7 @@ def main():
     parser = argparse.ArgumentParser(description="Agendar video no YouTube via YouTube Data API v3.")
     parser.add_argument("episodio", nargs="?", help="Pasta do episodio (ex: episodios/ep20_ifood_restaurante_2027)")
     parser.add_argument("publish_at", nargs="?", help="Data/hora ISO 8601 (ex: 2026-12-17T19:30:00-03:00)")
+    parser.add_argument("--longo", action="store_true", help="Agendar video longo 16:9 (<slug>_16x9.mp4 + thumbnail_16x9.jpg)")
     parser.add_argument("--check", action="store_true", help="Apenas testa token_youtube.json e mostra o canal conectado")
     args = parser.parse_args()
 
@@ -96,8 +140,11 @@ def main():
 
     ep_dir = os.path.abspath(args.episodio)
     slug = os.path.basename(ep_dir.rstrip("/"))
-    video_path = resolve_video_path(ep_dir, slug)
-    title, description, tags = parse_youtube_metadata(ep_dir, slug)
+    video_path = resolve_video_path(ep_dir, slug, longo=args.longo)
+    if args.longo:
+        title, description, tags = parse_youtube_longo_metadata(ep_dir, slug)
+    else:
+        title, description, tags = parse_youtube_metadata(ep_dir, slug)
 
     body = {
         "snippet": {
@@ -131,6 +178,18 @@ def main():
     print(f"SUCESSO! Video ID: {vid}")
     print(f"YouTube Studio: https://studio.youtube.com/video/{vid}/edit")
     print(f"PublishAt: {response.get('status', {}).get('publishAt', args.publish_at)}")
+
+    if args.longo:
+        thumb_path = os.path.join(ep_dir, "thumbnail_16x9.jpg")
+        if os.path.exists(thumb_path):
+            try:
+                youtube.thumbnails().set(
+                    videoId=vid,
+                    media_body=MediaFileUpload(thumb_path, mimetype="image/jpeg"),
+                ).execute()
+                print(f"Thumbnail enviada com sucesso: {thumb_path}")
+            except Exception as exc:
+                print(f"AVISO: Nao foi possivel enviar thumbnail automaticamente ({exc}). Suba manualmente no Studio: {thumb_path}")
 
 
 if __name__ == "__main__":

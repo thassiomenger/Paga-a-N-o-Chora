@@ -100,6 +100,18 @@
       "status": "pausado_regravar_audio_teto_110k",
       "observacao": "PAUSADO NO STUDIO: o MP4 atual (local e Drive) ainda cita o teto antigo de R$ 81 mil em 2027, contradizendo o ep16 (R$ 110 mil pela LC 238/2026). O roteiro.json foi atualizado; regravar áudios e remontar o 16x9 antes de publicar.",
       "destino": "Somente YouTube (16:9)"
+    },
+    {
+      "episodio": "esp03_adiamento_marco_2027",
+      "tipo": "plantao_urgente",
+      "titulo": "URGENTE: Reforma Tributária Adiada para 1º de Março de 2027?! O Que Muda no Seu Bolso Agora",
+      "data_oficial": "2026-12-20",
+      "horario_oficial": "12:30",
+      "duracao": "05:25",
+      "arquivo_video": "videos_longos/esp03_adiamento_marco_2027/esp03_adiamento_marco_2027_16x9.mp4",
+      "youtube_video_id": "KD7hHJgW9xw",
+      "status": "agendado_youtube",
+      "destino": "Somente YouTube (16:9)"
     }
   ]
 }

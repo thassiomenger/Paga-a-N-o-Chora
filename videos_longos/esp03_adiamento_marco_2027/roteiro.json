@@ -1,0 +1,240 @@
+{
+  "episodio": "esp03_adiamento_marco_2027",
+  "titulo": "URGENTE: Reforma Tributária Adiada para 1º de Março de 2027?! O Que Muda no Seu Bolso Agora",
+  "formato": "16:9",
+  "resolucao": "1920x1080",
+  "voice_speed": 1.0,
+  "fonte_legal": "EC 132/2023, LC 214/2025, ADIs 8053 e 8071 (STF) e Nota Conjunta MF/AGU/CG-IBS de 19/12/2026.",
+  "disclaimer": "Conteúdo estritamente educacional (EC 132/2023, LC 214/2025 e Nota Conjunta MF/AGU/CG-IBS de 19/12/2026). Não substitui consultoria contábil ou jurídica individual.",
+  "thumbnail": {
+    "img_principal": "videos_longos/esp03_adiamento_marco_2027/cenas/cena_01.jpg",
+    "img_secundaria": "videos_longos/esp03_adiamento_marco_2027/cenas/cena_04.jpg",
+    "topo": "URGENTE • ACORDO NO STF",
+    "linha1": "ADIADA PARA",
+    "linha2": "1º DE MARÇO?!",
+    "selo_baixo": "O QUE VALE AGORA"
+  },
+  "falas": [
+    {
+      "cena": "cenas/cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "intro",
+      "titulo_capitulo": "Plantão urgente: o acordo proposto ao STF em 19/12/2026",
+      "selo_topo": "PLANTÃO URGENTE • 19/12/2026",
+      "sfx": "buzzer",
+      "style_override": "Urgent, shocked, fast-paced Brazilian Portuguese male voice, breaking news disbelief.",
+      "carimbo": {"texto": "ADIADA?!", "cor": "#E63946", "atraso": 0.35},
+      "painel": {
+        "tipo": "contador_choque",
+        "tag": "NOTA CONJUNTA MF / AGU / CG-IBS (19/12/2026)",
+        "titulo": "PROPOSTA DE NOVA DATA DE VIGÊNCIA",
+        "numero_destaque": "1º DE MARÇO",
+        "legenda_numero": "De 1º/01/2027 para 1º/03/2027 (+60 dias de teste)",
+        "itens": [
+          {"rotulo": "Quem propôs o acordo", "valor": "Fazenda, AGU e Comitê Gestor do IBS"},
+          {"rotulo": "O que entraria em 1º/03", "valor": "CBS, IBS e Imposto Seletivo"},
+          {"rotulo": "Pegadinha principal", "valor": "NÃO suspende impostos e depende do STF"}
+        ]
+      },
+      "texto": "Para tudo! Saiu agora uma notícia gigante: o governo acolheu o pedido das confederações e vai propor ao Supremo Tribunal Federal adiar o início da nova reforma tributária de primeiro de janeiro pra primeiro de março de dois mil e vinte e sete! Quer dizer que acabou o sufoco na virada do ano e a gente ganhou dois meses de folga no imposto?!"
+    },
+    {
+      "cena": "cenas/cena_01.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "intro",
+      "titulo_capitulo": "Plantão urgente: o acordo proposto ao STF em 19/12/2026",
+      "selo_topo": "PLANTÃO URGENTE • O QUE É VERDADE",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "lista_ranking",
+        "tag": "GUIA RÁPIDO DO ACORDO JUDICIAL",
+        "titulo": "OS 4 BLOCOS QUE VOCÊ PRECISA ENTENDER",
+        "itens": [
+          {"badge": "01", "titulo": "Por que o governo virou a chave no STF", "cor": "#1B3B6F"},
+          {"badge": "02", "titulo": "O que muda em janeiro e fevereiro (não é folga!)", "cor": "#E63946"},
+          {"badge": "03", "titulo": "O impacto no bolso do consumidor (Cesta e Cashback)", "cor": "#2E7D32"},
+          {"badge": "04", "titulo": "O alerta pro MEI, comércio e empresas até o martelo", "cor": "#D97706"}
+        ]
+      },
+      "texto": "Calma, Zé! Antes de estourar o champanhe e cancelar a planilha do contador, respira e presta muita atenção porque essa manchete vai gerar uma avalanche de fake news no WhatsApp. É verdade que Fazenda, AGU e Comitê Gestor do IBS anunciaram um acordo judicial pra jogar o começo da CBS, do IBS e do Imposto Seletivo pra primeiro de março. Mas existem duas pegadinhas gigantes que quase ninguém contou. Eu dividi esse plantão em quatro blocos rápidos pra você entender exatamente o que vale agora e não cair em armadilha. Bora pro bloco um!"
+    },
+    {
+      "cena": "cenas/cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "acordo_stf",
+      "titulo_capitulo": "Bloco 1: Por que CNI, CNA, CNC e CNT foram ao STF",
+      "selo_topo": "01 • A VIRADA NO SUPREMO",
+      "sfx": "thud",
+      "carimbo": {"texto": "ACORDO NO STF!", "cor": "#1B3B6F", "atraso": 0.45},
+      "painel": {
+        "tipo": "linha_tempo",
+        "tag": "BASTIDORES DAS ADIs 8053 E 8071",
+        "titulo": "COMO CHEGAMOS AO ACORDO DE 1º DE MARÇO",
+        "etapas": [
+          {"ano": "AÇÃO", "titulo": "Confederações vão ao STF (ADIs 8053 e 8071)", "desc": "CNI, CNA, CNC e CNT apontaram falta de prazo operacional e regra de 90 dias.", "cor": "#D97706"},
+          {"ano": "PLENÁRIO", "titulo": "STF rejeita liminares inicialmente", "desc": "Em sessão virtual, a Corte havia mantido o calendário original de 1º/01/2027.", "cor": "#E63946"},
+          {"ano": "19/12", "titulo": "Nota Conjunta propõe acordo judicial", "desc": "Fazenda, AGU e Comitê Gestor acolhem o pedido e sugerem 1º/03/2027.", "cor": "#1B3B6F"}
+        ]
+      },
+      "texto": "Bloco um: como essa reviravolta aconteceu? As quatro grandes confederações nacionais — indústria com a CNI, agricultura com a CNA, comércio e serviços com a CNC e transporte com a CNT — entraram no STF com ações diretas, como as ADIs oito mil e cinquenta e três e oito mil e setenta e um. O argumento era direto: falta tempo hábil pra empresas e sistemas de nota fiscal se adaptarem, além do debate sobre a anterioridade de noventa dias. No primeiro round, o STF rejeitou as liminares e manteve primeiro de janeiro. Só que neste dezenove de dezembro, Fazenda, AGU e Comitê Gestor mudaram de rota e aceitaram levar um acordo judicial ao Supremo propondo primeiro de março."
+    },
+    {
+      "cena": "cenas/cena_02.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "acordo_stf",
+      "titulo_capitulo": "Bloco 1: Por que CNI, CNA, CNC e CNT foram ao STF",
+      "selo_topo": "01 • DEPENDE DA HOMOLOGAÇÃO",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "NÃO É OFICIAL!", "cor": "#E63946", "atraso": 0.4},
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "PONTO CRÍTICO #1: VALIDADE JURÍDICA",
+        "titulo": "ENQUANTO O STF NÃO HOMOLOGA...",
+        "subtitulo": "Nota conjunta é proposta de acordo — quem bate o martelo final é o Supremo Tribunal Federal.",
+        "cards": [
+          {"titulo": "SE O STF HOMOLOGAR", "valor": "Vigência: 1º/03/2027", "cor": "#2E7D32"},
+          {"titulo": "ENQUANTO NÃO DECIDE", "valor": "Segue valendo 1º/01/2027", "cor": "#E63946"}
+        ],
+        "rodape": "Empresas e contadores precisam manter o plano de contingência pronto para a virada do ano."
+      },
+      "texto": "Espera aí, Leão! Deixa eu ver se eu entendi direito pro meu mercadinho. O anúncio do governo hoje já cancelou automaticamente o prazo de primeiro de janeiro? Eu posso desligar o teste da nota fiscal agora e só pensar nisso depois do Carnaval?! Não, né? Por que você tá rindo com essa cara de quem vai estragar o meu domingo? Fala logo a verdade: o martelo já bateu ou ainda pode dar reviravolta até o dia trinta e um de dezembro lá no Supremo?"
+    },
+    {
+      "cena": "cenas/cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "jan_fev",
+      "titulo_capitulo": "Bloco 2: Janeiro e fevereiro NÃO são 2 meses sem imposto",
+      "selo_topo": "02 • A PEGADINHA DE JAN/FEV",
+      "sfx": "thud",
+      "carimbo": {"texto": "SEM FOLGA!", "cor": "#E63946", "atraso": 0.45},
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "O QUE RODA EM JANEIRO E FEVEREIRO (SE HOMOLOGADO)",
+        "titulo": "FAKE NEWS vs. PROPOSTA REAL DO GOVERNO",
+        "colunas": ["Boato no WhatsApp", "Proposta Real ao STF"],
+        "linhas": [
+          ["'2 meses sem pagar imposto'", "FALSO: acordo não suspende exigibilidade"],
+          ["'PIS e Cofins acabam em 1º/01'", "Seguem cobrados até 28/02/2027"],
+          ["'IPI e IOF-Seguros pausam'", "Continuam valendo normalmente"],
+          ["'CBS, IBS e Pecado somam agora'", "Período de testes estendido até 28/02"]
+        ]
+      },
+      "texto": "Acertou na mosca, Seu Jorge — e já engato o bloco dois! Primeiro: a mudança só vale de verdade quando o STF homologar o acordo; até lá, primeiro de janeiro segue formalmente de pé. Segundo — e essa é a maior pegadinha pra quem achou que ganhou férias fiscais: o acordo NÃO suspende a cobrança de tributos! Se o Supremo aprovar, janeiro e fevereiro viram apenas uma extensão do período de testes. Isso significa que PIS, Cofins, IPI e IOF-Seguros continuam ativos e sendo cobrados normalmente até vinte e oito de fevereiro de dois mil e vinte e sete!"
+    },
+    {
+      "cena": "cenas/cena_03.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "jan_fev",
+      "titulo_capitulo": "Bloco 2: Janeiro e fevereiro NÃO são 2 meses sem imposto",
+      "selo_topo": "02 • NA NOTA FISCAL DE TESTE",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "cupom_fiscal",
+        "tag": "COMPARATIVO DO PERÍODO EXTRA",
+        "titulo": "COMO FICA A TRANSIÇÃO NO CUPOM",
+        "antes_titulo": "JAN e FEV/2027 (Teste)",
+        "antes_linhas": [
+          "PIS/Cofins: COBRANÇA NORMAL",
+          "IPI e IOF-Seguros: ATIVOS",
+          "CBS/IBS: fase de ajuste e testes"
+        ],
+        "depois_titulo": "A PARTIR DE 1º/03/2027",
+        "depois_linhas": [
+          "Fim de PIS/Cofins (regra nova)",
+          "CBS + IBS em cobrança plena",
+          "Imposto Seletivo em vigor"
+        ]
+      },
+      "texto": "Ah, entendi o tamanho da pegadinha! Se eu não prestasse atenção ia cair direitinho no papo de grupo da família! Então não tem alívio de sessenta dias no boleto — o que o acordo cria é uma ponte de dois meses onde os impostos antigos continuam mordendo igualzinho até vinte e oito de fevereiro, só dando mais fôlego pro sistema das empresas não travar no dia dois de janeiro quando a CBS, o IBS e o Imposto Seletivo assumirem o lugar!"
+    },
+    {
+      "cena": "cenas/cena_05.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "consumidor",
+      "titulo_capitulo": "Bloco 3: Impacto no bolso do consumidor (Cesta, Cashback e Shein)",
+      "selo_topo": "03 • NO BOLSO DO CONSUMIDOR",
+      "sfx": "chime",
+      "carimbo": {"texto": "SEGURA A EXPECTATIVA!", "cor": "#D97706", "atraso": 0.4},
+      "painel": {
+        "tipo": "colunas_mercado",
+        "tag": "SE O STF HOMOLOGAR 1º DE MARÇO",
+        "titulo": "O QUE ANDA JUNTO COM A NOVA DATA",
+        "colunas": [
+          {"titulo": "ADIARIA PRA MARÇO", "cor": "#1B3B6F", "itens": ["Cobrança plena da CBS", "Estreia do Imposto Seletivo", "Mudança cheia nas notas", "Fim de PIS/Cofins"]},
+          {"titulo": "ALÍVIO TAMBÉM ESPERA", "cor": "#2E7D32", "itens": ["Zerar CBS na Cesta Básica", "Troca plena pro novo modelo", "Cashback ligado à CBS", "Remédios na nova regra"]},
+          {"titulo": "SIGA PREPARADO", "cor": "#D97706", "itens": ["CadÚnico atualizado", "CPF na conta de luz/água", "CPF na nota fiscal", "De olho em Shein/Shopee"]}
+        ]
+      },
+      "texto": "Exatamente, Zé! E olha o bloco três, que é o que quase ninguém explicou pro consumidor comum: quando a cobrança efetiva da CBS escorrega dois meses pra frente, não é só a parte dura — como o Imposto Seletivo — que muda de data. A troca inteira acompanha o calendário que o Supremo bater o martelo! Ou seja, em janeiro e fevereiro as regras de hoje continuam rodando na prática no caixa do mercado, nas contas de luz e água e no comércio. Mas atenção: o Cashback do CadÚnico e a Cesta Básica com CBS zerada vão exigir o seu cadastro em dia do mesmo jeito — então não deixe de atualizar o CadÚnico nem de checar o CPF nas contas."
+    },
+    {
+      "cena": "cenas/cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "empresas_mei",
+      "titulo_capitulo": "Bloco 4: MEI, comércio e empresas — não desligue os sistemas!",
+      "selo_topo": "04 • ALERTA PRO CNPJ E MEI",
+      "sfx": "buzzer",
+      "carimbo": {"texto": "MANTENHA PRONTO!", "cor": "#E63946", "atraso": 0.45},
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "RECOMENDAÇÃO PRÁTICA PARA EMPRESAS E COMÉRCIO",
+        "titulo": "O QUE FAZER ENQUANTO O STF NÃO DECIDE",
+        "itens": [
+          {"icone": "1", "titulo": "Mantenha o cronograma de 1º/01 pronto", "desc": "Até a homologação oficial do STF, o calendário legal original continua válido.", "cor": "#E63946"},
+          {"icone": "2", "titulo": "Aproveite os 60 dias extras pra testar ERP", "desc": "Se homologado, use jan/fev para validar NCM, CST e destaque na nota fiscal.", "cor": "#1B3B6F"},
+          {"icone": "3", "titulo": "Fisco com foco orientativo em 2027", "desc": "O acordo reforça prioridade em orientação e regularização de inconsistências.", "cor": "#2E7D32"}
+        ]
+      },
+      "texto": "E no bloco quatro vai o recado direto pra quem é MEI, dono de mercadinho, prestador de serviço ou contador: NÃO pause a adaptação do seu sistema agora! Primeiro porque o Supremo ainda precisa homologar o acordo — e enquanto o martelo não cai, primeiro de janeiro é a lei vigente. Segundo porque, se o adiamento for aprovado, esses sessenta dias extras não são férias: são a sua melhor janela de segurança pra testar o ERP, revisar o cadastro dos produtos e acertar emissão de nota com calma, ainda mais sabendo que o próprio Fisco reforçou que dois mil e vinte e sete terá foco em orientação e correção de inconsistências."
+    },
+    {
+      "cena": "cenas/cena_06.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "empresas_mei",
+      "titulo_capitulo": "Bloco 4: MEI, comércio e empresas — não desligue os sistemas!",
+      "selo_topo": "04 • PLANO DE EMERGÊNCIA DO CAIXA",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "3 PASSOS IMEDIATOS PARA O PEQUENO NEGÓCIO",
+        "titulo": "DORMIR TRANQUILO EM JANEIRO OU MARÇO",
+        "itens": [
+          {"icone": "1", "titulo": "Separar conta e Pix PF do CNPJ", "desc": "Evita misturar gasto pessoal com o faturamento do negócio e o teto do MEI.", "cor": "#E63946"},
+          {"icone": "2", "titulo": "Deixar os dois cenários simulados", "desc": "Preços com PIS/Cofins (até fev) e com CBS/IBS (a partir da vigência final).", "cor": "#D97706"},
+          {"icone": "3", "titulo": "Acompanhar o despacho do STF", "desc": "A homologação pode sair rápido — fique ligado pra não perder o prazo.", "cor": "#1B3B6F"}
+        ]
+      },
+      "texto": "É, Leão, você cortou o confete mas salvou o meu caixa! Se eu tivesse parado tudo hoje e o STF decidisse diferente, dia dois de janeiro ia virar um caos na minha fila do mercadinho. O jeito mais esperto então é deixar a conta pessoal separada da conta do CNPJ, simular os dois cenários com o contador — janeiro e março — e ficar de olho na decisão do Supremo!"
+    },
+    {
+      "cena": "cenas/cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "checklist",
+      "titulo_capitulo": "Resumo final: o que fazer agora e como acompanhar o STF",
+      "selo_topo": "RESUMO • PRÓXIMOS PASSOS",
+      "sfx": "chime",
+      "painel": {
+        "tipo": "cta_final",
+        "tag": "INSCREVA-SE PARA A ATUALIZAÇÃO ASSIM QUE O STF DECIDIR",
+        "titulo": "SEU PLANO PRA 2027",
+        "subtitulo": "Janeiro segue oficial até o STF homologar • Jan/Fev mantêm PIS/Cofins/IPI • Não baixe a guarda",
+        "itens": [
+          "1. Comenta aqui: você acha que o STF aprova 1º de março ou mantém janeiro?",
+          "2. Ative o sininho e mande esse vídeo pra quem já tava comemorando o fim do imposto!"
+        ],
+        "aviso_endscreen": "PRÓXIMO VÍDEO ->"
+      },
+      "texto": "Resumo na veia pra você não esquecer: primeiro, o governo acolheu as confederações e propôs primeiro de março ao STF; segundo, janeiro e fevereiro continuam com PIS, Cofins, IPI e IOF-Seguros normalmente; terceiro, tudo depende do STF homologar — até lá, primeiro de janeiro segue valendo. Já se inscreve no canal e ativa o sininho porque assim que o Supremo bater o martelo eu solto o plantão na hora. Comenta aqui embaixo: você acha que o STF aprova março ou mantém janeiro? E já clica no próximo vídeo da tela!"
+    }
+  ]
+}

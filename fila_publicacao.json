@@ -439,6 +439,23 @@
       "video_url": "https://drive.google.com/uc?export=download&id=1f4W2i7M9HSXxKNUztUERSu5Kw_IwFKPQ",
       "ig_drive_file_id": "1GJPovSYC0HDaEnByjpJS8xMaMQ8UQnxp",
       "youtube_video_id": "OuYrrDhNqHY"
+    },
+    {
+      "episodio": "ep25_adiamento_marco_2027",
+      "data_publicacao": "2026-12-20",
+      "horario": "12:30",
+      "status": "agendado_nativo",
+      "titulo": "URGENTE: Reforma Adiada para Março de 2027?!",
+      "video_local": "episodios/ep25_adiamento_marco_2027/ep25_adiamento_marco_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep25_adiamento_marco_2027/ep25_adiamento_marco_2027_capa.jpg",
+      "metadados_txt": "episodios/ep25_adiamento_marco_2027/ep25_adiamento_marco_2027.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "youtube_video_id": "FlH2Qsqqkm8",
+      "ig_drive_file_id": "1WoJX7Yz9PRXsPOF3figWjRlydCERKCDJ"
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "total_duration": "5:25",
+  "total_seconds": 325.24,
+  "capitulos": [
+    {
+      "capitulo": "intro",
+      "timestamp": "0:00",
+      "seconds": 0.0,
+      "titulo": "Plantão urgente: o acordo proposto ao STF em 19/12/2026"
+    },
+    {
+      "capitulo": "acordo_stf",
+      "timestamp": "0:53",
+      "seconds": 53.06,
+      "titulo": "Bloco 1: Por que CNI, CNA, CNC e CNT foram ao STF"
+    },
+    {
+      "capitulo": "jan_fev",
+      "timestamp": "2:04",
+      "seconds": 124.31,
+      "titulo": "Bloco 2: Janeiro e fevereiro NÃO são 2 meses sem imposto"
+    },
+    {
+      "capitulo": "consumidor",
+      "timestamp": "3:09",
+      "seconds": 188.64,
+      "titulo": "Bloco 3: Impacto no bolso do consumidor (Cesta, Cashback e Shein)"
+    },
+    {
+      "capitulo": "empresas_mei",
+      "timestamp": "3:49",
+      "seconds": 229.13,
+      "titulo": "Bloco 4: MEI, comércio e empresas — não desligue os sistemas!"
+    },
+    {
+      "capitulo": "checklist",
+      "timestamp": "4:52",
+      "seconds": 291.82,
+      "titulo": "Resumo final: o que fazer agora e como acompanhar o STF"
+    }
+  ]
+}
