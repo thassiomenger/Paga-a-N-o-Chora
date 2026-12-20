@@ -3,6 +3,8 @@ import datetime
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 import time
 
@@ -101,46 +103,130 @@ def _check(res, step):
         raise RuntimeError(f"{step} falhou: HTTP {res.status_code} - {res.text[:2000]}")
 
 
+def _find_ffmpeg() -> str | None:
+    """Locate ffmpeg via PATH or imageio_ffmpeg if installed."""
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        return None
+
+
+def _compact_for_instagram(src_path: str, dst_path: str, ffmpeg_exe: str) -> None:
+    """Re-encode video to a lighter H.264/AAC 48kHz faststart MP4 to avoid rupload timeouts."""
+    cmd = [
+        ffmpeg_exe, "-y", "-i", src_path,
+        "-c:v", "libx264", "-profile:v", "high", "-preset", "fast",
+        "-crf", "23", "-maxrate", "4500k", "-bufsize", "9000k",
+        "-pix_fmt", "yuv420p", "-r", "30",
+        "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k",
+        "-shortest", "-movflags", "+faststart",
+        dst_path,
+    ]
+    subprocess.run(cmd, check=True)
+
+
 def publish_reel(cfg: dict, video_path: str, caption: str, thumb_offset: int = 0) -> None:
     """Upload a local Reel via Meta Resumable Upload API and publish immediately."""
     base = cfg.get("api_base", "https://graph.instagram.com").rstrip("/")
     ver = cfg.get("api_version", "v22.0")
     ig_id = cfg["ig_user_id"]
     token = cfg["access_token"]
-    file_size = os.path.getsize(video_path)
 
-    print("1/4 Inicializando upload resumable no Instagram...")
-    init_res = requests.post(
-        f"{base}/{ver}/{ig_id}/media",
-        data={
-            "media_type": "REELS",
-            "upload_type": "resumable",
-            "caption": caption,
-            "share_to_feed": "true",
-            "thumb_offset": str(thumb_offset),
-            "access_token": token,
-        },
-        timeout=30,
-    )
-    _check(init_res, "1/4 init")
-    init_data = init_res.json()
-    container_id = init_data["id"]
-    upload_uri = init_data.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{container_id}"
+    max_attempts = 4
+    backoffs = [8, 15, 25]
+    upload_path = video_path
+    compact_path = None
+    container_id = None
+    last_err = None
 
-    print(f"2/4 Enviando arquivo local ({file_size / (1024 * 1024):.1f} MB)...")
-    with open(video_path, "rb") as vf:
-        up_res = requests.post(
-            upload_uri,
-            headers={
-                "Authorization": f"OAuth {token}",
-                "offset": "0",
-                "file_size": str(file_size),
-                "Content-Type": "video/mp4",
-            },
-            data=vf,
-            timeout=300,
-        )
-    _check(up_res, "2/4 upload")
+    try:
+        for attempt in range(1, max_attempts + 1):
+            if attempt >= 2 and compact_path is None:
+                cur_size = os.path.getsize(upload_path)
+                if cur_size > 20 * 1024 * 1024:
+                    ffmpeg_exe = _find_ffmpeg()
+                    if ffmpeg_exe:
+                        candidate = f"/tmp/ig_compact_{os.getpid()}.mp4"
+                        print(
+                            f"Compactando video ({cur_size / (1024 * 1024):.1f} MB) com ffmpeg "
+                            "para reduzir risco de timeout no rupload..."
+                        )
+                        _compact_for_instagram(video_path, candidate, ffmpeg_exe)
+                        compact_path = candidate
+                        upload_path = compact_path
+                        new_size = os.path.getsize(upload_path)
+                        print(f"Video compactado: {new_size / (1024 * 1024):.1f} MB ({upload_path})")
+                    else:
+                        print("ffmpeg nao encontrado; mantendo arquivo original nas proximas tentativas.")
+
+            file_size = os.path.getsize(upload_path)
+            print(f"1/4 [tentativa {attempt}/{max_attempts}] Inicializando upload resumable no Instagram...")
+            try:
+                init_res = requests.post(
+                    f"{base}/{ver}/{ig_id}/media",
+                    data={
+                        "media_type": "REELS",
+                        "upload_type": "resumable",
+                        "caption": caption,
+                        "share_to_feed": "true",
+                        "thumb_offset": str(thumb_offset),
+                        "access_token": token,
+                    },
+                    timeout=30,
+                )
+                _check(init_res, f"1/4 init (tentativa {attempt}/{max_attempts})")
+                init_data = init_res.json()
+                container_id = init_data["id"]
+                upload_uri = init_data.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{container_id}"
+
+                print(f"2/4 [tentativa {attempt}/{max_attempts}] Enviando arquivo local ({file_size / (1024 * 1024):.1f} MB)...")
+                with open(upload_path, "rb") as vf:
+                    video_bytes = vf.read()
+                up_res = requests.post(
+                    upload_uri,
+                    headers={
+                        "Authorization": f"OAuth {token}",
+                        "offset": "0",
+                        "file_size": str(file_size),
+                        "Content-Length": str(file_size),
+                        "Content-Type": "application/octet-stream",
+                    },
+                    data=video_bytes,
+                    timeout=300,
+                )
+                if up_res.ok:
+                    break
+
+                body = up_res.text[:2000]
+                last_err = RuntimeError(
+                    f"2/4 upload (tentativa {attempt}/{max_attempts}) falhou: HTTP {up_res.status_code} - {body}"
+                )
+                retryable = (
+                    (up_res.status_code == 400 and "ProcessingFailedError" in body)
+                    or up_res.status_code >= 500
+                )
+                if not retryable or attempt == max_attempts:
+                    raise last_err
+                print(f"Aviso: {last_err}")
+            except requests.RequestException as exc:
+                last_err = exc
+                if attempt == max_attempts:
+                    raise
+                print(f"Aviso: erro de rede na tentativa {attempt}/{max_attempts}: {exc}")
+
+            wait_s = backoffs[min(attempt - 1, len(backoffs) - 1)]
+            print(f"Aguardando {wait_s}s antes de tentar novamente...")
+            time.sleep(wait_s)
+    finally:
+        if compact_path and os.path.exists(compact_path):
+            os.remove(compact_path)
+
+    if not container_id:
+        raise last_err or RuntimeError("Nao foi possivel inicializar container no Instagram.")
 
     print("3/4 Aguardando Meta processar o video...")
     deadline = time.time() + 180
