@@ -451,11 +451,13 @@
       "metadados_txt": "episodios/ep25_adiamento_marco_2027/ep25_adiamento_marco_2027.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "youtube_video_id": "FlH2Qsqqkm8",
-      "ig_drive_file_id": "1WoJX7Yz9PRXsPOF3figWjRlydCERKCDJ"
+      "ig_drive_file_id": "1WoJX7Yz9PRXsPOF3figWjRlydCERKCDJ",
+      "instagram_media_id": "18665247355026631",
+      "instagram_permalink": "https://www.instagram.com/reel/DhLTAfOqS-k/"
     }
   ]
 }
