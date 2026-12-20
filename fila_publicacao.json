@@ -242,13 +242,15 @@
       "metadados_txt": "episodios/ep14_casa_propria_imovel_2027/ep14_casa_propria_imovel_2027.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "19azH8FenXDqSf4XuYb5nn-E1FZ1dfqJR",
       "video_url": "https://drive.google.com/uc?export=download&id=19azH8FenXDqSf4XuYb5nn-E1FZ1dfqJR",
       "youtube_video_id": "-ukWTS_gkj4",
-      "ig_drive_file_id": "14JHZmKm9jYnsnpv1mzqs_EbmCkJPUYvT"
+      "ig_drive_file_id": "14JHZmKm9jYnsnpv1mzqs_EbmCkJPUYvT",
+      "instagram_media_id": "18226429129358115",
+      "instagram_permalink": "https://www.instagram.com/reel/DhMC5i6sjGf/"
     },
     {
       "episodio": "ep15_internet_celular_streaming_2027",
