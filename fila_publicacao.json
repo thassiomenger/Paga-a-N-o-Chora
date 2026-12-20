@@ -221,13 +221,15 @@
       "metadados_txt": "episodios/ep13_uber_onibus_transporte_2027/ep13_uber_onibus_transporte_2027.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "1zN0crPP9yW5fLwQdrHwJcKckUrPZakCL",
       "video_url": "https://drive.google.com/uc?export=download&id=1zN0crPP9yW5fLwQdrHwJcKckUrPZakCL",
       "youtube_video_id": "ljEBI3vIhsI",
-      "ig_drive_file_id": "17KPNkdnj429y1WqF3bgfRE43pm9MBMR0"
+      "ig_drive_file_id": "17KPNkdnj429y1WqF3bgfRE43pm9MBMR0",
+      "instagram_media_id": "17943176346410382",
+      "instagram_permalink": "https://www.instagram.com/reel/DhJp8a6Aqsv/"
     },
     {
       "episodio": "ep14_casa_propria_imovel_2027",
