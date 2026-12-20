@@ -120,7 +120,7 @@ def _compact_for_instagram(src_path: str, dst_path: str, ffmpeg_exe: str) -> Non
     cmd = [
         ffmpeg_exe, "-y", "-i", src_path,
         "-c:v", "libx264", "-profile:v", "high", "-preset", "fast",
-        "-crf", "23", "-maxrate", "4500k", "-bufsize", "9000k",
+        "-crf", "23", "-maxrate", "3500k", "-bufsize", "7000k",
         "-pix_fmt", "yuv420p", "-r", "30",
         "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k",
         "-shortest", "-movflags", "+faststart",
@@ -145,7 +145,7 @@ def publish_reel(cfg: dict, video_path: str, caption: str, thumb_offset: int = 0
 
     try:
         for attempt in range(1, max_attempts + 1):
-            if attempt >= 2 and compact_path is None:
+            if compact_path is None:
                 cur_size = os.path.getsize(upload_path)
                 if cur_size > 20 * 1024 * 1024:
                     ffmpeg_exe = _find_ffmpeg()

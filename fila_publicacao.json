@@ -406,7 +406,7 @@
       "episodio": "ep23_escola_mensalidade_2027",
       "data_publicacao": "2026-12-29",
       "horario": "19:30",
-      "status": "aprovado",
+      "status": "agendado_nativo",
       "titulo": "Mensalidade Escolar +Cara em 2027?!",
       "video_local": "episodios/ep23_escola_mensalidade_2027/ep23_escola_mensalidade_2027_v2_oficial.mp4",
       "metadados_txt": "episodios/ep23_escola_mensalidade_2027/ep23_escola_mensalidade_2027.txt",
@@ -418,13 +418,14 @@
       "drive_file_id": "10Tt5Ajh8ZqA0oADIHc14ZwyKN1xdwsZv",
       "video_url": "https://drive.google.com/uc?export=download&id=10Tt5Ajh8ZqA0oADIHc14ZwyKN1xdwsZv",
       "capa_local": "episodios/ep23_escola_mensalidade_2027/ep23_escola_mensalidade_2027_capa.jpg",
-      "ig_drive_file_id": "1KDBIHPGPzBZk3joBZCIorTyEx-NO9ZQq"
+      "ig_drive_file_id": "1KDBIHPGPzBZk3joBZCIorTyEx-NO9ZQq",
+      "youtube_video_id": "Qrw26oliI-E"
     },
     {
       "episodio": "ep24_gasolina_combustivel_2027",
       "data_publicacao": "2026-12-30",
       "horario": "19:30",
-      "status": "em_revisao",
+      "status": "agendado_nativo",
       "titulo": "Gasolina +Cara em 2027? A Verdade na Bomba!",
       "video_local": "episodios/ep24_gasolina_combustivel_2027/ep24_gasolina_combustivel_2027_v2_oficial.mp4",
       "capa_local": "episodios/ep24_gasolina_combustivel_2027/ep24_gasolina_combustivel_2027_capa.jpg",
@@ -436,7 +437,8 @@
       },
       "drive_file_id": "1f4W2i7M9HSXxKNUztUERSu5Kw_IwFKPQ",
       "video_url": "https://drive.google.com/uc?export=download&id=1f4W2i7M9HSXxKNUztUERSu5Kw_IwFKPQ",
-      "ig_drive_file_id": "1GJPovSYC0HDaEnByjpJS8xMaMQ8UQnxp"
+      "ig_drive_file_id": "1GJPovSYC0HDaEnByjpJS8xMaMQ8UQnxp",
+      "youtube_video_id": "OuYrrDhNqHY"
     }
   ]
 }
