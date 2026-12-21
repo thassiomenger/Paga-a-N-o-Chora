@@ -1,0 +1,101 @@
+{
+  "episodio": "ep26_toffoli_homologa_marco_2027",
+  "titulo": "URGENTE: STF Adiou a Reforma para Março de 2027!",
+  "gancho_topo": "TOFFOLI DEFERIU: MARÇO 2027!",
+  "highlights_red": [
+    "TOFFOLI",
+    "STF",
+    "MARÇO",
+    "2027",
+    "PIS",
+    "Cofins",
+    "PLENÁRIO",
+    "18H"
+  ],
+  "cta_comentario": "O Plenário do STF vai confirmar março de 2027 amanhã? Comenta SIM ou NÃO 👇",
+  "cta_dm": "Envia no Direct agora pra quem precisa atualizar o caixa antes da virada!",
+  "palavras_busca_tiktok": [
+    "toffoli reforma tributaria 2027",
+    "stf adiou reforma marco 2027",
+    "cbs ibs 1 de marco 2027"
+  ],
+  "descricao": "Plantão oficial! Hoje, 21 de dezembro de 2026, o ministro Dias Toffoli homologou o acordo nas ADIs 8053 e 8071 e adiou para 1º de março de 2027 — data única e improrrogável — o início da CBS, IBS e Imposto Seletivo. Até 28 de fevereiro, PIS, Cofins, IPI e IOF-Seguros seguem cobrados normalmente. A decisão já vale de imediato e vai a referendo do Plenário em sessão virtual extraordinária de 21/12 às 18h até 22/12 às 18h!\n\n#ReformaTributaria #STF #DiasToffoli #CBS #PagaENaoChora",
+  "fonte_legal": "EC 132/2023, LC 214/2025, Decisão de Homologação do Min. Dias Toffoli nas ADIs 8053 e 8071 (STF, 21/12/2026)",
+  "prompts_cenas": [
+    "Zé do Boleto bursting into frame with wide shocked eyes holding a glowing smartphone showing a breaking news alert while a giant wooden judge gavel slams down in dramatic comic action lines beside a wall calendar flipping to March.",
+    "Leão Sincericida standing authoritatively in front of the neoclassical STF supreme court building holding an officially stamped legal agreement folder sealed with a wax emblem while a bold green checkmark glows behind him.",
+    "Seu Jorge smiling with huge relief behind his grocery store counter, raising both hands in celebration next to shelves of groceries and a cash register.",
+    "Leão Sincericida smirking dryly while pointing at a towering stack of classic paper tax bills and invoices sliding across Seu Jorge's checkout counter as Seu Jorge drops his jaw in shock.",
+    "Zé do Boleto scratching his head suspiciously with a magnifying glass looking toward the silhouette of the eleven chairs of the Supreme Court plenary hall in the background.",
+    "Leão Sincericida leaning forward with a sharp ironic grin next to a dramatic glowing courtroom clock and virtual voting tablet while Zé do Boleto and Seu Jorge watch nervously behind him."
+  ],
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Urgent, shocked, breaking-news energy Brazilian Portuguese male voice, reacting in excitement and disbelief",
+      "carimbo": {
+        "texto": "AGORA É OFICIAL!",
+        "cor": "#E63946",
+        "atraso": 1.6
+      },
+      "texto": "Urgente! Toffoli bateu o martelo e adiou a reforma pra março!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sharp, fast-paced, authoritative yet ironic Brazilian Portuguese male voice delivering breaking legal news",
+      "carimbo": {
+        "texto": "IMPRORROGÁVEL!",
+        "cor": "#1B3B6F",
+        "atraso": 0.3
+      },
+      "texto": "Agora sim, Zé! O ministro homologou o acordo entre governo e empresas: CBS, IBS e Imposto Seletivo só começam em primeiro de março, data única e improrrogável!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Overjoyed, relieved, slightly naive older Brazilian Portuguese grocery owner voice celebrating prematurely",
+      "carimbo": {
+        "texto": "RESPIRO?!",
+        "cor": "#2E7D32",
+        "atraso": 0.25
+      },
+      "texto": "Ufa! Então em janeiro e fevereiro eu fico livre de imposto no mercadinho?"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Cynical, sharp, fast Brazilian Portuguese male voice bursting the bubble with dry humor",
+      "carimbo": {
+        "texto": "PIS E COFINS!",
+        "cor": "#E63946",
+        "atraso": 0.3
+      },
+      "texto": "Calma, Seu Jorge! Até vinte e oito de fevereiro seguem valendo PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS normais. O boleto não tirou férias!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Suspicious, anxious, inquisitive Brazilian Portuguese male voice double-checking the legal status",
+      "texto": "E já tá valendo mesmo ou ainda falta algum voto no Supremo?"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Punchy, biting, provocative Brazilian Portuguese male voice closing with an urgent cliffhanger question",
+      "carimbo": {
+        "texto": "PLENÁRIO 18H!",
+        "cor": "#D97706",
+        "atraso": 0.35
+      },
+      "texto": "Já tem efeito imediato, mas vai a referendo do Plenário em sessão virtual hoje às dezoito horas até amanhã! E aí: o STF confirma ou derruba?"
+    }
+  ]
+}

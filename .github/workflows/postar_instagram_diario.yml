@@ -2,8 +2,9 @@ name: Publicar Instagram Diário — Paga e Não Chora
 
 on:
   schedule:
-    # 19:30 America/Sao_Paulo (UTC-3) = 22:30 UTC
-    - cron: "30 22 * * *"
+    # Dispara 45 min antes (18:45 BRT = 21:45 UTC) para absorver atraso da fila do GitHub Actions;
+    # o script aguarda ate 19:29 BRT apos baixar o video para publicar as 19:30 em ponto.
+    - cron: "45 21 * * *"
   workflow_dispatch:
     inputs:
       episodio:
@@ -43,6 +44,9 @@ jobs:
           GDRIVE_TOKEN_JSON: ${{ secrets.GDRIVE_TOKEN_JSON }}
         run: |
           ARGS=""
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            ARGS="$ARGS --wait-until 19:29"
+          fi
           if [ -n "${{ github.event.inputs.episodio }}" ]; then
             ARGS="$ARGS --episodio ${{ github.event.inputs.episodio }}"
           fi
