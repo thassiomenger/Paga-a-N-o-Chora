@@ -283,14 +283,16 @@
       "metadados_txt": "episodios/ep16_remedios_imposto_zero/ep16_remedios_imposto_zero.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "1QdWnvGe-JoptpMYTeIDVytbNv7ShP4B6",
       "video_url": "https://drive.google.com/uc?export=download&id=1QdWnvGe-JoptpMYTeIDVytbNv7ShP4B6",
       "capa_local": "episodios/ep16_remedios_imposto_zero/ep16_remedios_imposto_zero_capa.jpg",
       "youtube_video_id": "XBaZs9G-PyI",
-      "ig_drive_file_id": "1L1coLRzJaeMKAp81OCSx1xpkFyGaGNeb"
+      "ig_drive_file_id": "1L1coLRzJaeMKAp81OCSx1xpkFyGaGNeb",
+      "instagram_media_id": "18139065574877558",
+      "instagram_permalink": "https://www.instagram.com/reel/DhRIpQiCzrK/"
     },
     {
       "episodio": "ep17_compras_internacionais_cbs",
