@@ -304,14 +304,16 @@
       "metadados_txt": "episodios/ep17_compras_internacionais_cbs/ep17_compras_internacionais_cbs.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "1jGtuyqglh6oUtt_L6UpEDODiVlszXR3F",
       "video_url": "https://drive.google.com/uc?export=download&id=1jGtuyqglh6oUtt_L6UpEDODiVlszXR3F",
       "capa_local": "episodios/ep17_compras_internacionais_cbs/ep17_compras_internacionais_cbs_capa.jpg",
       "ig_drive_file_id": "1zKJDVNaYf3SJRDIrCC-QKrPkfTOFPh5K",
-      "youtube_video_id": "fJar2-CfPrM"
+      "youtube_video_id": "fJar2-CfPrM",
+      "instagram_media_id": "17960394738282229",
+      "instagram_permalink": "https://www.instagram.com/reel/DhTthi6htK2/"
     },
     {
       "episodio": "ep18_racao_pet_reforma_2027",
