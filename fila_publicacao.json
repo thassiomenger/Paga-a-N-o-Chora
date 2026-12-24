@@ -326,13 +326,15 @@
       "metadados_txt": "episodios/ep18_racao_pet_reforma_2027/ep18_racao_pet_reforma_2027.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "124OXPmOkcgEnEBKiA408Xcc1-AzgSXlJ",
       "video_url": "https://drive.google.com/uc?export=download&id=124OXPmOkcgEnEBKiA408Xcc1-AzgSXlJ",
       "ig_drive_file_id": "1jSsrmO6OThezgKWTRpP6bL54SrnANrtf",
-      "youtube_video_id": "hCLaPQmynmg"
+      "youtube_video_id": "hCLaPQmynmg",
+      "instagram_media_id": "18115821281624942",
+      "instagram_permalink": "https://www.instagram.com/reel/DhWR0_POyZD/"
     },
     {
       "episodio": "ep19_higiene_limpeza_2027",
