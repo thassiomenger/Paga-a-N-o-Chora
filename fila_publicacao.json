@@ -347,13 +347,15 @@
       "metadados_txt": "episodios/ep19_higiene_limpeza_2027/ep19_higiene_limpeza_2027.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "1-Y6_k-yrYunxxZ2pNUG8aoGifBQPkqUP",
       "video_url": "https://drive.google.com/uc?export=download&id=1-Y6_k-yrYunxxZ2pNUG8aoGifBQPkqUP",
       "ig_drive_file_id": "1Wo9icAAYstkQL1w0FhX43oPGviQIioSj",
-      "youtube_video_id": "o-VPyfTBvWo"
+      "youtube_video_id": "o-VPyfTBvWo",
+      "instagram_media_id": "17908306998655177",
+      "instagram_permalink": "https://www.instagram.com/reel/DhY3A8sTvwT/"
     },
     {
       "episodio": "ep20_carro_imposto_pecado_2027",
