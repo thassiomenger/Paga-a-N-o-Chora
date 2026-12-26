@@ -368,13 +368,15 @@
       "metadados_txt": "episodios/ep20_carro_imposto_pecado_2027/ep20_carro_imposto_pecado_2027.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "1gNq9V4HGY2niDtLJEFky3f379YSUAYXX",
       "video_url": "https://drive.google.com/uc?export=download&id=1gNq9V4HGY2niDtLJEFky3f379YSUAYXX",
       "ig_drive_file_id": "1_JWO24E_LOaxojBY8M2qQJ8YfHWt-crt",
-      "youtube_video_id": "s32xyu3yiUc"
+      "youtube_video_id": "s32xyu3yiUc",
+      "instagram_media_id": "17918171166596498",
+      "instagram_permalink": "https://www.instagram.com/reel/Dhbcp83ppTz/"
     },
     {
       "episodio": "ep21_saude_desconto_60",
