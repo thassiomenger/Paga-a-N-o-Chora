@@ -387,14 +387,16 @@
       "metadados_txt": "episodios/ep21_saude_desconto_60/ep21_saude_desconto_60.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "1YoEe68guUeFEUYxETQH71-3EpK9GrGma",
       "video_url": "https://drive.google.com/uc?export=download&id=1YoEe68guUeFEUYxETQH71-3EpK9GrGma",
       "capa_local": "episodios/ep21_saude_desconto_60/ep21_saude_desconto_60_capa.jpg",
       "ig_drive_file_id": "1EEZ32jsuw_CSWVBJeo8ACG-c5b1ooR0Z",
-      "youtube_video_id": "la12xAExnxI"
+      "youtube_video_id": "la12xAExnxI",
+      "instagram_media_id": "18161985553538986",
+      "instagram_permalink": "https://www.instagram.com/reel/DheAoq2MYxN/"
     },
     {
       "episodio": "ep22_profissionais_liberais_30",
