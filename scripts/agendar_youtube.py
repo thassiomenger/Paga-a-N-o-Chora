@@ -85,16 +85,25 @@ def parse_youtube_longo_metadata(ep_dir: str, slug: str) -> tuple[str, str, list
         if m:
             description = m.group(1).strip()
 
-    tags = [
-        "Reforma Tributária 2027",
-        "CBS",
-        "IBS",
-        "STF",
-        "Impostos",
-        "Paga e Não Chora",
-        "PIS e Cofins",
-        "1º de Março 2027",
-    ]
+    raw_tags = (
+        list(roteiro.get("tags", []))
+        + [h.lstrip("#") for h in re.findall(r"#\w+", description)]
+        + [
+            "Reforma Tributária 2027",
+            "Impostos",
+            "CBS",
+            "IBS",
+            "1º de Março 2027",
+            "Paga e Não Chora",
+        ]
+    )
+    tags = []
+    seen = set()
+    for t in raw_tags:
+        clean_t = str(t).strip()
+        if clean_t and clean_t.lower() not in seen:
+            seen.add(clean_t.lower())
+            tags.append(clean_t)
     return title[:100], description, tags[:15]
 
 

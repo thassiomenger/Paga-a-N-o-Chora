@@ -18,11 +18,11 @@
 
 ## Parte 1 — O que muda JÁ em 2027 (em português claro)
 
-[ILUSTRAÇÃO: Leão Sincericida apontando para um calendário marcando "JANEIRO DE 2027" enquanto Zé do Boleto segura a carteira.]
+[ILUSTRAÇÃO: Leão Sincericida apontando para um calendário marcando "1º DE MARÇO DE 2027" enquanto Zé do Boleto segura a carteira aliviado por 60 dias.]
 
 **Zé do Boleto:** "Leão, me explica uma coisa: todo mundo fala de 2026, 2027, 2033... Afinal, quando a mordida começa de verdade no meu bolso?"
 
-**Leão Sincericida:** "2026 foi só o ano de teste na nota fiscal. **Em 2027 o jogo começa valendo.** É o primeiro ano de cobrança real da Reforma Tributária em nível federal."
+**Leão Sincericida:** "2026 foi o ano de teste na nota fiscal. Em **21/12/2026**, o STF homologou o acordo (ADIs 8.053 e 8.071) dando **60 dias extras de fôlego**: em janeiro e fevereiro de 2027 continuam valendo PIS, Cofins e IPI normais — e em **1º de março de 2027** a cobrança efetiva da **CBS**, do novo **IBS** e do **Imposto Seletivo** começa valendo de verdade!"
 
 ### O que sai e o que entra em 2027 (resumo de 1 minuto)
 
@@ -69,7 +69,14 @@ Pouca gente explica isso direito, então grava:
 
 **Seu Jorge:** "Leão, eu sou MEI / Simples Nacional. Sempre ouvi dizer que o Simples não muda nada. É verdade mesmo?"
 
-**Leão Sincericida:** "É meia-verdade — e meia-verdade no Brasil custa caro. O boleto do MEI continua simples de pagar, mas **quem compra de você pode mudar o jeito de te olhar.**"
+**Leão Sincericida:** "É meia-verdade — e meia-verdade no Brasil custa caro. Primeiro veio boa notícia no **Prospera MEI (LC 238/2026)**, mas quem vende para empresas precisa ficar esperto!"
+
+### Novidades do Prospera MEI (LC 238/2026 — em vigor em 1º de janeiro de 2027)
+- **Novo teto de faturamento anual:** sobe de R$ 81 mil para **R$ 110.000 em 2027** (e **R$ 140.000 em 2028**). Para quem abre no meio do ano, o limite é proporcional (R$ 9.166,67 por mês de atividade).
+- **Mais fôlego na equipe:** o MEI passa a poder contratar **até 2 empregados** (respeitando salário mínimo ou piso da categoria).
+- **Perdão de dívidas (remissão):** débitos federais do DAS-MEI (principal, multas e juros) constituídos até **13/10/2026** ganham anistia integral — desde que você mantenha o pagamento regular das guias DAS pelos 6 meses seguintes à vigência da lei.
+
+*(Use a **Aba 3 — Termômetro do MEI** da planilha deste Kit, já configurada com o teto de **R$ 110.000**, para acompanhar mês a mês sem estourar no susto!)*
 
 ### O segredo explicado sem enrolação: Simples "por dentro" vs. "por fora"
 

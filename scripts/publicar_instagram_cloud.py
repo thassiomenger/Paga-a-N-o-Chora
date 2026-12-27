@@ -68,12 +68,16 @@ def download_drive_file(file_id: str, dest_path: str) -> None:
 
 
 def select_episode(fila: dict, target_slug: str | None, target_date: str, force: bool = False) -> dict | None:
-    """Pick episode by explicit slug or first pending match for data_publicacao == target_date."""
+    """Pick episode by explicit slug or first pending non-paused match for data_publicacao == target_date."""
     for ep in fila.get("episodios", []):
         if target_slug:
             if ep["episodio"] == target_slug:
                 return ep
         elif ep.get("data_publicacao") == target_date:
+            status = str(ep.get("status", ""))
+            if not force and status.startswith("pausado"):
+                print(f"Pulando {ep['episodio']}: status={status}")
+                continue
             if force or ep.get("publicado_em", {}).get("instagram") is not True:
                 return ep
     return None
@@ -128,6 +132,7 @@ def publish_reel_via_drive_url(cfg: dict, drive_file_id: str, caption: str) -> t
                 "video_url": video_url,
                 "caption": caption,
                 "share_to_feed": "true",
+                "thumb_offset": "0",
                 "access_token": token,
             },
             timeout=60,
@@ -211,6 +216,10 @@ def main():
 
     ep_dir = os.path.join(BASE_DIR, "episodios", slug)
     caption = parse_instagram_caption(ep_dir, slug)
+    if "O que você acha dessa virada de 2027?" in caption and not args.force:
+        raise ValueError(
+            f"{slug}: legenda generica de fallback detectada — adicione cta_comentario antes de publicar!"
+        )
     local_ig = os.path.join(ep_dir, f"{slug}_ig.mp4")
     ig_drive_id = ep.get("ig_drive_file_id") or ep.get("drive_file_id")
 

@@ -11,6 +11,7 @@ Os 3 arquivos `.csv` desta pasta já estão com as **fórmulas prontas**. Quando
    - Escolha `aba1_raio_x_bolso_ze.csv`.
    - Em *Local de importação*, escolha **Substituir página atual**.
    - Em *Tipo de separador*, deixe **Detectar automaticamente** e marque **Converter texto em números, datas e fórmulas**.
+   - **Atenção ao idioma (locale `pt-BR`):** os CSVs usam decimais/fórmulas em padrão internacional (`3.5%`, `0.95`, `=IF(...)`, `=SUM(...)`). Após importar, confira se nenhuma célula exibiu `#ERROR!` ou `#NOME?` — se acontecer, troque temporariamente **Arquivo → Configurações → Localidade** para *Estados Unidos*, confirme as fórmulas e só então volte para *Brasil* (ou substitua `3.5%` por `3,5%`).
    - Renomeie a aba embaixo para `1. Raio-X do Bolso (Zé)`.
 4. **Importar a Aba 2:**
    - Vá em **Arquivo → Importar → Fazer upload** e escolha `aba2_calculadora_preco_seu_jorge.csv`.

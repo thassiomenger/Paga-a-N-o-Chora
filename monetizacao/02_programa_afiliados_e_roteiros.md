@@ -66,14 +66,13 @@ Substitua os textos entre colchetes nos arquivos que já criamos na Etapa 1 e na
 
 ---
 
-## 3. Como Encaixar nos Vídeos Sem Cara de Propaganda ("Regra dos Últimos 8 Segundos")
+## 3. Como Encaixar nos Vídeos Sem Cara de Propaganda (Regra 70/30 Real)
 
-O maior erro de canal pequeno é tentar fazer vídeo de 60 segundos parecendo comercial de TV. Isso mata a retenção.
+O maior erro de canal pequeno é tentar fazer pitch comercial em todo vídeo. Isso derruba retenção e espanta seguidores novos.
 
-**A regra é simples:**
-- **Primeiros 55 a 65 segundos:** 100% piada, história e explicação real (como seus vídeos normais).
-- **Últimos 6 a 8 segundos:** um comentário rápido e mal-humorado de um dos personagens jogando o curioso para o comentário fixado ou para a bio.
-- **Frequência:** em **70% dos vídeos**, mande para o **Kit de R\$ 29,90** (que já tem os afiliados lá dentro). Nos outros **30%**, quando o tema do vídeo falar direto de maquininha, conta separada ou nota fiscal, use um gancho específico abaixo.
+**A regra é simples (alinhada à Fase 1 de 35–46s):**
+- **70% dos vídeos — 100% ORGÂNICOS (zero propaganda no áudio):** apenas piada, choque no bolso e pergunta/envio no Direct. Os links do **Kit 2027** e dos afiliados ficam **somente** na bio do Instagram, Destaques, descrição e 1º comentário fixado do YouTube.
+- **30% dos vídeos (pautas diretas de MEI, Pix, maquininha ou comércio) — menção curta de 4 a 5 segundos:** encaixar um gancho natural dentro do próprio teto de **35–46 segundos** (sem esticar o vídeo para 61–73s!) jogando o curioso para a bio ou comentário fixado.
 
 ### 5 Ganchos Finais Prontos para Colar nos Roteiros
 

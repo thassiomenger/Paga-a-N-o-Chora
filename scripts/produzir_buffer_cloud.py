@@ -19,7 +19,7 @@ FILA_PATH = os.path.join(BASE_DIR, "fila_publicacao.json")
 CONFIG_PATH = os.path.join(BASE_DIR, "config_automacao.json")
 REF_IMAGE_PATH = os.path.join(BASE_DIR, "identidade-visual", "personagens_oficiais.jpg")
 
-ACTIVE_BUFFER_STATUSES = {"na_fila_buffer", "aprovado"}
+ACTIVE_BUFFER_STATUSES = {"na_fila_buffer", "aprovado", "agendado_nativo"}
 
 
 def load_api_key() -> str:
@@ -93,14 +93,18 @@ def generate_script_and_prompts(client: genai.Client, fila: dict, next_ep_num: i
         f"Episódios já produzidos (NÃO repita nenhum destes temas):\n{chr(10).join(covered)}\n\n"
         "TAREFA:\n"
         "1. Use o Google Search para escolher UM tema inédito, muito relevante para o bolso do brasileiro comum "
-        "na Reforma Tributária do Brasil (EC 132/2023, LC 214/2025, LC 238/2026 Prospera MEI teto R$ 110 mil em 2027, RSF 61/2026 e normas vigentes em 2026/2027).\n"
-        "2. Cheque os fatos legais reais antes de escrever.\n"
+        "na Reforma Tributária do Brasil (EC 132/2023, LC 214/2025, LC 227/2026, decisão do STF de 21/12/2026 nas ADIs 8.053 e 8.071 "
+        "adiando CBS, IBS e Imposto Seletivo para 1º de março de 2027 — em janeiro e fevereiro seguem PIS/Cofins/IPI normais —, "
+        "e LC 238/2026 Prospera MEI em vigor em 1º/01/2027: teto R$ 110 mil em 2027, R$ 140 mil em 2028, até 2 empregados e perdão de débitos DAS-MEI).\n"
+        "2. Cheque os fatos legais reais antes de escrever (NUNCA afirme que CBS ou Imposto Seletivo começam em janeiro de 2027).\n"
         "3. Crie o roteiro completo com duração falada entre 35 e 46 segundos (~95 a 120 palavras no total, 6 falas curtas e ágeis cobrindo cena_01.jpg a cena_06.jpg).\n"
-        "4. REGRA OBRIGATÓRIA DE GANCHO APELATIVO: A fala 1 (cena_01.jpg) deve ter NO MÁXIMO 12 palavras (<= 3,5s) e prender quem está rolando o feed "
-        "logo no início com choque direto no bolso (R$ ou %), usando 'style_override' expressivo/indignado "
-        "e 'carimbo' com 'atraso' entre 0.25 e 0.35 (a montagem ajusta Cena 1 para não tapar o gancho_topo).\n"
-        "5. Use pelo menos 2 dos 3 personagens oficiais (máximo 1 a 2 falas seguidas do mesmo personagem), título curto com <= 52 caracteres, "
-        "e feche com pergunta curta binária + 'cta_dm' específico para envio por Direct no Instagram:\n"
+        "4. REGRA OBRIGATÓRIA DE GANCHO APELATIVO E FRAME 1 NO MUDO: A fala 1 (cena_01.jpg) deve ter NO MÁXIMO 10 palavras (<= 3,2s) "
+        "e prender quem está rolando o feed logo no início com choque direto no bolso (R$ ou %). "
+        "A Cena 1 precisa fazer sentido instantâneo mesmo SEM SOM (ex.: objeto/contraste visual absurdo no centro da tela). "
+        "Use 'style_override' expressivo/indignado e 'carimbo' com 'atraso' entre 0.25 e 0.35 (a montagem ajusta Cena 1 para não tapar o gancho_topo).\n"
+        "5. ALTERNÂNCIA DE PERSONAGEM DE ABERTURA: use pelo menos 2 dos 3 personagens oficiais (máximo 1 a 2 falas seguidas do mesmo personagem), "
+        "alternando quem abre o episódio (abra ~1/3 dos episódios com 'LEÃO SINCERICIDA' dando veredito seco, e não sempre com 'ZÉ DO BOLETO'). "
+        "Título curto com <= 52 caracteres, e feche com pergunta curta binária + 'cta_dm' específico para envio por Direct no Instagram:\n"
         "   - 'LEÃO SINCERICIDA' (cor_selo '#1B3B6F')\n"
         "   - 'ZÉ DO BOLETO' (cor_selo '#2E7D32')\n"
         "   - 'SEU JORGE' (cor_selo '#D97706')\n"
@@ -114,7 +118,7 @@ def generate_script_and_prompts(client: genai.Client, fila: dict, next_ep_num: i
         '  "gancho_topo": "FRASE CURTA DE 2 A 4 PALAVRAS!",\n'
         '  "highlights_red": ["palavra1", "palavra2", "palavra3", "palavra4", "palavra5"],\n'
         '  "cta_comentario": "Pergunta curta e binária para a 1ª linha do Instagram Reels? Comenta aqui 👇",\n'
-        '  "cta_dm": "Envia no Direct pra quem precisa ver isso antes de janeiro!",\n'
+        '  "cta_dm": "Envia no Direct pra quem precisa ver isso antes de 1º de março!",\n'
         '  "palavras_busca_tiktok": ["reforma tributaria 2027", "termo especifico do tema", "impostos 2027"],\n'
         '  "descricao": "Descrição curta de 2 frases.\\n\\n#ReformaTributaria #Impostos #PagaENaoChora",\n'
         '  "fonte_legal": "EC 132/2023 e LC 214/2025 (...)",\n'
@@ -204,7 +208,7 @@ def generate_scenes(client: genai.Client, prompts_cenas: list[str], cenas_dir: s
 
 
 SECTION_RE = re.compile(
-    r"^(TÍTULO|DESCRIÇÃO|HASHTAGS \(YouTube Shorts\)|YOUTUBE SHORTS|INSTAGRAM REELS|TIKTOK|FONTE LEGAL|ARQUIVO DE VÍDEO):\s*$",
+    r"^(TÍTULO|DESCRIÇÃO|HASHTAGS \(YouTube Shorts\)|YOUTUBE SHORTS|INSTAGRAM REELS|TIKTOK|FONTE LEGAL|ARQUIVO DE VÍDEO|VARIANTES POR REDE):\s*$",
     re.MULTILINE,
 )
 
@@ -418,11 +422,14 @@ def main() -> None:
 
         txt_path = os.path.join(ep_dir, f"{slug}.txt")
         mp4_path = os.path.join(ep_dir, f"{slug}_v2_oficial.mp4")
+        ig_mp4_path = os.path.join(ep_dir, f"{slug}_ig.mp4")
         capa_path = os.path.join(ep_dir, f"{slug}_capa.jpg")
         if not os.path.isfile(mp4_path) or not os.path.isfile(txt_path):
             raise RuntimeError(f"Expected outputs missing: {mp4_path} / {txt_path}")
 
         upload_files = [(txt_path, "text/plain"), (mp4_path, "video/mp4")]
+        if os.path.isfile(ig_mp4_path):
+            upload_files.append((ig_mp4_path, "video/mp4"))
         if os.path.isfile(capa_path):
             upload_files.append((capa_path, "image/jpeg"))
         uploaded_ids = upload_to_drive(upload_files, em_revisao_id)
@@ -442,6 +449,9 @@ def main() -> None:
         if mp4_id:
             entry["drive_file_id"] = mp4_id
             entry["video_url"] = f"https://drive.google.com/uc?export=download&id={mp4_id}"
+        ig_mp4_id = uploaded_ids.get(os.path.basename(ig_mp4_path))
+        if ig_mp4_id:
+            entry["ig_drive_file_id"] = ig_mp4_id
         fila["episodios"].append(entry)
         with open(FILA_PATH, "w", encoding="utf-8") as f:
             json.dump(fila, f, ensure_ascii=False, indent=2)

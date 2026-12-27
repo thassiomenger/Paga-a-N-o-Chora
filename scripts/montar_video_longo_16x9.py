@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 W, H = 1920, 1080
 FPS = 24
 PAUSE_BETWEEN_LINES = 0.08
-VOICE_SPEED = 1.18
+VOICE_SPEED = 1.05
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -31,6 +31,7 @@ YELLOW_ACCENT = (250, 204, 21)
 def get_font(size, bold=True):
     if bold:
         candidates = [
+            os.path.join(REPO_ROOT, "identidade-visual", "fontes", "CanalBold.ttf"),
             "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
             "/Library/Fonts/Arial Unicode.ttf",
             "/System/Library/Fonts/Supplemental/Impact.ttf",
@@ -490,8 +491,8 @@ def gerar_thumbnail_16x9(ep_dir, roteiro):
     draw.rounded_rectangle([(680, 56), (1220, 126)], radius=14, fill=INK)
     draw.text((712, 70), topo_txt, font=f_badge, fill=YELLOW_ACCENT)
 
-    # Main shocking number with thick black stroke (auto-fit width)
-    max_txt_w = tw - 666 - 32
+    # Main shocking number with thick black stroke (auto-fit width, shifted right to clear diagonal)
+    max_txt_w = tw - 690 - 32
     def fit_impact(txt, start_size=124):
         sz = start_size
         while sz >= 64:
@@ -502,16 +503,16 @@ def gerar_thumbnail_16x9(ep_dir, roteiro):
             sz -= 6
         return get_impact_font(64)
 
-    draw.text((666, 178), linha1, font=fit_impact(linha1, 124), fill=RED, stroke_width=8, stroke_fill=INK)
-    draw.text((666, 318), linha2, font=fit_impact(linha2, 124), fill=(255, 255, 255), stroke_width=8, stroke_fill=INK)
+    draw.text((690, 178), linha1, font=fit_impact(linha1, 124), fill=RED, stroke_width=8, stroke_fill=INK)
+    draw.text((690, 318), linha2, font=fit_impact(linha2, 124), fill=(255, 255, 255), stroke_width=8, stroke_fill=INK)
 
-    # Bottom stamp (auto-fit width inside 666..1226)
-    draw.rounded_rectangle([(666, 504), (1226, 636)], radius=18, fill=RED, outline=INK, width=7)
+    # Bottom stamp (auto-fit width inside 690..1240)
+    draw.rounded_rectangle([(690, 504), (1240, 636)], radius=18, fill=RED, outline=INK, width=7)
     f_selo = fit_impact(selo_baixo, 66)
     sb_box = draw.textbbox((0, 0), selo_baixo, font=f_selo)
     sw = sb_box[2] - sb_box[0]
     sh = sb_box[3] - sb_box[1]
-    draw.text((666 + (560 - sw) // 2, 504 + (132 - sh) // 2 - 4), selo_baixo, font=f_selo, fill=(255, 255, 255))
+    draw.text((690 + (550 - sw) // 2, 504 + (132 - sh) // 2 - 4), selo_baixo, font=f_selo, fill=(255, 255, 255))
 
     out_thumb = os.path.join(ep_dir, "thumbnail_16x9.jpg")
     thumb.save(out_thumb, quality=94)
@@ -587,6 +588,8 @@ def main():
 
     total_dur = t_cursor
     print(f"Total video duration: {format_mmss(total_dur)} ({total_dur:.2f}s) across {len(segments)} segments.")
+    if total_dur < 495:
+        print("AVISO: duracao abaixo de 8:15 (495s) — sem mid-roll no YouTube!")
 
     # Save real chapter timestamps
     ts_path = os.path.join(ep_dir, "timestamps_reais.json")
@@ -609,7 +612,7 @@ def main():
     for i, seg in enumerate(segments):
         inputs += ["-i", seg["audio_path"]]
         filter_parts.append(
-            f"[{i}:a]atempo={voice_speed},apad=pad_dur={PAUSE_BETWEEN_LINES},atrim=0:{seg['seg_dur']:.4f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo[a{i}]"
+            f"[{i}:a]atempo={voice_speed},apad=pad_dur={PAUSE_BETWEEN_LINES},atrim=0:{seg['seg_dur']:.4f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[a{i}]"
         )
         concat_inputs.append(f"[a{i}]")
 
@@ -619,9 +622,9 @@ def main():
     if os.path.exists(bgm_longo):
         bgm_idx = len(segments) + 1
         inputs += ["-stream_loop", "-1", "-i", bgm_longo]
-        mix_expr = f"[voices][{sfx_idx}:a][{bgm_idx}:a]amix=inputs=3:duration=first:weights=1.0 0.50 0.06[outa]"
+        mix_expr = f"[voices][{sfx_idx}:a][{bgm_idx}:a]amix=inputs=3:duration=first:weights=1.0 0.50 0.06,loudnorm=I=-14:TP=-1.5:LRA=11[outa]"
     else:
-        mix_expr = f"[voices][{sfx_idx}:a]amix=inputs=2:duration=first:weights=1.0 0.50[outa]"
+        mix_expr = f"[voices][{sfx_idx}:a]amix=inputs=2:duration=first:weights=1.0 0.50,loudnorm=I=-14:TP=-1.5:LRA=11[outa]"
 
     filter_str = (
         ";".join(filter_parts)
@@ -630,7 +633,7 @@ def main():
     )
 
     subprocess.run(
-        [ffmpeg_exe, "-y"] + inputs + ["-filter_complex", filter_str, "-map", "[outa]", "-ar", "44100", "-ac", "2", audio_mix_path],
+        [ffmpeg_exe, "-y"] + inputs + ["-filter_complex", filter_str, "-map", "[outa]", "-ar", "48000", "-ac", "2", audio_mix_path],
         check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
     )
     print(f"Audio mixed: {audio_mix_path}")
@@ -677,7 +680,17 @@ def main():
 
     # Build static canvas per segment (background + header + right panel + footer + left shadow)
     disclaimer_txt = roteiro.get("disclaimer", "Conteúdo educativo (EC 132/2023 e LC 214/2025).")
-    cap_pills = [("intro", "INÍCIO"), ("top5", "#5"), ("top4", "#4"), ("top3", "#3"), ("top2", "#2"), ("top1", "#1")]
+    raw_pills = roteiro.get("cap_pills")
+    if raw_pills:
+        cap_pills = [(p["capitulo"], p["label"]) for p in raw_pills][:6]
+    else:
+        chap_keys = [c["capitulo"] for c in chapter_timestamps]
+        if any(k in chap_keys for k in ("top5", "top4", "top3", "top2", "top1")):
+            cap_pills = [("intro", "INÍCIO"), ("top5", "#5"), ("top4", "#4"), ("top3", "#3"), ("top2", "#2"), ("top1", "#1")]
+        else:
+            cap_pills = []
+            for idx_c, ck in enumerate(chap_keys[:6]):
+                cap_pills.append((ck, "INÍCIO" if idx_c == 0 else f"C{idx_c}"))
 
     ff_cmd = [
         ffmpeg_exe, "-y",

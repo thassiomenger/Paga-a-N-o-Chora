@@ -44,7 +44,11 @@ def build_instagram_cta(roteiro: dict, titulo: str) -> str:
     custom_cta = (roteiro.get("cta_comentario") or "").strip()
     if custom_cta:
         return custom_cta
-    return f"O que você acha dessa virada de 2027? Responde nos comentários 👇"
+    print(
+        f"WARNING [{roteiro.get('episodio', titulo)}]: cta_comentario vazio — "
+        "usando fallback baseado no titulo."
+    )
+    return f"{titulo} Qual a sua opinião sobre essa conta? Comenta aqui 👇"
 
 
 def build_instagram_dm_cta(roteiro: dict) -> str:
@@ -52,11 +56,11 @@ def build_instagram_dm_cta(roteiro: dict) -> str:
     custom_dm = (roteiro.get("cta_dm") or "").strip()
     if custom_dm:
         return custom_dm
-    return "Envia no Direct pra quem precisa fazer essa conta antes de janeiro!"
+    return "Envia no Direct pra quem precisa fazer essa conta antes de 1º de março!"
 
 
-def build_tiktok_seo_paragraph(roteiro: dict, titulo: str) -> str:
-    """Build a natural conversational Portuguese paragraph integrating TikTok search keywords."""
+def build_tiktok_seo_paragraph(roteiro: dict, titulo: str, body: str = "") -> str:
+    """Build a natural conversational Portuguese paragraph integrating body context and TikTok search keywords."""
     raw_kw = roteiro.get("palavras_busca_tiktok")
     kws = []
     if isinstance(raw_kw, list):
@@ -65,11 +69,17 @@ def build_tiktok_seo_paragraph(roteiro: dict, titulo: str) -> str:
         kws = [k.strip() for k in raw_kw.split("|") if k.strip()]
     if not kws:
         kws = ["Reforma Tributária 2027", "impostos no Brasil"]
-    joined = ", ".join(kws[:3])
-    return (
-        f"Muita gente está pesquisando sobre {joined}. "
-        f"Nesse episódio rápido, o Leão Sincericida e a turma mostram na prática o impacto no seu bolso em janeiro."
-    )
+
+    clean_body = " ".join((body or "").split()).strip()
+    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean_body) if s.strip()]
+    snippet = " ".join(sentences[:2]) if sentences else titulo
+
+    kw_text = ", ".join(kws[:3])
+    if "março" not in snippet.lower() and "marco" not in snippet.lower():
+        date_note = "Com a virada adiada pelo STF para 1º de março de 2027, vale entender o impacto real no seu bolso."
+    else:
+        date_note = "Entenda na prática o impacto real no seu bolso."
+    return f"{snippet} {date_note} (Busca: {kw_text})"
 
 
 def generate_metadata_for_episode(ep_dir: str) -> str:
@@ -85,6 +95,8 @@ def generate_metadata_for_episode(ep_dir: str) -> str:
     titulo = roteiro["titulo"].strip()
     if len(titulo) > 55:
         print(f"WARNING [{episodio}]: titulo com {len(titulo)} chars (>55); pode cortar no feed mobile.")
+    if not (roteiro.get("gancho_topo") or "").strip():
+        print(f"WARNING [{episodio}]: gancho_topo vazio — adicione manchete curta de 2 a 4 palavras para capa e topo.")
     fonte_legal = roteiro.get("fonte_legal", "").strip()
     raw_desc = roteiro.get("descricao", "").strip()
 
@@ -102,8 +114,8 @@ def generate_metadata_for_episode(ep_dir: str) -> str:
     ig_dm = build_instagram_dm_cta(roteiro)
     ig_block = f"{ig_cta}\n\n{ig_dm}\n\n{ig_tt_tags}".strip()
 
-    tt_seo = build_tiktok_seo_paragraph(roteiro, titulo)
-    tt_block = f"{titulo}\n\n{tt_seo}\n\nSalva esse vídeo pra conferir na virada! {ig_tt_tags}".strip()
+    tt_seo = build_tiktok_seo_paragraph(roteiro, titulo, body)
+    tt_block = f"{titulo}\n\n{tt_seo}\n\nSalva esse vídeo pra conferir antes de 1º de março! {ig_tt_tags}".strip()
 
     video_filename = f"{episodio}_v2_oficial.mp4"
 

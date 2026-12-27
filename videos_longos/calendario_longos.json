@@ -4,7 +4,7 @@
   "fuso_horario": "America/Sao_Paulo",
   "google_drive_longos_url": "https://drive.google.com/drive/folders/1azfKmERDRQEP3HGCS-989l4Gy1KYaQ_K",
   "padrao_semanal": {
-    "formato_hibrido": "2 vídeos longos 16:9 por semana (4–6 min) + 2 Shorts/dia (12h00 e 18h30 YouTube / 12h00 e 20h00 IG e TikTok a partir de 18/12)",
+    "formato_hibrido": "Vídeos longos 16:9 com >= 8:15 (mid-roll + 8.000h YPP pós-01/02/2027) + 1 Short/dia às 19h30 (YouTube, Instagram Reels e TikTok)",
     "buffer_minimo_quarta": "Manter sempre 2 semanas de vídeos especiais de quarta-feira prontos em backup (sem validade semanal)",
     "quarta_feira": {
       "horario_padrao": "19:00",
@@ -35,6 +35,7 @@
       "data_oficial": "2026-12-16",
       "horario_oficial": "19:00",
       "duracao": "06:01",
+      "youtube_video_id": "WJSVvNii6QA",
       "arquivo_video": "videos_longos/sem01_top5_sustos_2027/sem01_top5_sustos_2027_16x9.mp4",
       "status": "publicado",
       "destino": "Somente YouTube (16:9)"
@@ -46,17 +47,19 @@
       "shorts_cobertos": [
         "ep09_heranca_itcmd",
         "ep10_split_payment_pix_cartao",
-        "ep11_remedios_imposto_zero",
-        "ep12_compras_internacionais_cbs",
-        "ep13_saude_desconto_60",
-        "ep14_profissionais_liberais_30",
-        "ep15_escola_mensalidade_2027"
+        "ep16_remedios_imposto_zero",
+        "ep17_compras_internacionais_cbs",
+        "ep21_saude_desconto_60",
+        "ep22_profissionais_liberais_30",
+        "ep23_escola_mensalidade_2027"
       ],
       "data_oficial": "2026-12-19",
       "horario_oficial": "20:00",
       "duracao": "04:40",
+      "youtube_video_id": "9YH3Rl0Wsww",
       "arquivo_video": "videos_longos/sem02_top5_sustos_2027/sem02_top5_sustos_2027_16x9.mp4",
-      "status": "pronto_para_agendar_youtube_studio",
+      "status": "publicado",
+      "observacao": "Publicado em 19/12; título e descrição duplicados corrigidos ao vivo no Studio em 26/12.",
       "destino": "Somente YouTube (16:9)"
     },
     {
@@ -66,9 +69,10 @@
       "data_oficial": "2026-12-23",
       "horario_oficial": "19:00",
       "duracao": "04:05",
+      "youtube_video_id": "seym2Rg4Tug",
       "arquivo_video": "videos_longos/esp01_mei_simples_2027/esp01_mei_simples_2027_16x9.mp4",
-      "status": "pausado_regravar_audio_teto_110k",
-      "observacao": "PAUSADO NO STUDIO: o MP4 atual (local e Drive) ainda cita o teto antigo de R$ 81 mil em 2027, contradizendo o ep16 (R$ 110 mil pela LC 238/2026). O roteiro.json foi atualizado; regravar áudios e remontar o 16x9 antes de publicar.",
+      "status": "pausado_regravar_marco_8min",
+      "observacao": "PAUSADO NO STUDIO: regravar em >= 8:15 (mid-roll) atualizando para 1º de março de 2027 (STF) + LC 238/2026 Prospera MEI (R$ 110 mil, 2 empregados e perdão DAS-MEI).",
       "destino": "Somente YouTube (16:9)"
     },
     {
@@ -76,17 +80,18 @@
       "tipo": "top5_semanal",
       "titulo": "CELULAR, IFOOD E UBER EM 2027?! Os 5 Maiores Sustos da Semana (O #1 Pesa no Boleto!)",
       "shorts_cobertos": [
-        "ep17_carro_imposto_pecado_2027",
-        "ep20_ifood_restaurante_2027",
-        "ep21_uber_onibus_transporte_2027",
-        "ep22_casa_propria_imovel_2027",
-        "ep23_internet_celular_streaming_2027"
+        "ep20_carro_imposto_pecado_2027",
+        "ep11_ifood_restaurante_2027",
+        "ep13_uber_onibus_transporte_2027",
+        "ep14_casa_propria_imovel_2027",
+        "ep15_internet_celular_streaming_2027"
       ],
       "data_oficial": "2026-12-26",
       "horario_oficial": "20:00",
       "duracao": "04:36",
       "arquivo_video": "videos_longos/sem03_top5_sustos_2027/sem03_top5_sustos_2027_16x9.mp4",
-      "status": "pronto_para_agendar_youtube_studio",
+      "status": "pausado_regravar_marco_8min",
+      "observacao": "SEGURAR: roteiro cita 'janeiro' 10x e tem 4:36. Atualizar para 1º de março de 2027 e expandir para >= 8:15 antes de subir.",
       "destino": "Somente YouTube (16:9)"
     },
     {
@@ -96,9 +101,10 @@
       "data_oficial": "2026-12-30",
       "horario_oficial": "19:00",
       "duracao": "04:02",
+      "youtube_video_id": "Kxqdpdghr50",
       "arquivo_video": "videos_longos/esp02_virada_1_janeiro_2027/esp02_virada_1_janeiro_2027_16x9.mp4",
-      "status": "pausado_regravar_audio_teto_110k",
-      "observacao": "PAUSADO NO STUDIO: o MP4 atual (local e Drive) ainda cita o teto antigo de R$ 81 mil em 2027, contradizendo o ep16 (R$ 110 mil pela LC 238/2026). O roteiro.json foi atualizado; regravar áudios e remontar o 16x9 antes de publicar.",
+      "status": "pausado_regravar_marco_8min",
+      "observacao": "PAUSADO NO STUDIO (rascunho duplicado excluído em 27/12): converter de '1º de Janeiro' para '1º de Março de 2027' + LC 238/2026 em >= 8:15.",
       "destino": "Somente YouTube (16:9)"
     },
     {
@@ -108,9 +114,9 @@
       "data_oficial": "2026-12-20",
       "horario_oficial": "12:30",
       "duracao": "05:25",
-      "arquivo_video": "videos_longos/esp03_adiamento_marco_2027/esp03_adiamento_marco_2027_16x9.mp4",
       "youtube_video_id": "KD7hHJgW9xw",
-      "status": "agendado_youtube",
+      "arquivo_video": "videos_longos/esp03_adiamento_marco_2027/esp03_adiamento_marco_2027_16x9.mp4",
+      "status": "publicado",
       "destino": "Somente YouTube (16:9)"
     }
   ]

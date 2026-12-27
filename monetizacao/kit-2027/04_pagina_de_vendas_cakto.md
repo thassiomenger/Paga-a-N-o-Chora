@@ -5,21 +5,22 @@
 ## PARTE 1 — COPY PRONTA DA PÁGINA DE VENDAS (Colar na Cakto)
 
 ### Headline (Título Principal)
-**Em 2027 a Reforma Tributária começa a morder de verdade. Descubra em 15 minutos o que muda no seu bolso e no seu negócio — sem juridiquês.**
+**Você ganhou 60 dias de fôlego até 1º de março de 2027. Descubra em 15 minutos o que muda no seu bolso e no seu MEI — sem juridiquês.**
 
 ### Subheadline
-O **Kit Sobrevivência Reforma Tributária 2027** junta um guia curto ilustrado com o Leão Sincericida, o Zé do Boleto e o Seu Jorge + uma planilha automática no Google Sheets + um checklist prático de 1 página para você não pagar imposto a mais nem errar seus preços.
+O **Kit Sobrevivência Reforma Tributária 2027** junta um guia curto ilustrado com o Leão Sincericida, o Zé do Boleto e o Seu Jorge + uma planilha automática no Google Sheets (já com o novo teto **MEI de R$ 110 mil**) + um checklist prático de 1 página para você se organizar antes de **1º de março de 2027**.
 
 ---
 
-### O problema (Por que 2027 pega todo mundo de surpresa)
+### O problema (Por que usar esses 60 dias extras agora)
 Todo mundo diz que a Reforma Tributária "só muda em 2033". **Mentira perigosa.**
 
-Já em **2027**:
-- Saem PIS e Cofins e entra a **CBS** valendo na prática.
-- Entra o **"Imposto do Pecado"** (Imposto Seletivo) em bebidas, refrigerantes e outros itens.
+O STF deu fôlego até **1º de março de 2027** (jan/fev seguem com PIS/Cofins/IPI atuais) — mas logo ali na frente:
+- Saem PIS e Cofins e entra a **CBS** valendo na prática (além do reajuste estadual de ICMS nos combustíveis em 1º/fev).
+- Entra o **"Imposto do Pecado"** (Imposto Seletivo) em bebidas, refrigerantes e outros itens em **1º de março**.
 - A **Cesta Básica** muda de regra com alíquota zero para itens essenciais.
-- Serviços sentem mais pressão no preço, e pequenas empresas (MEIs e comércios) começam a enfrentar o risco de **errar margem** e **misturar conta PF com PJ** bem quando o controle eletrônico aperta.
+- Já em **1º de janeiro de 2027** vale o **Prospera MEI (LC 238/2026)**: teto sobe para **R$ 110 mil**, até **2 funcionários** e **perdão de dívidas DAS** (para quem mantiver as guias em dia).
+- Serviços sentem mais pressão no preço, e pequenas empresas (MEIs e comércios) enfrentam o risco de **errar margem** e **misturar conta PF com PJ** bem quando o controle eletrônico aperta.
 
 Você não precisa virar advogado tributarista para se defender. Você só precisa saber **o que olhar e qual conta fazer.**
 
@@ -36,7 +37,7 @@ Você não precisa virar advogado tributarista para se defender. Você só preci
 2. **Planilha Calculadora 2027 (Google Sheets — funciona no celular e no PC)**
    - **Aba 1 — Raio-X do Bolso (Zé do Boleto):** digite seus gastos mensais e veja onde o seu orçamento vai sentir mais impacto em 2027.
    - **Aba 2 — Calculadora de Preço do Seu Jorge (MEI/Comércio):** digite custo, taxa de maquininha e imposto, e descubra o preço mínimo para não pagar para trabalhar.
-   - **Aba 3 — Termômetro do MEI:** controle seu faturamento mês a mês com alerta automático antes de estourar o limite anual.
+   - **Aba 3 — Termômetro do MEI:** controle seu faturamento mês a mês (já atualizado com o novo teto de **R$ 110 mil da LC 238/2026**) com alerta automático antes de estourar o limite anual.
 
 3. **Checklist "Blindagem 2027" (1 página)**
    - Lista direta de marcar ✅ dividida em ações para Pessoa Física/CLT e ações para MEI/Autônomo/Comércio.

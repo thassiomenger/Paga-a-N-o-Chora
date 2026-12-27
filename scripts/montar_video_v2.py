@@ -385,8 +385,8 @@ def generate_episode_cover(base_img, headline, out_path, font_hook, font_wm):
     wm_text = "PAGA E NÃO CHORA"
     wm_bbox = draw.textbbox((0, 0), wm_text, font=font_wm)
     wm_w, wm_h = wm_bbox[2] - wm_bbox[0], wm_bbox[3] - wm_bbox[1]
-    draw.rounded_rectangle([(44, 150), (44 + wm_w + 36, 150 + wm_h + 18)], radius=12, fill=(255, 209, 0, 240), outline=(17, 17, 17, 255), width=4)
-    draw.text((62, 157), wm_text, font=font_wm, fill=(17, 17, 17, 255))
+    draw.rounded_rectangle([(44, 260), (44 + wm_w + 36, 260 + wm_h + 18)], radius=12, fill=(255, 209, 0, 240), outline=(17, 17, 17, 255), width=4)
+    draw.text((62, 267), wm_text, font=font_wm, fill=(17, 17, 17, 255))
 
     # Wrap headline cleanly into up to 3 lines
     words = headline.split()
@@ -447,26 +447,26 @@ def export_platform_variants(ffmpeg_exe, out_video):
     ig_path = f"{base}_ig.mp4"
     tt_path = f"{base}_tt.mp4"
 
-    # 1. YouTube Shorts: clean high-profile H.264, zero metadata, -14 LUFS
+    # 1. YouTube Shorts: clean high-profile H.264, zero metadata, 48kHz (single loudnorm already applied in master)
     subprocess.run([
         ffmpeg_exe, "-y", "-i", out_video,
         "-map_metadata", "-1", "-fflags", "+bitexact",
         "-vf", "fps=30,scale=1080:1920:flags=lanczos,setsar=1,format=yuv420p",
-        "-af", "aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,loudnorm=I=-14:TP=-1.5:LRA=11",
+        "-af", "aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo",
         "-c:v", "libx264", "-profile:v", "high", "-preset", "fast", "-crf", "19", "-g", "60", "-keyint_min", "60",
-        "-c:a", "aac", "-ar", "44100", "-b:a", "192k", "-movflags", "+faststart",
+        "-c:a", "aac", "-ar", "48000", "-b:a", "192k", "-movflags", "+faststart",
         yt_path,
     ], check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 
-    # 2. Instagram Reels: micro-crop 1060x1884 + slight contrast/sat + +0.6% tempo/pitch + 0.18s pad
+    # 2. Instagram Reels: micro-crop 1060x1884 + slight contrast/sat + +0.6% tempo/pitch + 0.18s pad, <18MB (no 3rd recompress)
     subprocess.run([
         ffmpeg_exe, "-y", "-i", out_video,
         "-map_metadata", "-1", "-fflags", "+bitexact",
         "-vf", "setpts=PTS/1.006,crop=1060:1884:12:16,scale=1080:1920:flags=lanczos,eq=contrast=1.02:saturation=1.03,tpad=stop_mode=clone:stop_duration=0.18,fps=30,setsar=1,format=yuv420p",
-        "-af", "aresample=44100,asetrate=44100*1.006,aresample=44100,apad=pad_dur=0.18,loudnorm=I=-14:TP=-1.5:LRA=11",
+        "-af", "aresample=48000,asetrate=48000*1.006,aresample=48000,apad=pad_dur=0.18",
         "-shortest",
-        "-c:v", "libx264", "-profile:v", "high", "-preset", "fast", "-crf", "18", "-g", "30", "-keyint_min", "30",
-        "-c:a", "aac", "-ar", "44100", "-b:a", "192k", "-movflags", "+faststart",
+        "-c:v", "libx264", "-profile:v", "high", "-preset", "fast", "-crf", "21", "-maxrate", "3500k", "-bufsize", "7000k", "-g", "60", "-keyint_min", "60",
+        "-c:a", "aac", "-ar", "48000", "-b:a", "128k", "-movflags", "+faststart",
         ig_path,
     ], check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 
@@ -475,10 +475,10 @@ def export_platform_variants(ffmpeg_exe, out_video):
         ffmpeg_exe, "-y", "-i", out_video,
         "-map_metadata", "-1", "-fflags", "+bitexact",
         "-vf", "setpts=PTS/0.993,rotate=0.00436:fillcolor=black:bilinear=1,crop=1056:1878:6:24,scale=1080:1920:flags=lanczos,eq=contrast=1.015:saturation=0.985,tpad=stop_mode=clone:stop_duration=0.32,fps=30,setsar=1,format=yuv420p",
-        "-af", "aresample=44100,asetrate=44100*0.993,aresample=44100,apad=pad_dur=0.32,loudnorm=I=-14:TP=-1.5:LRA=11",
+        "-af", "aresample=48000,asetrate=48000*0.993,aresample=48000,apad=pad_dur=0.32",
         "-shortest",
         "-c:v", "libx264", "-profile:v", "high", "-preset", "fast", "-crf", "21", "-g", "45", "-keyint_min", "45",
-        "-c:a", "aac", "-ar", "44100", "-b:a", "160k", "-movflags", "+faststart",
+        "-c:a", "aac", "-ar", "48000", "-b:a", "160k", "-movflags", "+faststart",
         tt_path,
     ], check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 
@@ -586,11 +586,11 @@ def main():
     filter_parts = []
     concat_inputs = []
     if cover_intro_sec > 0:
-        filter_parts.append(f"anullsrc=r=44100:cl=stereo:d={cover_intro_sec:.4f}[a_intro]")
+        filter_parts.append(f"anullsrc=r=48000:cl=stereo:d={cover_intro_sec:.4f}[a_intro]")
         concat_inputs.append("[a_intro]")
     for i, seg in enumerate(segments):
         inputs += ["-i", seg["audio_path"]]
-        filter_parts.append(f"[{i}:a]apad=pad_dur={PAUSE_BETWEEN_LINES},atrim=0:{seg['seg_dur']:.4f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo[a{i}]")
+        filter_parts.append(f"[{i}:a]apad=pad_dur={PAUSE_BETWEEN_LINES},atrim=0:{seg['seg_dur']:.4f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[a{i}]")
         concat_inputs.append(f"[a{i}]")
     sfx_idx = len(segments)
     inputs += ["-i", sfx_wav]
@@ -614,7 +614,7 @@ def main():
     )
 
     subprocess.run(
-        [ffmpeg_exe, "-y"] + inputs + ["-filter_complex", filter_str, "-map", "[outa]", "-ar", "44100", "-ac", "2", audio_mix_path],
+        [ffmpeg_exe, "-y"] + inputs + ["-filter_complex", filter_str, "-map", "[outa]", "-ar", "48000", "-ac", "2", audio_mix_path],
         check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
     )
 
