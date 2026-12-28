@@ -105,3 +105,16 @@ Os **3 arquivos finais já estão prontos** em `monetizacao/kit-2027/entregaveis
      - Módulo 2: *Planilha Calculadora 2027* (colar o link `/copy` do Google Sheets)
      - Módulo 3: *Checklist Blindagem 2027* (anexar `Kit_Sobrevivencia_2027_Checklist_Blindagem.pdf`)
 5. **Publicar e testar:** copiar o link de checkout da Cakto e fazer 1 teste no modo visualizador para conferir se botões e FAQ ficaram limpos no celular.
+
+---
+
+## LINKS ATIVOS (GERADOS EM 28/12/2026)
+
+- **Checkout Cakto (Produto `Ativo`, ID `dc4ab88f-4702-4912-b6b4-46991dd03d1b`):** https://pay.cakto.com.br/s5uatxk_1574960
+- **Painel do Produto (Cakto):** https://app.cakto.com.br/dashboard/products/resume-shell/dc4ab88f-4702-4912-b6b4-46991dd03d1b/overview
+- **Área de Membros (`Cakto Members V3`):** https://app.cakto.com.br/dashboard/products/resume-shell/dc4ab88f-4702-4912-b6b4-46991dd03d1b/membersv3?tab=members-area
+- **Planilha Google Sheets (`/copy`, compartilhamento público somente leitura):** https://docs.google.com/spreadsheets/d/1onrAjA8Q5stGSG1k92XnpNAItARZVkJzHYp8_6A1NbU/copy
+- **Artes do produto:**
+  - `monetizacao/kit-2027/entregaveis/Kit_Sobrevivencia_2027_Capa_Cakto.jpg` (`1000×1000`)
+  - `monetizacao/kit-2027/entregaveis/Kit_Sobrevivencia_2027_Banner_Cakto.jpg` (`1200×400`)
+- **Pendência para liberar recebimento/vendas na Cakto:** concluir o cadastro financeiro (`https://app.cakto.com.br/dashboard/financial`) com CPF/CNPJ, dados cadastrais e endereço.
