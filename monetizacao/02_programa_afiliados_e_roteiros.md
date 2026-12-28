@@ -1,6 +1,8 @@
 # Etapa 2 — Programas de Afiliados + Ganchos Prontos para os Vídeos
 
-> **Objetivo:** Transformar cada visualização em 3 jeitos de ganhar fora do YouTube/TikTok:
+> **Status:** Pausado por decisão do canal — estratégia atual focada 100% no **Kit Sobrevivência 2027 na Cakto** (sem links de afiliados).
+
+> **Objetivo (referência futura):** Transformar cada visualização em 3 jeitos de ganhar fora do YouTube/TikTok:
 > 1) Venda direta do seu Kit (R\$ 29,90);
 > 2) Afiliados dentro do próprio Kit;
 > 3) Ganchos curtos nos últimos segundos de vídeos específicos do **Seu Jorge** e do **Zé do Boleto**.

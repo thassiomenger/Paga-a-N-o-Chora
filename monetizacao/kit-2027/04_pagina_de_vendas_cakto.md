@@ -84,12 +84,16 @@ Não. O kit organiza suas contas, preços e visão prática de 2027 em linguagem
 
 ---
 
-## PARTE 2 — PASSO A PASSO PARA SUBIR NA CAKTO EM 15 MINUTOS
+## PARTE 2 — PASSO A PASSO PARA SUBIR NA CAKTO EM 10 MINUTOS
 
-1. **Preparar os 3 arquivos finais:**
-   - Transformar `01_guia_ilustrado_2027.md` em PDF bonito no Canva (usando as ilustrações de `identidade-visual/`).
-   - Transformar `03_checklist_blindagem_2027.md` em um PDF de 1 página no Canva.
-   - Subir os 3 CSVs de `planilha/` para uma Planilha Google seguindo o `LEIA_ME_GOOGLE_SHEETS.md`, clicar em **Compartilhar → Qualquer pessoa com o link (Leitor)**, copiar a URL e trocar o final `/edit...` por `/copy` (assim cada comprador cria sua própria cópia com 1 clique).
+Os **3 arquivos finais já estão prontos** em `monetizacao/kit-2027/entregaveis/` (sem nenhum link de afiliado pendente):
+- `Kit_Sobrevivencia_2027_Guia_Ilustrado.pdf`
+- `Kit_Sobrevivencia_2027_Checklist_Blindagem.pdf`
+- `Calculadora_2027_Paga_e_Nao_Chora.xlsx`
+
+1. **Gerar o link `/copy` da planilha (30 segundos):**
+   - Suba `Calculadora_2027_Paga_e_Nao_Chora.xlsx` no Google Drive → abra com **Planilhas Google** (já vem formatada, com cores e fórmulas nas 3 abas!).
+   - Clique em **Compartilhar → Qualquer pessoa com o link (Leitor)** → copie a URL e troque o final `/edit...` por `/copy` (assim cada comprador cria a própria cópia com 1 clique).
 2. **Criar conta na Cakto:** acessar `cakto.com.br`, criar conta com CPF ou CNPJ e verificar dados bancários para recebimento.
 3. **Cadastrar o produto:**
    - Nome: `Kit Sobrevivência Reforma Tributária 2027`
@@ -97,7 +101,7 @@ Não. O kit organiza suas contas, preços e visão prática de 2027 em linguagem
    - Garantia: `7 dias`.
 4. **Configurar a Área de Membros gratuita da Cakto:**
    - Criar 3 aulas/módulos simples:
-     - Módulo 1: *Guia Curto Ilustrado (Baixar PDF)*
-     - Módulo 2: *Planilha Calculadora 2027 (Link `/copy` do Google Sheets)*
-     - Módulo 3: *Checklist Blindagem 2027 (Baixar PDF 1 página)*
+     - Módulo 1: *Guia Curto Ilustrado* (anexar `Kit_Sobrevivencia_2027_Guia_Ilustrado.pdf`)
+     - Módulo 2: *Planilha Calculadora 2027* (colar o link `/copy` do Google Sheets)
+     - Módulo 3: *Checklist Blindagem 2027* (anexar `Kit_Sobrevivencia_2027_Checklist_Blindagem.pdf`)
 5. **Publicar e testar:** copiar o link de checkout da Cakto e fazer 1 teste no modo visualizador para conferir se botões e FAQ ficaram limpos no celular.

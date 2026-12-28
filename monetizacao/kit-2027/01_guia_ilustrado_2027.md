@@ -96,7 +96,6 @@ Pouca gente explica isso direito, então grava:
 ### O que muda na Nota Fiscal (e no caixa do mercadinho)
 - Os produtos precisam estar com a classificação fiscal (**NCM**) correta no seu sistema. Se você vende arroz (alíquota zero) cadastrado com o código errado no sistema da lojinha, o sistema pode calcular imposto onde não tinha — ou pior, você vende cerveja/refrigerante sem repassar o imposto novo direito.
 - **Não faça controle de estoque e nota fiscal no caderninho em 2027.** Um sistema simples de emissão e gestão evita dor de cabeça e erro de cálculo automático.
-  - 👉 *Sugestão prática para organizar estoque, caixa e nota fiscal:* `[LINK_AFILIADO_SISTEMA_GESTAO]`
 
 ---
 
@@ -117,9 +116,7 @@ Pouca gente explica isso direito, então grava:
 
 ### O que fazer HOJE (em 15 minutos)
 1. **Abra uma Conta PJ gratuita** só para o dinheiro do trabalho/negócio (nada de misturar com supermercado da família).
-   - 👉 *Opção prática de Conta PJ sem mensalidade:* `[LINK_AFILIADO_CONTA_PJ]`
 2. **Use uma maquininha / recebimento vinculado ao seu CNPJ** e cadastre a taxa exata na calculadora do Seu Jorge (Aba 2 da planilha) para nunca pagar taxa escondida.
-   - 👉 *Opção recomendada para MEI e pequeno comércio:* `[LINK_AFILIADO_MAQUININHA]`
 
 ---
 
