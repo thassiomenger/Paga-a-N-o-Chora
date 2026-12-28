@@ -408,14 +408,16 @@
       "metadados_txt": "episodios/ep22_profissionais_liberais_30/ep22_profissionais_liberais_30.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "17f09D_KSYlOMi2TfvteqwVqkDJ4Cko_u",
       "video_url": "https://drive.google.com/uc?export=download&id=17f09D_KSYlOMi2TfvteqwVqkDJ4Cko_u",
       "capa_local": "episodios/ep22_profissionais_liberais_30/ep22_profissionais_liberais_30_capa.jpg",
       "ig_drive_file_id": "1H9KreIuMHIJMiKq3Pz_ZDk91eA_joYrT",
-      "youtube_video_id": "1sNBsqCQmAw"
+      "youtube_video_id": "1sNBsqCQmAw",
+      "instagram_media_id": "18047476025849646",
+      "instagram_permalink": "https://www.instagram.com/reel/DhgldSxCSw2/"
     },
     {
       "episodio": "ep23_escola_mensalidade_2027",
