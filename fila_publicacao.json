@@ -429,14 +429,16 @@
       "metadados_txt": "episodios/ep23_escola_mensalidade_2027/ep23_escola_mensalidade_2027.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "10Tt5Ajh8ZqA0oADIHc14ZwyKN1xdwsZv",
       "video_url": "https://drive.google.com/uc?export=download&id=10Tt5Ajh8ZqA0oADIHc14ZwyKN1xdwsZv",
       "capa_local": "episodios/ep23_escola_mensalidade_2027/ep23_escola_mensalidade_2027_capa.jpg",
       "ig_drive_file_id": "1KDBIHPGPzBZk3joBZCIorTyEx-NO9ZQq",
-      "youtube_video_id": "Qrw26oliI-E"
+      "youtube_video_id": "Qrw26oliI-E",
+      "instagram_media_id": "18620400001067087",
+      "instagram_permalink": "https://www.instagram.com/reel/DhjJ2fqpD3-/"
     },
     {
       "episodio": "ep24_gasolina_combustivel_2027",
