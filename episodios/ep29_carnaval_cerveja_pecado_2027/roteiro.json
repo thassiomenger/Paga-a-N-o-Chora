@@ -1,0 +1,83 @@
+{
+  "episodio": "ep29_carnaval_cerveja_pecado_2027",
+  "titulo": "Cerveja do Carnaval Escapou do Imposto do Pecado?!",
+  "gancho_topo": "CARNAVAL ESCAPOU?!",
+  "highlights_red": [
+    "cerveja",
+    "Carnaval",
+    "Pecado",
+    "março",
+    "STF",
+    "fevereiro",
+    "Seletivo",
+    "estocar"
+  ],
+  "cta_comentario": "Você vai aproveitar o Carnaval antes do Imposto do Pecado em março? Comenta aqui 👇",
+  "cta_dm": "Envia no Direct pro amigo que já tá montando o cooler do Carnaval!",
+  "palavras_busca_tiktok": [
+    "imposto do pecado 2027",
+    "cerveja imposto 2027",
+    "reforma tributaria marco 2027"
+  ],
+  "descricao": "O Carnaval de 2027 cai em fevereiro — e o STF adiou o Imposto Seletivo (Imposto do Pecado) para 1º de março de 2027. Entenda quando a mordida na cerveja e no refrigerante realmente começa!\n\n#ImpostoDoPecado #ReformaTributaria #Cerveja #PagaENaoChora",
+  "fonte_legal": "EC 132/2023, LC 214/2025 e decisão do STF de 21/12/2026 (ADIs 8.053 e 8.071 — Imposto Seletivo adiado para 1º/03/2027; Carnaval 2027 ocorre entre 5 e 9 de fevereiro)",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Dramatic, crisp, charismatic Brazilian Portuguese male voice opening with a shocking smug verdict",
+      "carimbo": {
+        "texto": "ESCAPOU!",
+        "cor": "#2E7D32",
+        "atraso": 0.25
+      },
+      "texto": "Sua cerveja do Carnaval escapou do Imposto do Pecado!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Surprised, puzzled, energetic Brazilian Portuguese male voice interrupting in disbelief",
+      "texto": "Espera aí, Leão! O Imposto do Pecado não começava agora em janeiro?!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Smug, authoritative, witty Brazilian Portuguese male voice delivering a crisp timeline",
+      "carimbo": {
+        "texto": "1º DE MARÇO!",
+        "cor": "#E63946",
+        "atraso": 0.3
+      },
+      "texto": "O STF adiou pra primeiro de março! Como o Carnaval cai no começo de fevereiro, a latinha passa na regra antiga."
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Excited, eager, slightly frantic older Brazilian Portuguese small market owner voice",
+      "texto": "Então posso encher o freezer do mercadinho sem medo?!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Mischievous, theatrical, biting Brazilian Portuguese male voice springing the trap with humor",
+      "carimbo": {
+        "texto": "MORDIDA EM MARÇO!",
+        "cor": "#E63946",
+        "atraso": 0.35
+      },
+      "texto": "Calma, Seu Jorge! Dezenove dias depois da Quarta de Cinzas, cerveja, refri e bebidas entram na mira do Seletivo!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Laughing, playful, energetic Brazilian Portuguese male voice closing with a fun callout",
+      "texto": "Já vou avisar a galera do bloquinho! Manda esse vídeo pro amigo do churrasco e comenta: vai estocar ou beber menos?"
+    }
+  ]
+}

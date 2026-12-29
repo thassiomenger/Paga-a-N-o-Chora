@@ -499,6 +499,63 @@
       "instagram_media_id": "18161264686548077",
       "instagram_permalink": "https://www.instagram.com/reel/DhOE6SzNoka/",
       "tiktok_url": "https://www.tiktok.com/@paga.e.no.chora/video/7721820611772714248"
+    },
+    {
+      "episodio": "ep27_gasolina_duas_pancadas_2027",
+      "data_publicacao": "2026-12-30",
+      "horario": "19:30",
+      "status": "agendado_nativo",
+      "titulo": "Gasolina 2027: Escapou Agora, Vem 2 Pancadas!",
+      "video_local": "episodios/ep27_gasolina_duas_pancadas_2027/ep27_gasolina_duas_pancadas_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep27_gasolina_duas_pancadas_2027/ep27_gasolina_duas_pancadas_2027_capa.jpg",
+      "metadados_txt": "episodios/ep27_gasolina_duas_pancadas_2027/ep27_gasolina_duas_pancadas_2027.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1a2q3fFQn6cfaz9EoM_VI8BCKTp1ZRw7S",
+      "video_url": "https://drive.google.com/uc?export=download&id=1a2q3fFQn6cfaz9EoM_VI8BCKTp1ZRw7S",
+      "ig_drive_file_id": "1WYfYPVYwxdPOq5cPTsNXmetUDm85fA5u",
+      "youtube_video_id": "s0uX6FFQRko"
+    },
+    {
+      "episodio": "ep28_prospera_mei_110_mil_2027",
+      "data_publicacao": "2026-12-31",
+      "horario": "19:30",
+      "status": "agendado_nativo",
+      "titulo": "MEI em 2027: Teto R$ 110 Mil + Perdão Amanhã!",
+      "video_local": "episodios/ep28_prospera_mei_110_mil_2027/ep28_prospera_mei_110_mil_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep28_prospera_mei_110_mil_2027/ep28_prospera_mei_110_mil_2027_capa.jpg",
+      "metadados_txt": "episodios/ep28_prospera_mei_110_mil_2027/ep28_prospera_mei_110_mil_2027.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1ctZetdwR4734Nt7KrjWwpxoTof6jj17o",
+      "video_url": "https://drive.google.com/uc?export=download&id=1ctZetdwR4734Nt7KrjWwpxoTof6jj17o",
+      "ig_drive_file_id": "1cet3zsddb5aSENn0s9uRFCfePTu3oMM5",
+      "youtube_video_id": "h7noSGLLvEU"
+    },
+    {
+      "episodio": "ep29_carnaval_cerveja_pecado_2027",
+      "data_publicacao": "2027-01-01",
+      "horario": "19:30",
+      "status": "agendado_nativo",
+      "titulo": "Cerveja do Carnaval Escapou do Imposto do Pecado?!",
+      "video_local": "episodios/ep29_carnaval_cerveja_pecado_2027/ep29_carnaval_cerveja_pecado_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep29_carnaval_cerveja_pecado_2027/ep29_carnaval_cerveja_pecado_2027_capa.jpg",
+      "metadados_txt": "episodios/ep29_carnaval_cerveja_pecado_2027/ep29_carnaval_cerveja_pecado_2027.txt",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1R6q92poIcvBaIbigA6HWXtihPMy4uJ8G",
+      "video_url": "https://drive.google.com/uc?export=download&id=1R6q92poIcvBaIbigA6HWXtihPMy4uJ8G",
+      "ig_drive_file_id": "1ryA6qew0gjHMQC9CE8qvt1pf_WVqz39c",
+      "youtube_video_id": "E6ibvhdpVRY"
     }
   ]
 }

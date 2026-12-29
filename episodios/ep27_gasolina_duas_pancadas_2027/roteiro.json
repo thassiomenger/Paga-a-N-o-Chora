@@ -1,0 +1,83 @@
+{
+  "episodio": "ep27_gasolina_duas_pancadas_2027",
+  "titulo": "Gasolina 2027: Escapou Agora, Vem 2 Pancadas!",
+  "gancho_topo": "2 PANCADAS NA BOMBA!",
+  "highlights_red": [
+    "gasolina",
+    "DUAS",
+    "pancadas",
+    "fevereiro",
+    "março",
+    "CBS",
+    "ICMS",
+    "2,48"
+  ],
+  "cta_comentario": "Em 2027 você vai abastecer de gasolina, etanol ou ir de ônibus? Comenta aqui 👇",
+  "cta_dm": "Envia no Direct pra quem abastece o carro toda semana!",
+  "palavras_busca_tiktok": [
+    "gasolina imposto 2027",
+    "icms combustiveis fevereiro 2027",
+    "reforma tributaria 2027"
+  ],
+  "descricao": "A gasolina escapou do imposto novo em janeiro após a decisão do STF, mas leva DUAS pancadas confirmadas em fevereiro e março de 2027. Veja a conta real na bomba!\n\n#ReformaTributaria #Gasolina #Impostos #PagaENaoChora",
+  "fonte_legal": "STF ADIs 8.053 e 8.071 (21/12/2026 — CBS adiada para 1º/03/2027), Convênios ICMS nº 127 e nº 128/2026 (1º/02/2027) e Portaria MF nº 3.543/2026",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, indignant, high-energy Brazilian Portuguese male voice reacting sharply at a gas pump",
+      "carimbo": {
+        "texto": "2 PANCADAS!",
+        "cor": "#E63946",
+        "atraso": 0.25
+      },
+      "texto": "Gasolina escapou em janeiro, mas leva DUAS pancadas!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sarcastic, sharp, confident Brazilian Portuguese male voice explaining like a smug TV anchor",
+      "texto": "Calma, Zé! O STF adiou a CBS pra primeiro de março, então janeiro segue no imposto antigo."
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Hopeful yet suspicious older Brazilian Portuguese male voice asking with raised eyebrows",
+      "texto": "Ufa! Então pelo menos o tanque e o gás vão dar uma trégua?"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Cynical, theatrical, mocking Brazilian Portuguese male voice delivering bad news with a grin",
+      "carimbo": {
+        "texto": "1º DE FEV!",
+        "cor": "#E63946",
+        "atraso": 0.3
+      },
+      "texto": "Que nada! Primeiro de fevereiro o ICMS já sobe sete centavos na gasolina, treze no diesel e noventa e um no botijão!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Exasperated, panicked, loud Brazilian Portuguese male voice doing rapid shocked mental math",
+      "carimbo": {
+        "texto": "R$ 2,48/L!",
+        "cor": "#D97706",
+        "atraso": 0.35
+      },
+      "texto": "E primeiro de março entra oitenta e quatro centavos de CBS?! Dá dois reais e quarenta e oito só de imposto!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Playful, biting, punchy Brazilian Portuguese male voice closing with a sharp debate question",
+      "texto": "Acertou na bomba! Manda esse vídeo pra quem vive no posto e comenta: gasolina ou ônibus em 2027?"
+    }
+  ]
+}

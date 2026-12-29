@@ -1,0 +1,83 @@
+{
+  "episodio": "ep28_prospera_mei_110_mil_2027",
+  "titulo": "MEI em 2027: Teto R$ 110 Mil + Perdão Amanhã!",
+  "gancho_topo": "MEI: R$ 110 MIL + PERDÃO!",
+  "highlights_red": [
+    "MEI",
+    "110",
+    "140",
+    "perdão",
+    "funcionários",
+    "atraso",
+    "Pix",
+    "bio"
+  ],
+  "cta_comentario": "Você é MEI ou conhece alguém que precisava desse teto de R$ 110 mil? Comenta aqui 👇",
+  "cta_dm": "Envia no Direct pra todo MEI que ainda acha que o limite é R$ 81 mil!",
+  "palavras_busca_tiktok": [
+    "novo limite mei 2027",
+    "prospera mei 110 mil",
+    "perdao divida mei 2027"
+  ],
+  "descricao": "A partir de 1º de janeiro de 2027 entra em vigor a LC 238/2026 (Prospera MEI): teto anual sobe para R$ 110 mil, libera até 2 funcionários e perdoa dívidas antigas do DAS-MEI. Entenda as regras!\n\n#MEI2027 #ProsperaMEI #Impostos #PagaENaoChora",
+  "fonte_legal": "Lei Complementar nº 238, de 21 de outubro de 2026 (Prospera MEI — vigor em 1º/01/2027: teto R$ 110 mil em 2027 e R$ 140 mil em 2028, até 2 empregados e remissão de DAS-MEI constituídos até 13/10/2026)",
+  "falas": [
+    {
+      "cena": "cena_01.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Excited, surprised, gravelly older Brazilian Portuguese male voice shouting genuinely good news",
+      "carimbo": {
+        "texto": "VALE AMANHÃ!",
+        "cor": "#2E7D32",
+        "atraso": 0.25
+      },
+      "texto": "MEI ganhou teto de cento e dez mil AMANHÃ!"
+    },
+    {
+      "cena": "cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Charismatic, slightly smug Brazilian Portuguese male voice reluctantly confirming good news",
+      "texto": "Verdade rara, Seu Jorge! Primeiro de janeiro entra o Prospera MEI: limite sobe pra cento e dez mil — e cento e quarenta mil em dois mil e vinte e oito!"
+    },
+    {
+      "cena": "cena_03.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "style_override": "Astonished, hopeful, energetic Brazilian Portuguese male voice reacting with disbelief",
+      "carimbo": {
+        "texto": "2 FUNCIONÁRIOS!",
+        "cor": "#2E7D32",
+        "atraso": 0.3
+      },
+      "texto": "E pode contratar dois funcionários e ainda tem perdão de dívida antiga do DAS?!"
+    },
+    {
+      "cena": "cena_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sharp, warning, biting Brazilian Portuguese male voice wagging a finger with a stern smirk",
+      "carimbo": {
+        "texto": "SEM ATRASO!",
+        "cor": "#E63946",
+        "atraso": 0.3
+      },
+      "texto": "Perdão automático pras guias até treze de outubro de vinte e seis — mas só mantém se pagar as novas em dia!"
+    },
+    {
+      "cena": "cena_05.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "style_override": "Worried, panicked, fast-paced older Brazilian Portuguese grocery store owner voice",
+      "texto": "Se eu misturar o Pix de casa com o do mercadinho, perco o limite sem ver!"
+    },
+    {
+      "cena": "cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Confident, helpful yet witty Brazilian Portuguese male voice pointing sharply toward the viewer",
+      "texto": "Por isso a Planilha Termômetro do MEI já tá no link da bio! Manda pra um MEI e comenta se vai crescer em 2027!"
+    }
+  ]
+}

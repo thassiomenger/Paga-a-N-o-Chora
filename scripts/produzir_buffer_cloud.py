@@ -46,8 +46,14 @@ def count_future_episodes(fila: dict, today_str: str, horarios_padrao: list[str]
     used_times_by_date: dict[str, set[str]] = {}
 
     for ep in episodios:
+        m = re.match(r"ep(\d+)_", ep.get("episodio", ""))
+        if m:
+            max_num = max(max_num, int(m.group(1)))
+        status = str(ep.get("status", ""))
+        if status.startswith("pausado"):
+            continue
         ep_date_str = ep.get("data_publicacao", "")
-        if ep.get("status") in ACTIVE_BUFFER_STATUSES and ep_date_str > today_str:
+        if status in ACTIVE_BUFFER_STATUSES and ep_date_str > today_str:
             future_count += 1
         if ep_date_str:
             counts_by_date[ep_date_str] = counts_by_date.get(ep_date_str, 0) + 1
@@ -55,9 +61,6 @@ def count_future_episodes(fila: dict, today_str: str, horarios_padrao: list[str]
             d = datetime.date.fromisoformat(ep_date_str)
             if d > last_date:
                 last_date = d
-        m = re.match(r"ep(\d+)_", ep.get("episodio", ""))
-        if m:
-            max_num = max(max_num, int(m.group(1)))
 
     last_date_str = last_date.isoformat()
     used_times = used_times_by_date.get(last_date_str, set())
