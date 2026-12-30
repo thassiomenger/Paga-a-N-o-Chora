@@ -1,26 +1,38 @@
 {
   "episodio": "esp01_mei_simples_2027",
-  "titulo": "MEI e Simples Nacional em 2027: O Que Muda no Seu Caixa (Split Payment, Crédito B2B e Armadilhas)",
+  "titulo": "MEI e Simples em 2027: Teto R$ 110 Mil, Perdão DAS e a Virada de 1º de Março!",
   "formato": "16:9",
   "resolucao": "1920x1080",
   "voice_speed": 1.0,
-  "fonte_legal": "EC 132/2023, LC 214/2025 (arts. 41 e Simples Híbrido), LC 238/2026 (Prospera MEI — teto de R$ 110 mil em 2027), Decreto 12.955/2026 e RSF 61/2026 (CBS 10,4% + IBS 0,1% em 2027).",
-  "disclaimer": "Conteúdo estritamente educacional (EC 132/2023 e LC 214/2025). Não substitui consultoria contábil ou jurídica individual.",
+  "fonte_legal": "EC 132/2023, LC 214/2025 (arts. 41 e Simples Híbrido), LC 238/2026 (Prospera MEI em vigor em 1º/01/2027: teto R$ 110 mil em 2027, R$ 140 mil em 2028, até 2 empregados e perdão de débitos DAS-MEI constituídos até 13/10/2026), STF ADIs 8.053 e 8.071 (21/12/2026 — CBS/IBS/Imposto Seletivo adiados para 1º/03/2027), Decreto 12.955/2026 e RSF 61/2026 (CBS 10,4% + IBS 0,1%).",
+  "disclaimer": "Conteúdo educacional (LC 238/2026, LC 214/2025 e STF ADIs 8.053/8.071). Não substitui consultoria contábil.",
+  "cap_pills": [
+    {"capitulo": "intro", "label": "INÍCIO"},
+    {"capitulo": "prospera", "label": "MEI"},
+    {"capitulo": "teto_20", "label": "TETO"},
+    {"capitulo": "b2b", "label": "B2B"},
+    {"capitulo": "split", "label": "CAIXA"},
+    {"capitulo": "checklist", "label": "PLANO"}
+  ],
   "thumbnail": {
     "img_principal": "videos_longos/esp01_mei_simples_2027/cenas/cena_01.jpg",
     "img_secundaria": "videos_longos/esp01_mei_simples_2027/cenas/cena_06.jpg",
-    "topo": "MEI E SIMPLES 2027",
-    "linha1": "MEI VAI",
-    "linha2": "QUEBRAR?!",
+    "topo": "MEI R$ 110 MIL • 2027",
+    "linha1": "NOVO MEI",
+    "linha2": "E 1º MARÇO!",
     "selo_baixo": "GUIA COMPLETO 2027"
   },
-  "prompts_cenas": [
-    "Seu Jorge older Brazilian grocery store owner in green apron panicking behind his cash register holding a stack of invoices and a tablet while Leão Sincericida in dark-blue suit stands over him holding a big tax ledger, dramatic comic action lines, vibrant colors.",
-    "Seu Jorge smiling slightly relieved holding a single clean green tax slip labeled DAS while Zé do Boleto gives a thumbs up in the background inside a cozy Brazilian corner shop.",
-    "Two business owners talking across a table: a small MEI shopkeeper looking worried while a corporate buyer points at a shrinking tax credit bar chart on a clipboard, Leão Sincericida peeking mischievously behind.",
-    "Close-up of a card machine and smartphone Pix screen inside a small store while Leão Sincericida uses scissors to snip a slice of money directly from the payment terminal before it reaches Seu Jorge's cash drawer.",
-    "Seu Jorge stressed looking at shelves of bread, soda and snacks with messy price tags and a tangled Pix phone mixing personal groceries with business cash, comic alarm sparks.",
-    "Seu Jorge looking confident and organized at his clean counter with a separate digital bank tablet, modern card machine, and ERP screen while Leão Sincericida winks approvingly."
+  "tags": [
+    "MEI 2027",
+    "Prospera MEI",
+    "LC 238/2026",
+    "Novo limite MEI 110 mil",
+    "Perdão dívida MEI",
+    "Simples Nacional 2027",
+    "Simples Híbrido",
+    "Split Payment",
+    "Reforma Tributária 2027",
+    "1º de março 2027"
   ],
   "falas": [
     {
@@ -28,257 +40,469 @@
       "personagem": "SEU JORGE",
       "cor_selo": "#D97706",
       "capitulo": "intro",
-      "titulo_capitulo": "O susto do MEI e do Simples Nacional em 2027",
-      "selo_topo": "ESPECIAL MEI & SIMPLES 2027",
+      "titulo_capitulo": "As duas datas reais do MEI e Simples em 2027",
+      "selo_topo": "ESPECIAL MEI & SIMPLES • PÓS-STF",
       "sfx": "buzzer",
       "style_override": "Panicked, stressed, fast-paced older Brazilian shopkeeper voice, urgent hook in the first seconds.",
-      "carimbo": {"texto": "MEI EM RISCO?!", "cor": "#E63946", "atraso": 0.35},
+      "carimbo": {"texto": "2 DATAS EM 2027!", "cor": "#E63946", "atraso": 0.35},
       "painel": {
         "tipo": "contador_choque",
-        "tag": "EC 132/2023 + LC 214/2025",
-        "titulo": "O QUE MUDA PRO PEQUENO CNPJ",
-        "numero_destaque": "JAN / 2027",
-        "legenda_numero": "Estreia da CBS (10,4%) + início gradual do Split Payment B2B",
+        "tag": "LC 238/2026 + STF ADIs 8.053/8.071",
+        "titulo": "CALENDÁRIO REAL PRO PEQUENO CNPJ",
+        "numero_destaque": "1º JAN / 1º MAR",
+        "legenda_numero": "Prospera MEI vale em 1º/jan • CBS e IBS só em 1º/mar/2027",
         "itens": [
-          {"rotulo": "Guia única (DAS)", "valor": "Continua existindo"},
-          {"rotulo": "Venda pra Empresa (B2B)", "valor": "Armadilha do Crédito"},
-          {"rotulo": "Pix misturado PF/PJ", "valor": "Risco no teto de R$ 110 mil"}
+          {"rotulo": "1º de janeiro (LC 238/2026)", "valor": "MEI R$ 110 mil + perdão DAS"},
+          {"rotulo": "Jan e Fev (decisão STF)", "valor": "PIS/Cofins/IPI antigos"},
+          {"rotulo": "1º de março (Reforma)", "valor": "CBS (10,4%) + Split B2B"}
         ]
       },
-      "texto": "Acabou o MEI e o Simples Nacional em 2027?! Eu vou ter que fechar o meu mercadinho ou contratar um departamento inteiro de contabilidade?!"
+      "texto": "Espera aí, Leão! Todo mundo diz que a Reforma Tributária foi adiada pra março — mas também falaram que o MEI já muda amanhã em primeiro de janeiro! Eu vou fechar o mercadinho de susto ou finalmente ganhei fôlego em dois mil e vinte e sete?!"
     },
     {
-      "cena": "cenas/cena_01.jpg",
+      "cena": "cenas/cena_08.jpg",
       "personagem": "LEÃO SINCERICIDA",
       "cor_selo": "#1B3B6F",
       "capitulo": "intro",
-      "titulo_capitulo": "O susto do MEI e do Simples Nacional em 2027",
+      "titulo_capitulo": "As duas datas reais do MEI e Simples em 2027",
       "selo_topo": "SEM FAKE NEWS • SÓ A LEI",
       "sfx": "pop",
       "painel": {
-        "tipo": "lista_ranking",
-        "tag": "ROTEIRO PRÁTICO DO SEU CAIXA",
-        "titulo": "OS 4 PONTOS QUE DEFINEM SEU LUCRO",
-        "itens": [
-          {"badge": "01", "titulo": "O que NÃO muda no DAS do MEI (PF)", "cor": "#2E7D32"},
-          {"badge": "02", "titulo": "A armadilha do Crédito para quem vende B2B", "cor": "#E63946"},
-          {"badge": "03", "titulo": "Split Payment mordendo o capital de giro", "cor": "#D97706"},
-          {"badge": "04", "titulo": "Cadastro NCM + Pix PF/PJ misturado", "cor": "#1B3B6F"}
+        "tipo": "linha_tempo",
+        "tag": "LINHA DO TEMPO OFICIAL DE 2027",
+        "titulo": "AS DUAS VIRADAS DO SEU NEGÓCIO",
+        "etapas": [
+          {"ano": "1º JAN", "titulo": "Prospera MEI (LC 238/2026)", "desc": "Teto sobe para R$ 110 mil, até 2 funcionários e perdão automático de DAS antigos.", "cor": "#2E7D32"},
+          {"ano": "1º FEV", "titulo": "ICMS combustíveis (Confaz)", "desc": "Gasolina +R$ 0,07/L, diesel +R$ 0,13/L e botijão de gás +R$ 0,91 (frete sobe).", "cor": "#D97706"},
+          {"ano": "1º MAR", "titulo": "Reforma Tributária (STF)", "desc": "CBS 10,4% + Imposto Seletivo + início gradual do Split Payment B2B.", "cor": "#E63946"}
         ]
       },
-      "texto": "Respira fundo, Seu Jorge. Nem o MEI nem o Simples vão acabar — mas quem achar que dois mil e vinte e sete vai ser igual a dois mil e vinte e seis pode perder cliente grande, pagar imposto errado no caixa ou travar o capital de giro. Hoje eu abro os quatro pontos reais pro seu negócio. Vamos pro primeiro!"
-    },
-    {
-      "cena": "cenas/cena_02.jpg",
-      "personagem": "LEÃO SINCERICIDA",
-      "cor_selo": "#1B3B6F",
-      "capitulo": "das",
-      "titulo_capitulo": "O que NÃO muda para quem vende ao consumidor final (PF)",
-      "selo_topo": "01 • DAS E VENDA NO BALCÃO",
-      "sfx": "chime",
-      "carimbo": {"texto": "DAS CONTINUA!", "cor": "#2E7D32", "atraso": 0.5},
-      "painel": {
-        "tipo": "tabela_comparativa",
-        "tag": "REGIME SIMPLES PURO NA LC 214/2025",
-        "titulo": "QUANDO O SEU NEGÓCIO SEGUE TRANQUILO",
-        "colunas": ["Tipo de cliente", "Como paga em 2027", "Impacto direto"],
-        "linhas": [
-          ["MEI vendendo pra Pessoa Física", "Guia fixa mensal (DAS)", "Sem mudança no imposto"],
-          ["Simples vendendo no varejo (PF)", "DAS único normal", "Consumidor não pede crédito"],
-          ["Simples vendendo pra empresa (PJ)", "DAS puro vs Híbrido", "Cliente PJ olha o crédito!"]
-        ]
-      },
-      "texto": "Ponto um: se você é MEI, cabeleireiro, lanchonete, mecânico ou mercadinho que vende direto para o consumidor final — pessoa física — o seu imposto continua na guia única mensal, o DAS! O cliente pessoa física não usa crédito tributário, então a Reforma Tributária manteve o regime simplificado funcionando normalmente pra você."
+      "texto": "Respira fundo, Seu Jorge, porque a confusão nas redes está gigantesca. Existem DUAS leis diferentes rodando em dois mil e vinte e sete. Primeiro de janeiro começa o Prospera MEI, trazendo teto maior, dois funcionários e perdão de dívida. Já a CBS, o IBS e o Imposto do Pecado foram adiados pelo STF para primeiro de março — então janeiro e fevereiro seguem com PIS, Cofins e IPI antigos. Quem usar esses sessenta dias extras pra organizar o caixa sai na frente."
     },
     {
       "cena": "cenas/cena_02.jpg",
       "personagem": "ZÉ DO BOLETO",
       "cor_selo": "#2E7D32",
-      "capitulo": "das",
-      "titulo_capitulo": "O que NÃO muda para quem vende ao consumidor final (PF)",
-      "selo_topo": "01 • E QUEM VENDE PRA EMPRESA?",
+      "capitulo": "intro",
+      "titulo_capitulo": "As duas datas reais do MEI e Simples em 2027",
+      "selo_topo": "ROTEIRO DO SEU CAIXA",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "lista_ranking",
+        "tag": "O QUE VOCÊ VAI DOMINAR HOJE",
+        "titulo": "6 BLOCOS PRÁTICOS SEM JURIDIQUÊS",
+        "itens": [
+          {"badge": "01", "titulo": "Prospera MEI: R$ 110 mil, 2 vagas e perdão", "cor": "#2E7D32"},
+          {"badge": "02", "titulo": "Regra dos 20% e como não levar multa", "cor": "#D97706"},
+          {"badge": "03", "titulo": "Armadilha do Crédito B2B em 1º de março", "cor": "#E63946"},
+          {"badge": "04", "titulo": "Split Payment, Pix PF/PJ e NCM no caixa", "cor": "#1B3B6F"},
+          {"badge": "05", "titulo": "Checklist de 5 passos antes de 1º/março", "cor": "#2E7D32"}
+        ]
+      },
+      "texto": "Gostei! Então coloca tudo na ponta do lápis: o que muda de verdade no MEI a partir de primeiro de janeiro, o risco escondido pra quem vende pra empresa, o Split Payment no caixa e o plano exato pra ninguém levar multa boba em março!"
+    },
+    {
+      "cena": "cenas/cena_07.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "prospera",
+      "titulo_capitulo": "Prospera MEI (LC 238/2026): teto R$ 110 mil, 2 vagas e perdão DAS",
+      "selo_topo": "01 • NOVO TETO DO MEI",
+      "sfx": "chime",
+      "carimbo": {"texto": "TETO R$ 110 MIL!", "cor": "#2E7D32", "atraso": 0.45},
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "LEI COMPLEMENTAR Nº 238/2026",
+        "titulo": "ESCALONAMENTO DO LIMITE ANUAL",
+        "subtitulo": "Depois de anos congelado em R$ 81 mil, o teto sobe em dois degraus:",
+        "barras": [
+          {"nome": "Até dez/2026 (regra antiga)", "valor_txt": "R$ 81.000/ano (R$ 6.750/mês)", "pct": 58, "cor": "#64748B"},
+          {"nome": "A partir de 1º/jan/2027", "valor_txt": "R$ 110.000/ano (R$ 9.166/mês)", "pct": 78, "cor": "#2E7D32"},
+          {"nome": "A partir de 1º/jan/2028", "valor_txt": "R$ 140.000/ano (R$ 11.666/mês)", "pct": 100, "cor": "#1B3B6F"}
+        ],
+        "rodape": "Quem abre MEI no meio do ano tem teto proporcional aos meses ativos!"
+      },
+      "texto": "Bloco um: o Prospera MEI, sancionado na Lei Complementar duzentos e trinta e oito de dois mil e vinte e seis. A partir de primeiro de janeiro de dois mil e vinte e sete, aquele teto velho de oitenta e um mil reais por ano finalmente sobe para cento e dez mil reais — média de nove mil cento e sessenta e seis reais por mês. E tem mais: em primeiro de janeiro de dois mil e vinte e oito sobe de novo para cento e quarenta mil reais por ano. Um alívio enorme pra quem estava espremido perto do limite."
+    },
+    {
+      "cena": "cenas/cena_07.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "prospera",
+      "titulo_capitulo": "Prospera MEI (LC 238/2026): teto R$ 110 mil, 2 vagas e perdão DAS",
+      "selo_topo": "01 • ATÉ 2 FUNCIONÁRIOS",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "REGRAS TRABALHISTAS DO MEI EM 2027",
+        "titulo": "COMO FUNCIONA O 2º FUNCIONÁRIO",
+        "colunas": ["Item", "Até 2026", "A partir de 1º/jan/2027"],
+        "linhas": [
+          ["Limite de empregados", "Apenas 1 funcionário", "Até 2 funcionários formais"],
+          ["Salário permitido", "1 mínimo ou piso", "1 mínimo ou piso da categoria"],
+          ["Registro na carteira", "eSocial obrigatório", "eSocial + FGTS + guia mensal"]
+        ]
+      },
+      "texto": "E a história de poder contratar mais gente no balcão?! Porque antes eu só podia registrar um ajudante, e no sábado o mercadinho vira fila de banco!"
+    },
+    {
+      "cena": "cenas/cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "prospera",
+      "titulo_capitulo": "Prospera MEI (LC 238/2026): teto R$ 110 mil, 2 vagas e perdão DAS",
+      "selo_topo": "01 • PERDÃO DE DÍVIDA DAS-MEI",
+      "sfx": "chime",
+      "carimbo": {"texto": "PERDÃO COM CONDIÇÃO!", "cor": "#E63946", "atraso": 0.5},
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "REMISSÃO DE DÉBITOS • LC 238/2026",
+        "titulo": "O QUE O PERDÃO DO DAS COBRE (E EXIGE)",
+        "itens": [
+          {"icone": "✓", "titulo": "Dívidas até 13 de outubro de 2026", "desc": "DAS-MEI em atraso, juros, multas, parcelamentos e Dívida Ativa da União.", "cor": "#2E7D32"},
+          {"icone": "!", "titulo": "Baixa automática em 1º/jan/2027", "desc": "Receita Federal e PGFN dão baixa de ofício nos sistemas.", "cor": "#1B3B6F"},
+          {"icone": "✕", "titulo": "A pegadinha: mantenha as novas em dia!", "desc": "Deixar de pagar as guias de 2027 pode derrubar o benefício. E quem já pagou NÃO recebe reembolso.", "cor": "#E63946"}
+        ]
+      },
+      "texto": "Sim, Seu Jorge: a partir de primeiro de janeiro o MEI pode registrar até dois empregados, pagando um salário mínimo ou o piso da categoria para cada um. Agora presta atenção no perdão de dívidas! A lei perdoa automaticamente o DAS-MEI atrasado constituído até treze de outubro de dois mil e vinte e seis — incluindo juros, multas e o que já foi para a Dívida Ativa da União. Mas ó a letrinha miúda: quem pagou direitinho não ganha dinheiro de volta, e quem receber o perdão precisa manter as guias novas de dois mil e vinte e sete rigorosamente em dia!"
+    },
+    {
+      "cena": "cenas/cena_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "prospera",
+      "titulo_capitulo": "Prospera MEI (LC 238/2026): teto R$ 110 mil, 2 vagas e perdão DAS",
+      "selo_topo": "01 • ATENÇÃO À DATA DE CORTE",
       "sfx": "pop",
       "painel": {
         "tipo": "destaque_misterio",
-        "tag": "DIVISOR DE ÁGUAS",
-        "titulo": "VENDA PF vs VENDA PJ (B2B)",
-        "subtitulo": "Tudo muda conforme quem paga a sua nota fiscal:",
+        "tag": "DIVISOR DE ÁGUAS NA REMISSÃO",
+        "titulo": "QUAL GUIA ENTRA NO PERDÃO?",
+        "subtitulo": "Não confunda atraso antigo com conta criada depois da data de corte:",
         "cards": [
-          {"titulo": "Cliente Pessoa Física", "valor": "Fique no DAS puro", "cor": "#2E7D32"},
-          {"titulo": "Cliente Empresa (PJ)", "valor": "Atenção ao Crédito!", "cor": "#E63946"}
+          {"titulo": "Até 13/10/2026", "valor": "Entra no perdão!", "cor": "#2E7D32"},
+          {"titulo": "Após 13/10/2026", "valor": "Pague em dia!", "cor": "#E63946"}
         ],
-        "rodape": "Se você presta serviço ou fornece pra outras empresas, olha a armadilha do item 2!"
+        "rodape": "Confira sempre no Portal do Empreendedor / PGMEI no início de 2027."
       },
-      "texto": "Beleza! Então no balcão pro povão segue tudo na guia única. Mas e se o Seu Jorge fornece pãozinho pro restaurante, ou se o MEI presta serviço pra outra empresa?"
+      "texto": "Espera aí! Então se alguém atrasou o DAS de novembro ou dezembro de dois mil e vinte e seis, achando que tudo ia sumir, dançou! É só dívida constituída até treze de outubro! Melhor conferir no portal em janeiro pra não perder o perdão por bobeira."
+    },
+    {
+      "cena": "cenas/cena_05.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "teto_20",
+      "titulo_capitulo": "Regra dos 20% de tolerância: de R$ 110 mil para R$ 132 mil",
+      "selo_topo": "02 • E SE ESTOURAR O TETO?",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "PROSPERA MEI • FATURAMENTO BRUTO",
+        "titulo": "E SE PASSAR DOS R$ 110 MIL?",
+        "subtitulo": "O que vale para o teto é o faturamento bruto — NÃO o lucro líquido:",
+        "cards": [
+          {"titulo": "Teto anual 2027", "valor": "R$ 110.000", "cor": "#2E7D32"},
+          {"titulo": "Com tolerância (+20%)", "valor": "R$ 132.000", "cor": "#D97706"}
+        ],
+        "rodape": "Vendeu R$ 110 mil e só lucrou R$ 20 mil? Para a Receita, você bateu o teto!"
+      },
+      "texto": "Leão, eu fico com uma pulga atrás da orelha: e se no Natal ou na alta temporada o faturamento bruto do meu mercadinho passar de cento e dez mil reais? A Receita me tira do MEI na mesma hora ou ainda existe aquela margem de segurança de vinte por cento?"
+    },
+    {
+      "cena": "cenas/cena_03.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "teto_20",
+      "titulo_capitulo": "Regra dos 20% de tolerância: de R$ 110 mil para R$ 132 mil",
+      "selo_topo": "02 • AS 3 FAIXAS DO LIMITE",
+      "sfx": "thud",
+      "carimbo": {"texto": "PASSOU DE 132 MIL?!", "cor": "#E63946", "atraso": 0.55},
+      "painel": {
+        "tipo": "barras_aliquota",
+        "tag": "CONSEQUÊNCIA REAL DE ESTOURAR O TETO (2027)",
+        "titulo": "QUANTO CUSTA CADA FAIXA DE EXCESSO",
+        "subtitulo": "Diferença brutal entre ficar dentro ou passar dos 20% de tolerância:",
+        "barras": [
+          {"nome": "Até R$ 110.000/ano", "valor_txt": "DAS fixo normal (segue MEI)", "pct": 38, "cor": "#2E7D32"},
+          {"nome": "R$ 110 mil a R$ 132 mil (+20%)", "valor_txt": "Guia da diferença + migra jan/2028", "pct": 68, "cor": "#D97706"},
+          {"nome": "Acima de R$ 132.000 (>20%)", "valor_txt": "Retroativo a jan/2027 + multa!", "pct": 98, "cor": "#E63946"}
+        ],
+        "rodape": "Se faturar R$ 133 mil, paga imposto do ano INTEIRO como microempresa!"
+      },
+      "texto": "Continua valendo a regra dos vinte por cento! Funciona assim: até cento e dez mil, segue tranquilo pagando só o DAS fixo. Entre cento e dez mil e cento e trinta e dois mil reais, você paga uma guia extra só sobre o que excedeu e muda para Microempresa no Simples apenas em janeiro de dois mil e vinte e oito. Agora, se passar UM real de cento e trinta e dois mil, aí o desenquadramento é retroativo a janeiro de dois mil e vinte e sete inteiro, com imposto do Simples sobre o ano todo mais juros e multa!"
+    },
+    {
+      "cena": "cenas/cena_05.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "teto_20",
+      "titulo_capitulo": "Regra dos 20% de tolerância: de R$ 110 mil para R$ 132 mil",
+      "selo_topo": "02 • ABERTURA NO MEIO DO ANO",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "TETO PROPORCIONAL EM 2027",
+        "titulo": "ABRIU O MEI NO MEIO DO ANO?",
+        "colunas": ["Mês de abertura", "Meses ativos", "Teto proporcional"],
+        "linhas": [
+          ["Janeiro / 2027", "12 meses", "R$ 110.000,00"],
+          ["Maio / 2027", "8 meses", "R$ 73.333,33"],
+          ["Julho / 2027", "6 meses", "R$ 55.000,00"],
+          ["Outubro / 2027", "3 meses", "R$ 27.500,00"]
+        ]
+      },
+      "texto": "E ó o erro clássico de quem abre o CNPJ no meio do ano: o teto de cento e dez mil é dividido por doze meses — dá nove mil cento e sessenta e seis reais e sessenta e sete centavos por mês. Abriu em julho? Você só tem seis meses contados no ano, então seu limite em dois mil e vinte e sete é metade: cinquenta e cinco mil reais! Quem não controla mês a mês estoura sem nem perceber."
+    },
+    {
+      "cena": "cenas/cena_02.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "teto_20",
+      "titulo_capitulo": "Regra dos 20% de tolerância: de R$ 110 mil para R$ 132 mil",
+      "selo_topo": "02 • FATUREI ≠ LUCREI",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "contador_choque",
+        "tag": "EXEMPLO PRÁTICO NO BALCÃO",
+        "titulo": "A ILUSÃO DO FATURAMENTO BRUTO",
+        "numero_destaque": "R$ 9.166",
+        "legenda_numero": "Média mensal máxima do MEI em 2027 (antes de descontar custos)",
+        "itens": [
+          {"rotulo": "Vendeu no mês (bruto)", "valor": "R$ 9.500 (passou a média)"},
+          {"rotulo": "Pagou fornecedor + taxa + luz", "valor": "- R$ 6.800"},
+          {"rotulo": "Sobrou no bolso (lucro)", "valor": "R$ 2.700"}
+        ]
+      },
+      "texto": "Essa aí machuca! O cara vende nove mil e quinhentos no mês, gasta quase sete mil em mercadoria e energia, sobram dois mil e setecentos no bolso — mas pra Receita o que contou foi os nove mil e quinhentos brutos! É por isso que acompanhar numa planilha simples salva o CNPJ."
+    },
+    {
+      "cena": "cenas/cena_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "b2b",
+      "titulo_capitulo": "Venda PF vs B2B em 1º de março: Simples Puro ou Híbrido?",
+      "selo_topo": "03 • VENDA NO BALCÃO (PF)",
+      "sfx": "chime",
+      "carimbo": {"texto": "DAS CONTINUA!", "cor": "#2E7D32", "atraso": 0.45},
+      "painel": {
+        "tipo": "tabela_comparativa",
+        "tag": "REGIME SIMPLES NA LC 214/2025",
+        "titulo": "QUANDO O SEU NEGÓCIO SEGUE TRANQUILO",
+        "colunas": ["Tipo de cliente", "Como paga em 1º/mar", "Impacto direto"],
+        "linhas": [
+          ["MEI vendendo pra Pessoa Física", "Guia fixa mensal (DAS)", "Cliente não usa crédito"],
+          ["Simples no varejo (balcão PF)", "DAS único normal", "Sem mudança abrupta"],
+          ["Simples / MEI vendendo pra PJ", "DAS puro vs Híbrido", "Empresa olha o crédito!"]
+        ]
+      },
+      "texto": "Agora entramos na virada de primeiro de março de dois mil e vinte e sete — quando a CBS entra de verdade! Primeiro a boa notícia: se você é cabeleireiro, lanchonete, mecânico ou mercadinho que vende direto para pessoa física, o seu imposto continua na guia única mensal, o DAS! O consumidor comum não abate crédito tributário, então a vida no balcão segue simplificada."
     },
     {
       "cena": "cenas/cena_03.jpg",
       "personagem": "LEÃO SINCERICIDA",
       "cor_selo": "#1B3B6F",
       "capitulo": "b2b",
-      "titulo_capitulo": "A armadilha do Crédito B2B: Simples Puro vs Simples Híbrido",
-      "selo_topo": "02 • ARMADILHA DO CRÉDITO B2B",
+      "titulo_capitulo": "Venda PF vs B2B em 1º de março: Simples Puro ou Híbrido?",
+      "selo_topo": "03 • ARMADILHA DO CRÉDITO B2B",
       "sfx": "buzzer",
       "carimbo": {"texto": "CRÉDITO MENOR!", "cor": "#E63946", "atraso": 0.45},
       "painel": {
         "tipo": "barras_aliquota",
-        "tag": "COMPRA DE R$ 10.000 POR UMA EMPRESA",
+        "tag": "NOTA DE R$ 10.000 PRA OUTRA EMPRESA (1º/MAR)",
         "titulo": "POR QUE CLIENTE PJ PODE TROCAR VOCÊ",
-        "subtitulo": "Na Reforma, empresas abatem da conta o imposto pago pelo fornecedor:",
+        "subtitulo": "Na Reforma, empresas abatem da própria conta o imposto pago pelo fornecedor:",
         "barras": [
-          {"nome": "Fornecedor grande (CBS 10,4% em 2027)", "valor_txt": "Gera R$ 1.040 de crédito", "pct": 92, "cor": "#2E7D32"},
-          {"nome": "Simples Puro (ex: ~2% embutido no DAS)", "valor_txt": "Gera só ~R$ 200 de crédito", "pct": 25, "cor": "#E63946"}
+          {"nome": "Fornecedor grande (CBS 10,4%)", "valor_txt": "Gera R$ 1.040 de crédito", "pct": 94, "cor": "#2E7D32"},
+          {"nome": "Simples Puro (~2% dentro do DAS)", "valor_txt": "Gera só ~R$ 200 de crédito", "pct": 24, "cor": "#E63946"}
         ],
-        "rodape": "Solução da lei: Simples Híbrido (paga CBS/IBS por fora pra dar crédito cheio ao cliente)."
+        "rodape": "Diferença de R$ 840 no bolso do comprador numa única nota de R$ 10.000!"
       },
-      "texto": "Aqui mora a maior pegadinha de dois mil e vinte e sete! Quando uma empresa grande compra dez mil reais de um fornecedor grande, ela abate mais de mil reais de CBS de crédito já em dois mil e vinte e sete. Se ela comprar de quem está no Simples Puro, só abate a fração pequenininha que você pagou dentro do DAS! Por isso a lei criou o Simples Híbrido: você pode escolher pagar CBS e IBS por fora só pra entregar crédito cheio pro cliente empresa — mas isso exige conta na ponta do lápis porque encarece o seu imposto!"
+      "texto": "Mas presta atenção se você fornece para outra empresa! A partir de primeiro de março, quando uma empresa grande compra dez mil reais de um fornecedor grande no regime regular, ela abate mil e quarenta reais de crédito de CBS. Se ela comprar de quem está no Simples Puro, só aproveita a fatiazinha paga dentro do DAS — cerca de duzentos reais! Na prática, o seu preço fica oitocentos e quarenta reais mais caro pro comprador sem você mudar um centavo na nota."
     },
     {
       "cena": "cenas/cena_03.jpg",
       "personagem": "SEU JORGE",
       "cor_selo": "#D97706",
       "capitulo": "b2b",
-      "titulo_capitulo": "A armadilha do Crédito B2B: Simples Puro vs Simples Híbrido",
-      "selo_topo": "02 • RESUMO PRO FORNECEDOR",
+      "titulo_capitulo": "Venda PF vs B2B em 1º de março: Simples Puro ou Híbrido?",
+      "selo_topo": "03 • SIMPLES PURO vs HÍBRIDO",
       "sfx": "pop",
       "painel": {
-        "tipo": "checklist_card",
-        "tag": "DECISÃO ANTES DE JANEIRO",
-        "titulo": "SIMPLES PURO OU HÍBRIDO?",
-        "itens": [
-          {"icone": "A", "titulo": "Maioria dos clientes é Pessoa Física", "desc": "Nunca migre sem cálculo: o Simples Puro quase sempre sai muito mais barato.", "cor": "#2E7D32"},
-          {"icone": "B", "titulo": "Maioria dos clientes é Empresa (B2B)", "desc": "Simule com contador se o desconto de preço compensa ou se o Híbrido segura o contrato.", "cor": "#D97706"}
+        "tipo": "colunas_mercado",
+        "tag": "OPÇÃO PREVISTA NA LC 214/2025",
+        "titulo": "QUAL CAMINHO ESCOLHER?",
+        "colunas": [
+          {
+            "titulo": "Simples Puro",
+            "cor": "#2E7D32",
+            "itens": [
+              "Ideal pra quem vende ao consumidor (PF)",
+              "Alíquota única menor no DAS",
+              "Fora do Split Payment automático",
+              "Gera crédito reduzido pro cliente PJ"
+            ]
+          },
+          {
+            "titulo": "Simples Híbrido",
+            "cor": "#D97706",
+            "itens": [
+              "Paga CBS/IBS por fora do DAS",
+              "Entrega crédito cheio (10,4%) pro B2B",
+              "Entra na retenção do Split Payment",
+              "Exige cálculo com contador antes!"
+            ]
+          }
         ]
       },
-      "texto": "Ou seja: se eu quase só vendo pro consumidor final, fico quietinho no Simples Puro; se atendo empresas, já vou fazer essa simulação antes de perder contrato!"
+      "texto": "Então deixa eu ver se entendi: se o mercadinho atende dona Maria no balcão, nunca invento de migrar pro Simples Híbrido sozinho! Mas se alguém fecha contrato grande com restaurante ou empresa, aí vale simular com contador pra saber se compensa dar desconto ou ir pro Híbrido!"
     },
     {
       "cena": "cenas/cena_04.jpg",
       "personagem": "LEÃO SINCERICIDA",
       "cor_selo": "#1B3B6F",
       "capitulo": "split",
-      "titulo_capitulo": "Split Payment e o fim da folga no capital de giro",
-      "selo_topo": "03 • SPLIT PAYMENT NO CAIXA",
+      "titulo_capitulo": "Split Payment, Pix PF/PJ, NCM e margem na maquininha",
+      "selo_topo": "04 • SPLIT PAYMENT NO GIRO",
       "sfx": "thud",
-      "carimbo": {"texto": "CAIXA TRAVADO!", "cor": "#E63946", "atraso": 0.5},
+      "carimbo": {"texto": "CAIXA RETIDO!", "cor": "#E63946", "atraso": 0.45},
       "painel": {
         "tipo": "linha_tempo",
         "tag": "DECRETO 12.955/2026 + LC 214/2025",
-        "titulo": "COMO O SPLIT PAYMENT MUDA O GIRO",
+        "titulo": "COMO O SPLIT PAYMENT MUDA O SEU CAIXA",
         "etapas": [
-          {"ano": "ANTES", "titulo": "Vendia hoje, pagava guia mês que vem", "desc": "O imposto ficava ~30 dias girando no caixa pra pagar fornecedor e boleto.", "cor": "#64748B"},
-          {"ano": "2027 (B2B)", "titulo": "Início gradual no boleto, TED e Pix PJ", "desc": "Quem entra no regime regular ou Híbrido passa a ter retenção automática na liquidação.", "cor": "#D97706"},
-          {"ano": "VAREJO", "titulo": "Cartão e maquininha na sequência", "desc": "Simples Puro no DAS segue fora da mordida automática, mas precisa controle fino de taxas.", "cor": "#E63946"}
+          {"ano": "ANTES", "titulo": "Vendia hoje, pagava mês que vem", "desc": "O valor do imposto girava ~30 dias no caixa para repor estoque.", "cor": "#64748B"},
+          {"ano": "2027 B2B", "titulo": "Retenção gradual em boleto, TED e Pix PJ", "desc": "Quem está no regime regular ou Híbrido recebe já descontado na liquidação.", "cor": "#D97706"},
+          {"ano": "VAREJO", "titulo": "Cartões e varejo em etapa posterior", "desc": "Simples Puro no DAS fica fora da retenção automática, mas precisa controle.", "cor": "#E63946"}
         ]
       },
-      "texto": "Ponto três: o Split Payment, regulamentado pelo Decreto doze mil novecentos e cinquenta e cinco! Em dois mil e vinte e sete ele começa devagar nas transações entre empresas via boleto, TED e Pix antes de avançar pro varejo e cartões. Quem estiver no Simples Híbrido ou no Lucro Presumido deixa de girar o dinheiro do imposto no caixa até o dia vinte do mês seguinte — o banco já retém na hora! E mesmo quem segue no Simples Puro precisa cuidar das taxas da maquininha pra não sangrar a margem."
+      "texto": "Bloco quatro: o terror do capital de giro, o Split Payment! Regulamentado pelo Decreto doze mil novecentos e cinquenta e cinco, ele começa de forma gradual em dois mil e vinte e sete nas transações entre empresas via boleto, TED e Pix. Em vez de vender hoje e pagar o imposto no dia vinte do mês seguinte, o sistema bancário já separa a fatia da Receita no instante do pagamento. Quem usa o dinheiro do imposto pra comprar mercadoria vai precisar de reserva de caixa antes!"
     },
     {
       "cena": "cenas/cena_05.jpg",
       "personagem": "SEU JORGE",
       "cor_selo": "#D97706",
-      "capitulo": "armadilhas",
-      "titulo_capitulo": "As 2 armadilhas fatais: NCM no caixa e Pix PF/PJ misturado",
-      "selo_topo": "04 • NCM + PIX MISTURADO",
+      "capitulo": "split",
+      "titulo_capitulo": "Split Payment, Pix PF/PJ, NCM e margem na maquininha",
+      "selo_topo": "04 • ARMADILHA DO PIX MISTURADO",
       "sfx": "buzzer",
-      "carimbo": {"texto": "OLHO NO TETO!", "cor": "#E63946", "atraso": 0.4},
+      "carimbo": {"texto": "SEPARA AS CONTAS!", "cor": "#E63946", "atraso": 0.4},
       "painel": {
         "tipo": "checklist_card",
-        "tag": "ERROS QUE DESENQUADRAM E DÃO PREJUÍZO",
-        "titulo": "2 ARMADILHAS QUE DERRUBAM EM 2027",
+        "tag": "CRUZAMENTO ELETRÔNICO EM 2027",
+        "titulo": "POR QUE MISTURAR PF E PJ É PERIGOSO",
         "itens": [
-          {"icone": "1", "titulo": "Misturar Pix pessoal com Pix da loja", "desc": "O teto 2027 do MEI (R$ 110 mil/ano, LC 238/2026) cruza movimentação eletrônica; misturar gera risco de desenquadramento retroativo.", "cor": "#E63946"},
-          {"icone": "2", "titulo": "Errar o código NCM dos produtos", "desc": "Vender item 0% (arroz/carne), 60% off (mel) e cheio + Seletivo (cerveja) no mesmo código erra a nota fiscal.", "cor": "#D97706"},
-          {"icone": "3", "titulo": "Caderninho não acompanha transição", "desc": "De 2027 a 2032 convivem regras antigas e novas: sistema de emissão evita multa.", "cor": "#1B3B6F"}
+          {"icone": "1", "titulo": "Pix do churrasco na conta do negócio", "desc": "Entradas pessoais inflam o extrato e podem gerar suspeita de estouro dos R$ 110 mil.", "cor": "#E63946"},
+          {"icone": "2", "titulo": "Venda da loja na conta pessoal", "desc": "Sem controle separado, você perde a prova real de faturamento e custo na malha.", "cor": "#D97706"},
+          {"icone": "3", "titulo": "Regra de ouro: 1 conta só pro CNPJ", "desc": "Transfira um pró-labore fixo pra conta pessoal e nunca misture boletos.", "cor": "#2E7D32"}
         ]
       },
-      "texto": "E ponto quatro — onde mais gente cai sem perceber! Primeiro: misturar Pix do churrasco com Pix das vendas na mesma conta pessoal faz a Receita enxergar movimentação acima dos cento e dez mil reais do MEI em 2027 e pode te desenquadrar com multa retroativa! Segundo: vender comida zero por cento, item de sessenta por cento e cerveja com Imposto do Pecado sem cadastrar o código NCM certinho faz você pagar imposto do próprio bolso!"
+      "texto": "Aí eu confesso que tremia antes! Receber Pix do churrasco de família na mesma conta onde cai venda de pãozinho faz o extrato parecer muito maior do que a receita real. Com o cruzamento eletrônico apertando, separar uma conta só pro negócio deixou de ser dica e virou sobrevivência!"
     },
     {
-      "cena": "cenas/cena_05.jpg",
-      "personagem": "ZÉ DO BOLETO",
-      "cor_selo": "#2E7D32",
-      "capitulo": "teto_mei",
-      "titulo_capitulo": "Estourar o teto de R$ 110 mil no MEI + margem na maquininha",
-      "selo_topo": "05 • TETO DO MEI NA PRÁTICA",
-      "sfx": "pop",
-      "painel": {
-        "tipo": "destaque_misterio",
-        "tag": "LC 238/2026 (PROSPERA MEI)",
-        "titulo": "E SE PASSAR DOS R$ 110 MIL?",
-        "subtitulo": "O teto do MEI subiu para R$ 110 mil em 2027; passar dos 20% de tolerância dói no bolso.",
-        "cards": [
-          {"titulo": "Teto oficial 2027", "valor": "R$ 110.000 / ano", "cor": "#2E7D32"},
-          {"titulo": "Com tolerância (+20%)", "valor": "R$ 132.000 / ano", "cor": "#D97706"}
-        ],
-        "rodape": "A média mensal fica em R$ 9.166/mês — e quem abre no meio do ano tem limite proporcional!"
-      },
-      "texto": "Peraí, Leão! Mesmo com o novo teto de cento e dez mil reais em 2027, e se o meu mercadinho ou os meus bicos passarem desse limite no meio do ano?! O governo me desenquadra do MEI na mesma hora?!"
-    },
-    {
-      "cena": "cenas/cena_03.jpg",
+      "cena": "cenas/cena_01.jpg",
       "personagem": "LEÃO SINCERICIDA",
       "cor_selo": "#1B3B6F",
-      "capitulo": "teto_mei",
-      "titulo_capitulo": "Estourar o teto de R$ 110 mil no MEI + margem na maquininha",
-      "selo_topo": "05 • REGRA DOS 20% DE TOLERÂNCIA",
-      "sfx": "thud",
-      "carimbo": {"texto": "PASSOU DE 132 MIL?!", "cor": "#E63946", "atraso": 0.6},
-      "painel": {
-        "tipo": "barras_aliquota",
-        "tag": "AS 3 FAIXAS DO FATURAMENTO NO MEI (2027)",
-        "titulo": "QUANTO CUSTA ESTOURAR O TETO",
-        "subtitulo": "A diferença entre ficar abaixo ou acima de 20% de excesso (R$ 132.000):",
-        "barras": [
-          {"nome": "Até R$ 110.000/ano", "valor_txt": "DAS fixo normal", "pct": 35, "cor": "#2E7D32"},
-          {"nome": "De R$ 110 mil até R$ 132 mil (+20%)", "valor_txt": "Sai só em janeiro + guia da diferença", "pct": 65, "cor": "#D97706"},
-          {"nome": "Acima de R$ 132.000 (>20%)", "valor_txt": "Retroativo a janeiro + multa e juros!", "pct": 96, "cor": "#E63946"}
-        ],
-        "rodape": "Atenção: se abrir o MEI em julho, seu teto naquele ano é metade (R$ 55.000)!"
-      },
-      "texto": "Depende de quanto passou, Zé! Em dois mil e vinte e sete o teto do MEI subiu para cento e dez mil pela lei Prospera MEI. Se você faturar até vinte por cento acima — entre cento e dez mil e cento e trinta e dois mil — paga só a diferença sobre o excesso e muda pro Simples em janeiro seguinte. Passou de cento e trinta e dois mil? Aí o desenquadramento é retroativo desde janeiro com juros e multa! E quem abre no meio do ano tem limite proporcional aos meses."
-    },
-    {
-      "cena": "cenas/cena_06.jpg",
-      "personagem": "SEU JORGE",
-      "cor_selo": "#D97706",
-      "capitulo": "teto_mei",
-      "titulo_capitulo": "Estourar o teto de R$ 110 mil no MEI + margem na maquininha",
-      "selo_topo": "05 • MARGEM E MAQUININHA",
+      "capitulo": "split",
+      "titulo_capitulo": "Split Payment, Pix PF/PJ, NCM e margem na maquininha",
+      "selo_topo": "04 • CADASTRO NCM NA NOTA",
       "sfx": "pop",
       "painel": {
-        "tipo": "destaque_misterio",
-        "tag": "CONTA DE PADARIA NO BALCÃO",
-        "titulo": "NÃO DEIXE O LUCRO NA TAXA",
-        "subtitulo": "Em R$ 10.000/mês no cartão, cortar 2% de taxa devolve R$ 2.400/ano pro seu bolso.",
-        "cards": [
-          {"titulo": "Taxa alta (4%+)", "valor": "-R$ 400+/mês", "cor": "#E63946"},
-          {"titulo": "Taxa enxuta + NCM certo", "valor": "Lucro protegido", "cor": "#2E7D32"}
-        ],
-        "rodape": "Agora veja o checklist em 3 passos para não tomar susto em 2027."
+        "tipo": "tabela_comparativa",
+        "tag": "CADASTRAR CERTO EVITA IMPOSTO A MAIS",
+        "titulo": "4 ALÍQUOTAS NO MESMO MERCADINHO",
+        "colunas": ["Grupo de produto", "Regra pós-1º/mar", "Erro clássico"],
+        "linhas": [
+          ["Arroz, feijão, carne", "Cesta Básica (0%)", "Cadastrar com alíquota cheia"],
+          ["Higiene/saúde/educação", "Redução prevista em lei", "Ignorar exceção na nota"],
+          ["Cerveja e refrigerante", "Imposto Seletivo (Pecado)", "Errar margem no estoque"]
+        ]
       },
-      "texto": "E tem mais uma conta que eu fiz ontem no mercadinho: se eu vendo dez mil reais no cartão pagando quatro por cento de taxa na maquininha e ainda erro o imposto do pãozinho na nota, meu lucro líquido do mês inteiro evapora antes de pagar o aluguel! Por isso a gente tem que ajustar a casa antes da virada."
+      "texto": "E não para aí: olha o cadastro NCM dos produtos! A partir de primeiro de março, no mesmo corredor do mercado você tem comida da Cesta Básica com alíquota zero, itens com redução de sessenta por cento e cerveja ou refrigerante com Imposto do Pecado. Cadastrar tudo num código genérico significa pagar imposto a mais do próprio lucro — ou gerar nota errada na fiscalização."
+    },
+    {
+      "cena": "cenas/cena_04.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "cor_selo": "#2E7D32",
+      "capitulo": "split",
+      "titulo_capitulo": "Split Payment, Pix PF/PJ, NCM e margem na maquininha",
+      "selo_topo": "04 • TAXA + MARGEM NO PREÇO",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "contador_choque",
+        "tag": "CONTA REAL DE R$ 10.000/MÊS NO CARTÃO",
+        "titulo": "ONDE O LUCRO EVAPORA CALADO",
+        "numero_destaque": "R$ 2.400",
+        "legenda_numero": "Que você recupera por ano só reduzindo 2% de taxa na maquininha",
+        "itens": [
+          {"rotulo": "Taxa alta (4% em R$ 10 mil/mês)", "valor": "- R$ 400 / mês"},
+          {"rotulo": "Taxa enxuta (2% em R$ 10 mil/mês)", "valor": "- R$ 200 / mês"},
+          {"rotulo": "Diferença líquida no caixa", "valor": "+ R$ 2.400 / ano"}
+        ]
+      },
+      "texto": "E soma nisso a taxa da maquininha! Em dez mil reais por mês vendidos no cartão, perder dois por cento à toa na taxa come dois mil e quatrocentos reais do seu ano — dinheiro que pagava um mês inteiro de aluguel ou reposição de estoque!"
     },
     {
       "cena": "cenas/cena_06.jpg",
       "personagem": "LEÃO SINCERICIDA",
       "cor_selo": "#1B3B6F",
       "capitulo": "checklist",
-      "titulo_capitulo": "Plano de ação em 3 passos antes de janeiro",
-      "selo_topo": "BLINDE SEU CNPJ AGORA",
+      "titulo_capitulo": "Plano de ação em 5 passos antes de 1º de março de 2027",
+      "selo_topo": "05 • PLANO DE 5 PASSOS",
+      "sfx": "chime",
+      "carimbo": {"texto": "60 DIAS DE FÔLEGO!", "cor": "#2E7D32", "atraso": 0.4},
+      "painel": {
+        "tipo": "checklist_card",
+        "tag": "USE JANEIRO E FEVEREIRO A SEU FAVOR",
+        "titulo": "CHECKLIST DE BLINDAGEM 2027",
+        "itens": [
+          {"icone": "1", "titulo": "Confira o perdão DAS no portal PGMEI", "desc": "Dívidas até 13/10/2026 baixam; mantenha as novas de 2027 em dia.", "cor": "#2E7D32"},
+          {"icone": "2", "titulo": "Separe conta PJ e conta pessoal", "desc": "Pix do negócio nunca misturado com gasto da família.", "cor": "#1B3B6F"},
+          {"icone": "3", "titulo": "Revise preços, taxas e limite de R$ 110 mil", "desc": "Acompanhe faturamento bruto mensal pra não passar de R$ 132 mil.", "cor": "#D97706"}
+        ]
+      },
+      "texto": "Agora fecha com o plano prático em cinco passos pra fazer durante esses sessenta dias até primeiro de março. Passo um: em janeiro, entra no portal PGMEI, confirma se tinha débito antigo até treze de outubro no perdão e coloca as novas guias em débito ou lembrete mensal. Passo dois: separa hoje a conta do negócio da sua conta pessoal. Passo três: controla o faturamento bruto mês a mês pra não estourar os cento e dez mil sem planejar!"
+    },
+    {
+      "cena": "cenas/cena_06.jpg",
+      "personagem": "SEU JORGE",
+      "cor_selo": "#D97706",
+      "capitulo": "checklist",
+      "titulo_capitulo": "Plano de ação em 5 passos antes de 1º de março de 2027",
+      "selo_topo": "05 • PASSOS 4 E 5",
+      "sfx": "pop",
+      "painel": {
+        "tipo": "destaque_misterio",
+        "tag": "ANTES DE 1º DE MARÇO DE 2027",
+        "titulo": "OS DOIS ÚLTIMOS PASSOS",
+        "subtitulo": "Especialmente pra quem vende para outras empresas ou tem estoque variado:",
+        "cards": [
+          {"titulo": "Passo 4: Revise NCM", "valor": "Separe 0%, 60% off e Seletivo", "cor": "#1B3B6F"},
+          {"titulo": "Passo 5: Simule B2B", "valor": "Puro vs Híbrido c/ contador", "cor": "#D97706"}
+        ],
+        "rodape": "Se precisar do atalho pronto em 15 minutos, olha a tela final!"
+      },
+      "texto": "Passo quatro: revisa o código NCM dos produtos que mais vendem antes de primeiro de março. E passo cinco: se mais de trinta por cento das suas vendas vão pra outras empresas, marca uma conversa rápida com seu contador pra simular Simples Puro contra Simples Híbrido. Agora ficou cristalino — até o Leão ajudou hoje!"
+    },
+    {
+      "cena": "cenas/cena_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "cor_selo": "#1B3B6F",
+      "capitulo": "checklist",
+      "titulo_capitulo": "Plano de ação em 5 passos antes de 1º de março de 2027",
+      "selo_topo": "KIT SOBREVIVÊNCIA 2027",
       "sfx": "chime",
       "painel": {
         "tipo": "cta_final",
-        "tag": "LINKS NA DESCRIÇÃO E 1º COMENTÁRIO FIXADO",
-        "titulo": "CHECKLIST DE BLINDAGEM 2027",
-        "subtitulo": "1. Separe conta PJ (PagBank) • 2. Reduza taxa (Ton) • 3. Organize NCM/NF (Tiny) + Kit 2027",
+        "tag": "LINK NA DESCRIÇÃO E 1º COMENTÁRIO FIXADO",
+        "titulo": "KIT SOBREVIVÊNCIA 2027",
+        "subtitulo": "Guia Ilustrado (PDF) + Planilha Google Sheets (Teto MEI R$ 110 mil) + Checklist 1 página",
         "itens": [
-          "Links oficiais do Kit Sobrevivência 2027 e das ferramentas aqui embaixo",
-          "Simule antes de janeiro e evite susto no caixa e no Simples!"
+          "Já atualizado pós-STF (1º de março) e LC 238/2026 (Prospera MEI)",
+          "Acesso imediato por R$ 29,90 • Garantia incondicional de 7 dias"
         ],
         "aviso_endscreen": "PRÓXIMO VÍDEO ->"
       },
-      "texto": "Pra blindar seu caixa em três passos: primeiro, abra uma conta digital separada só pro negócio; segundo, reduza o custo da sua maquininha; terceiro, troque o caderninho por um sistema simples de estoque e nota fiscal e confira seu regime no nosso Kit Sobrevivência 2027. Os links práticos e o guia completo estão aqui embaixo na descrição e no primeiro comentário fixado — clica agora e já assiste o próximo vídeo na tela!"
+      "texto": "Ajudo com matemática, nunca com promessa mágica! Se você quer pular toda essa burocracia em quinze minutos, o nosso Kit Sobrevivência Reforma Tributária 2027 já está pronto: vem o Guia Curto Ilustrado com a gente, a Planilha Automática no Google Sheets já configurada com o teto de cento e dez mil do MEI e calculadora de preço do Seu Jorge, mais o Checklist de uma página pra ir marcando antes de primeiro de março. O link oficial está aqui embaixo na descrição e no primeiro comentário fixado. Clica lá, já comenta se você é MEI ou CLT, e clica no próximo vídeo da tela!"
     }
   ]
 }

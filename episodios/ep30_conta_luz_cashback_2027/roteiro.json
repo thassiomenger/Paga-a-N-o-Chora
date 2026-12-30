@@ -1,0 +1,82 @@
+{
+  "episodio": "ep30_conta_luz_cashback_2027",
+  "titulo": "Conta de Luz Devolve Dinheiro em Março?!",
+  "gancho_topo": "LUZ DEVOLVE DINHEIRO?!",
+  "highlights_red": ["luz", "dinheiro", "março", "100%", "gás", "água", "CadÚnico", "automático"],
+  "cta_comentario": "Você ou alguém da sua família está no CadÚnico pra receber esse Cashback? Comenta aqui 👇",
+  "cta_dm": "Envia no Direct pra quem paga conta de luz e gás todo mês!",
+  "palavras_busca_tiktok": [
+    "cashback conta de luz 2027",
+    "cadunico reforma tributaria 2027",
+    "reforma tributaria marco 2027"
+  ],
+  "descricao": "A partir de 1º de março de 2027 entra o Cashback do Povo na Reforma Tributária: famílias no CadÚnico recebem devolução de 100% da CBS na conta de luz, água, esgoto e gás de cozinha. Veja quem tem direito!\n\n#Cashback #ReformaTributaria #ContaDeLuz #PagaENaoChora",
+  "fonte_legal": "EC 132/2023, LC 214/2025 (arts. 112 a 123 — Cashback de 100% da CBS em energia elétrica, água, esgoto e gás GLP para famílias no CadÚnico com renda per capita até meio salário mínimo) e STF ADIs 8.053 e 8.071 (início em 1º/03/2027)",
+  "falas": [
+    {
+      "bg": "bg_01.jpg",
+      "cena": "bg_01.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "co_star": "LEÃO SINCERICIDA",
+      "cor_selo": "#2E7D32",
+      "style_override": "Shocked, excited, energetic Brazilian Portuguese male voice staring at an electricity bill in disbelief",
+      "carimbo": {"texto": "DINHEIRO DE VOLTA!", "cor": "#2E7D32", "atraso": 0.25},
+      "texto": "Sua conta de luz pode devolver dinheiro em março!"
+    },
+    {
+      "bg": "bg_02.jpg",
+      "cena": "bg_02.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "co_star": "ZÉ DO BOLETO",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Sharp, charismatic, slightly smug Brazilian Portuguese male voice confirming a rare rule with irony",
+      "texto": "Calma, Zé! Não é milagre, é o Cashback do Povo — agora valendo a partir de primeiro de março pela decisão do STF."
+    },
+    {
+      "bg": "bg_03.jpg",
+      "cena": "bg_03.jpg",
+      "personagem": "SEU JORGE",
+      "co_star": "LEÃO SINCERICIDA",
+      "cor_selo": "#D97706",
+      "style_override": "Curious, hopeful, gravelly older Brazilian Portuguese male voice asking who qualifies",
+      "texto": "Mas é pra todo mundo ou só pra quem tá no CadÚnico?"
+    },
+    {
+      "bg": "bg_04.jpg",
+      "cena": "bg_04.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "co_star": "SEU JORGE",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Authoritative, punchy, witty Brazilian Portuguese male voice breaking down the exact percentage",
+      "carimbo": {"texto": "100% DA CBS!", "cor": "#2E7D32", "atraso": 0.3},
+      "texto": "Só pra família no CadÚnico com renda até meio salário mínimo por pessoa: devolve cem por cento da CBS na luz, água, esgoto e gás!"
+    },
+    {
+      "bg": "bg_05.jpg",
+      "cena": "bg_05.jpg",
+      "personagem": "ZÉ DO BOLETO",
+      "co_star": "LEÃO SINCERICIDA",
+      "cor_selo": "#2E7D32",
+      "style_override": "Relieved yet vigilant, energetic Brazilian Portuguese male voice asking the practical catch",
+      "carimbo": {"texto": "CPF NA CONTA!", "cor": "#D97706", "atraso": 0.3},
+      "texto": "E tem que preencher formulário ou o desconto cai direto na fatura?!"
+    },
+    {
+      "bg": "bg_06.jpg",
+      "cena": "bg_06.jpg",
+      "personagem": "LEÃO SINCERICIDA",
+      "co_star": "ZÉ DO BOLETO",
+      "cor_selo": "#1B3B6F",
+      "style_override": "Playful, biting, crisp Brazilian Portuguese male voice closing with a clear tip and debate question",
+      "texto": "Cai direto se o cadastro estiver atualizado e no mesmo CPF! Manda esse vídeo pra família e comenta: você já tá no CadÚnico?"
+    }
+  ],
+  "prompts_bgs": [
+    "Bright 2D hand-drawn editorial comic background of a cozy Brazilian living room with a glowing yellow lightbulb overhead, a wall electric meter box, a couch, and sunny window light, warm cel-shaded colors with thick black ink outlines. Strictly NO people, NO animals, NO characters, NO text, NO numbers, NO speech bubbles. Leave open floor/bottom space.",
+    "Sleek 2D hand-drawn editorial comic background of a modern navy-blue and warm-cream government tax desk office with a wooden desk, gavel, tall bookshelves, and golden morning rays through blinds, thick black ink outlines. Strictly NO people, NO animals, NO characters, NO text, NO numbers, NO speech bubbles.",
+    "Warm 2D hand-drawn editorial comic background of a traditional cozy Brazilian neighborhood grocery store interior with wooden shelves, colorful fruits, jars, and a vintage wooden counter, thick black ink outlines. Strictly NO people, NO animals, NO characters, NO text, NO numbers, NO speech bubbles.",
+    "Vibrant 2D hand-drawn editorial comic background of a Brazilian home kitchen showing a blue cooking gas cylinder, chrome water faucet dripping sparkling blue droplets, and sunny ceramic tile wall, thick black ink outlines. Strictly NO people, NO animals, NO characters, NO text, NO numbers, NO speech bubbles.",
+    "Upbeat 2D hand-drawn editorial comic background of a bright Brazilian living room with soft green rays beaming behind a neat wooden table holding blank folded envelopes and a clean glowing piggy bank, thick black ink outlines. Strictly NO people, NO animals, NO characters, NO text, NO numbers, NO speech bubbles.",
+    "Cheerful 2D hand-drawn editorial comic background of a sunny colorful Brazilian neighborhood street with palm trees, warm pastel houses, power poles, and fluffy clouds in a bright blue sky, thick black ink outlines. Strictly NO people, NO animals, NO characters, NO text, NO numbers, NO speech bubbles."
+  ]
+}

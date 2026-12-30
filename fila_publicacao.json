@@ -556,6 +556,26 @@
       "video_url": "https://drive.google.com/uc?export=download&id=1R6q92poIcvBaIbigA6HWXtihPMy4uJ8G",
       "ig_drive_file_id": "1ryA6qew0gjHMQC9CE8qvt1pf_WVqz39c",
       "youtube_video_id": "E6ibvhdpVRY"
+    },
+    {
+      "episodio": "ep30_conta_luz_cashback_2027",
+      "data_publicacao": "2027-01-02",
+      "horario": "19:30",
+      "status": "agendado_nativo",
+      "titulo": "Conta de Luz Devolve Dinheiro em Março?!",
+      "video_local": "episodios/ep30_conta_luz_cashback_2027/ep30_conta_luz_cashback_2027_v2_oficial.mp4",
+      "capa_local": "episodios/ep30_conta_luz_cashback_2027/ep30_conta_luz_cashback_2027_capa.jpg",
+      "metadados_txt": "episodios/ep30_conta_luz_cashback_2027/ep30_conta_luz_cashback_2027.txt",
+      "motor": "rig2d_v3",
+      "publicado_em": {
+        "youtube": false,
+        "instagram": false,
+        "tiktok": false
+      },
+      "drive_file_id": "1X681DhR2h3QwM98I9IuYkJeUhs1qwDdL",
+      "video_url": "https://drive.google.com/uc?export=download&id=1X681DhR2h3QwM98I9IuYkJeUhs1qwDdL",
+      "ig_drive_file_id": "1egF-VVRS-TLn3_03fI46bO0LutF6QVbt",
+      "youtube_video_id": "5p4u_quK_-U"
     }
   ]
 }
