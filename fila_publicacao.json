@@ -532,13 +532,15 @@
       "metadados_txt": "episodios/ep28_prospera_mei_110_mil_2027/ep28_prospera_mei_110_mil_2027.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "1ctZetdwR4734Nt7KrjWwpxoTof6jj17o",
       "video_url": "https://drive.google.com/uc?export=download&id=1ctZetdwR4734Nt7KrjWwpxoTof6jj17o",
       "ig_drive_file_id": "1cet3zsddb5aSENn0s9uRFCfePTu3oMM5",
-      "youtube_video_id": "h7noSGLLvEU"
+      "youtube_video_id": "h7noSGLLvEU",
+      "instagram_media_id": "17949210144393579",
+      "instagram_permalink": "https://www.instagram.com/reel/DhoTT2Clf7v/"
     },
     {
       "episodio": "ep29_carnaval_cerveja_pecado_2027",
