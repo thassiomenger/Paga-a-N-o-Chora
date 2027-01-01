@@ -553,13 +553,15 @@
       "metadados_txt": "episodios/ep29_carnaval_cerveja_pecado_2027/ep29_carnaval_cerveja_pecado_2027.txt",
       "publicado_em": {
         "youtube": false,
-        "instagram": false,
+        "instagram": true,
         "tiktok": false
       },
       "drive_file_id": "1R6q92poIcvBaIbigA6HWXtihPMy4uJ8G",
       "video_url": "https://drive.google.com/uc?export=download&id=1R6q92poIcvBaIbigA6HWXtihPMy4uJ8G",
       "ig_drive_file_id": "1ryA6qew0gjHMQC9CE8qvt1pf_WVqz39c",
-      "youtube_video_id": "E6ibvhdpVRY"
+      "youtube_video_id": "E6ibvhdpVRY",
+      "instagram_media_id": "18110132630640543",
+      "instagram_permalink": "https://www.instagram.com/reel/Dhq4HEkCpl5/"
     },
     {
       "episodio": "ep30_conta_luz_cashback_2027",
